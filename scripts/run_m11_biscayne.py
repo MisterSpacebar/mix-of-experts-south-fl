@@ -101,8 +101,8 @@ def run(out,config,resume=False,inventory=None,window_cache=None):
     config=dict(config)
     if inventory:
         config["inventory"]=[{"path":str(p),"sha256":sha(p)} for p in inventory]
-    config["excluded_m10_sites"]=sorted(r["site_id"] for r in read_csv(WEST_COHORT))
-    config["protocol"]="m11_frozen_m10_v1"
+    config["excluded_m10_sites"]=sorted(set(r["site_id"] for r in read_csv(WEST_COHORT)) | set(config.get("excluded_sites",[])))
+    config.setdefault("protocol","m11_frozen_m10_v1")
     st=Stages(out,config,resume)
     st.verify_all()
     if inventory:
@@ -125,7 +125,8 @@ def run(out,config,resume=False,inventory=None,window_cache=None):
     def plan_stage(p):
         p.mkdir(parents=True)
         tasks,shortlist=choose(read_csv(station_path),read_csv(period_path),config["regions"],config["start"],config["end"],
-                               set(config["excluded_m10_sites"]),config["per_region"],config["max_concepts"])
+                               set(config["excluded_m10_sites"]),config["per_region"],config["max_concepts"],
+                               environments=config.get("environments"),required_position=config.get("required_position"))
         budget=request_count(tasks)
         write_csv(p/"history_plan.csv",tasks,PLAN_COLS+EXTRA_COLS)
         write_csv(p/"shortlist.csv",shortlist,["site_id","site_name","latitude","longitude","screening_regions","selected_region","near_bottom_metadata","concepts","status"])

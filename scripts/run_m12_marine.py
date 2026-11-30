@@ -95,14 +95,14 @@ def previous_registry():
     return reg,dict(m11_checkpoint_sha256=sha(M11/"checkpoint.json"),m11_registry_sha256=sha(p/"expert_registry.csv"),
                     m11_audit_manifest_sha256=sha(AUDIT/"manifest.json")),p
 
-def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Archive):
+def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Archive,include_usgs=False):
     out,raw=Path(out),Path(raw)
     if raw.resolve().is_relative_to(out.resolve()) or out.resolve().is_relative_to(raw.resolve()):
         raise ValueError("raw and tracked output roots must be separate")
     specs=STATIONS if station_specs is None else station_specs
     prior,lineage,prior_atlas=previous_registry()
     st=Stages(out,dict(protocol="m12_noaa_archive_2025_v1",start=START,end=END,stations=specs,
-                       raw_root=str(raw),**lineage),resume)
+                       raw_root=str(raw),include_usgs=include_usgs,**lineage),resume)
     st.verify_all()
     roots=[]; deps=[]
     for spec in specs:
@@ -131,6 +131,21 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
             if json_at(rp/"manifest.json")!=m or sha(rp/"response.bin")!=m["sha256"]:
                 raise ValueError("external raw archive drift")
         roots.append(p); deps.append(key)
+    usgs_compact=None
+    if include_usgs:
+        from southfl.m12_estuary import prepare,execute,compact
+        from southfl.net import monitor_usgs
+        excluded={r["site_id"] for r in prior}
+        with monitor_usgs(raw/"usgs_quota.jsonl"):
+            prepared=st.run("usgs_location_screen",lambda p:prepare(p,raw,M11,excluded,offline))
+            for a in json_at(prepared/"manifest.json")["raw_records"]:
+                rp=raw/"location_metadata"/a["cache_key"]
+                if sha(rp/"response.bin")!=a["sha256"]: raise ValueError("USGS metadata archive drift")
+            if json_at(prepared/"manifest.json")["n_source_typed_estuary"]:
+                ext,final=execute(prepared,raw,excluded,offline)
+                usgs_compact=st.run("usgs_evidence",lambda p:compact(p,ext,final),dependencies=["usgs_location_screen"])
+                deps.append("usgs_evidence")
+            deps.append("usgs_location_screen")
     def integrate(p):
         p.mkdir(parents=True)
         inventory=[]; preds=[]; registry=list(prior); cov=[]; raw_records={}
@@ -164,6 +179,14 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
                 if c in ("air_temperature","air_pressure"): cat,sub="oceanography","meteorological_forcing"
                 cov.append(dict(site_id=site,region=s["region"],environment=s["environment"],concept=c,category=cat,
                                 subcategory=sub,status=m["status"],regional_pooling=False))
+        usgs_folds=0; usgs_registry=0
+        if usgs_compact:
+            for x in read_csv(usgs_compact/"integration"/"expert_registry.csv"):
+                if x["bundle"]=="m10_west": continue
+                x.update(bundle="m12_usgs_"+x["bundle"],environment="estuary",environment_evidence="source_type")
+                registry.append(x); usgs_registry+=1
+            for a in usgs_compact.glob("*_atlas/manifest.json"):
+                usgs_folds+=json_at(a)["n_regional_holdout_folds"]
         if len({x["expert_id"] for x in registry})!=len(registry): raise ValueError("duplicate expert IDs")
         metrics,paired=score(preds)
         export(p/"expert_registry.csv",registry); export(p/"station_inventory.csv",inventory)
@@ -179,9 +202,14 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
               table(["Site","Region","Environment","Status","Complete days"],[[x[k] for k in ("site_id","region","environment","status","complete_days")] for x in inventory]),
               "<h2>Native-unit matched performance</h2>",table(["Site","Concept","Unit","Model","MAE","Persistence MAE"],[[x[k] for k in ("site_id","concept","unit","model","mae","persistence_mae")] for x in metrics]),"</html>"]
         (p/"atlas.html").write_text("\n".join(html),encoding="utf-8")
+        if usgs_compact:
+            export(p/"usgs_regional_policy_metrics.csv",read_csv(usgs_compact/"integration"/"regional_policy_metrics.csv"))
+            # Link to a compact local registry instead of external HTML links.
+            html.insert(-1,'<p><a href="'+escape(Path(os.path.relpath(usgs_compact/"integration"/"expert_registry.csv",p)).as_posix(),quote=True)+'">USGS estuary evidence registry</a></p>')
+            (p/"atlas.html").write_text("\\n".join(html),encoding="utf-8")
         report=dict(n_candidates=len(inventory),n_evaluated=sum(x["status"]=="evaluated" for x in inventory),
                     n_registry_entries=len(registry),n_marine_registry_entries=sum(x.get("bundle")=="m12_marine" for x in registry),
-                    n_predictions=len(preds),n_metrics=len(metrics),n_regional_fits=0,
+                    n_predictions=len(preds),n_metrics=len(metrics),n_regional_fits=usgs_folds,n_usgs_registry_entries=usgs_registry,
                     no_deployment=True,physical_connectivity_verified=False,historical_depth_verified=False,
                     test_based_selection=False,source_lineage=lineage,raw_bytes=sum(x["bytes"] for x in raw_records.values()),
                     outputs_sha256={f.name:sha(f) for f in p.iterdir() if f.is_file()})
@@ -190,7 +218,7 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
     p=st.run("integration",integrate,dependencies=deps)
     report=json_at(p/"manifest.json")
     lines=["# M12 — NOAA coastal and marine archive expansion","",f"{report['n_evaluated']} evaluated sites of {report['n_candidates']} candidates; {report['n_registry_entries']} registry entries.",
-           f"{report['n_predictions']} prediction rows; {report['n_metrics']} metrics; zero authorized regional fits.",
+           f"{report['n_predictions']} prediction rows; {report['n_metrics']} metrics; {report[\'n_regional_fits\']} authorized USGS regional holdout folds.",
            "Observed physical oceanography, not coral-health forecasts. Historical depth/site equivalence not verified.",
            "",f"[Evidence atlas]({(p/'atlas.html').relative_to(out).as_posix()})","",
            "NPS/FDEP/SFWMD and direct ecological sources remain cataloged leads, not acquired data."]
@@ -202,10 +230,11 @@ def main():
     p.add_argument("--out",type=Path,default=Path("data/m12/marine_v1"))
     p.add_argument("--raw",type=Path,default=Path("data/raw/m12_noaa_v1"))
     p.add_argument("--execute",action="store_true"); p.add_argument("--resume",action="store_true")
+    p.add_argument("--include-usgs",action="store_true",help="Also run bounded USGS estuary replication using existing M11 inventory")
     p.add_argument("--offline",action="store_true",help="Require all external raw responses already cached")
     a=p.parse_args()
     if not a.execute and not a.offline:
         print(json.dumps(dict(start=START,end=END,candidates=STATIONS),indent=2)); return
-    r=run(a.out,a.raw,a.resume,a.offline)
+    r=run(a.out,a.raw,a.resume,a.offline,include_usgs=a.include_usgs)
     print(json.dumps(r,indent=2))
 if __name__=="__main__": main()

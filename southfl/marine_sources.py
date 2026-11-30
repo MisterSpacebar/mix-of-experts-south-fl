@@ -175,13 +175,18 @@ def acquire_station(station,archive):
         url="https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/"+sid+".json?expand=sensors&units=metric"
         meta=archive.read(url,lambda raw:coops_station(raw,sid))
         win=list(windows()); a,b=win[0]
+        def pull(code,a,b):
+            return archive.read(coops_url(sid,code,a,b),lambda raw:coops_rows(json.loads(raw),sid,code,a,b))
+        pilot_rows={}
         for code in station["core"]+station["optional"]:
-            def pull(a,b):
-                return archive.read(coops_url(sid,code,a,b),lambda raw:coops_rows(json.loads(raw),sid,code,a,b))
-            v=pull(a,b); day=daily(v,144)
+            v=pull(code,a,b); day=daily(v,144)
             pilot[code]=len(day)
-            if len(day)<7: continue
-            for a1,b1 in win[1:]: v.extend(pull(a1,b1))
+            if len(day)>=7: pilot_rows[code]=v
+        # Require joint first-window coverage before downloading the rest.
+        if not set(station["core"])<=set(pilot_rows) or len(set.intersection(*(set(daily(pilot_rows[c],144)) for c in station["core"])))<7:
+            return dict(site_id=site,station=station,metadata=meta,pilot_complete_days=pilot,status="core_pilot_insufficient"),[],[],{}
+        for code,v in pilot_rows.items():
+            for a1,b1 in win[1:]: v.extend(pull(code,a1,b1))
             c,u,_=COOPS[code]; cs.append(c); units[c]=u; series[c]=daily(v,144)
     else:
         meta=archive.read("https://www.ndbc.noaa.gov/activestations.xml",ndbc_metadata).get(sid)
