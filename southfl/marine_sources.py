@@ -23,6 +23,9 @@ NDBC={"WTMP":("water_temperature","degC",-3,45,999),
       "PRES":("air_pressure","hPa",850,1100,9999),
       "ATMP":("air_temperature","degC",-40,60,999)}
 # Candidate assignments are site-specific study labels, not geographic polygons.
+OCEAN={"OTMP":("water_temperature","degC",-3,45,999),
+       "SAL":("salinity","psu",0,80,999),
+       "COND":("conductivity","mS/cm",0,100,999)}
 STATIONS=[
  dict(source="coops",id="8723970",name="Vaca Key, Florida Bay",region="florida_bay",environment="coastal_gauge",core=["water_temperature","water_level"],optional=["salinity","air_temperature"]),
  dict(source="coops",id="8724580",name="Key West",region="lower_keys",environment="coastal_gauge",core=["water_temperature","water_level"],optional=["salinity","air_temperature"]),
@@ -31,7 +34,12 @@ STATIONS=[
  dict(source="ndbc",id="SMKF1",name="Sombrero Key",region="middle_keys",environment="reef_adjacent_platform",core=["WTMP","WSPD"],optional=["PRES","ATMP"]),
  dict(source="ndbc",id="SANF1",name="Sand Key",region="lower_keys",environment="reef_adjacent_platform",core=["WTMP","WSPD"],optional=["PRES","ATMP"]),
  dict(source="ndbc",id="42095",name="Satan Shoal",region="lower_keys",environment="offshore_wave_buoy",core=["WTMP","WVHT"],optional=[]),
-]
+]+[dict(source="ndbc_ocean",id=sid,name=name,region="florida_bay",
+        environment="nps_bay_monitoring",program="Everglades National Park",
+        core=["SAL","OTMP"],optional=[],year=2024,
+        program_source="https://www.ndbc.noaa.gov/station_page.php?station="+sid)
+   for sid,name in (("BKYF1","Buoy Key"),("BNKF1","Butternut Key"),("DKKF1","Duck Key"),
+                    ("MDKF1","Middle Key"),("MUKF1","Murray Key"),("PKYF1","Peterson Key"))]
 
 def windows(start=START,end=END,days=14):
     a,b=date.fromisoformat(start),date.fromisoformat(end)
@@ -104,6 +112,37 @@ def ndbc_rows(raw,year=2025):
             _,_,lo,hi,missing=NDBC[code]
             if v is not None and v!=missing and lo<=v<=hi: out[code].append((stamp,v))
     return out
+
+def ocean_rows(raw,year=2024):
+    """Separate actual reported depth strata; no averaging across depths."""
+    with gzip.GzipFile(fileobj=io.BytesIO(raw)) as f:
+        data=f.read(32_000_001)
+    if len(data)>32_000_000: raise ValueError("NDBC decompressed size cap")
+    lines=data.decode("ascii").splitlines()
+    if not lines: raise ValueError("empty ocean archive")
+    h=lines[0].lstrip("#").split()
+    if h[:5] not in (["YY","MM","DD","hh","mm"],["YYYY","MM","DD","hh","mm"]) or len(set(h))!=len(h) or not {"DEPTH","OTMP","SAL"}<=set(h):
+        raise ValueError("unsupported NDBC ocean header")
+    out={}; seen=set()
+    for line in lines[1:]:
+        if not line.strip() or line.lstrip().startswith("#"): continue
+        v=line.split()
+        if len(v)!=len(h): raise ValueError("NDBC ocean row width")
+        y,mo,d,hh,mm=map(int,v[:5])
+        if y!=year: raise ValueError("NDBC ocean archive year mismatch")
+        t=datetime(y,mo,d,hh,mm,tzinfo=timezone.utc)
+        depth=number(v[h.index("DEPTH")])
+        if depth is None or not 0<=depth<=100: continue
+        k=(t,depth)
+        if k in seen: raise ValueError("duplicate NDBC ocean timestamp/depth")
+        seen.add(k)
+        bucket=out.setdefault(depth,{c:[] for c in OCEAN if c in h})
+        for c,values in bucket.items():
+            x=number(v[h.index(c)])
+            _,_,lo,hi,missing=OCEAN[c]
+            if x is not None and x!=missing and lo<=x<=hi: values.append((t,x))
+    return out
+
 
 def daily(values,min_samples,min_span=18):
     by=defaultdict(list)
@@ -192,20 +231,36 @@ def acquire_station(station,archive):
         meta=archive.read("https://www.ndbc.noaa.gov/activestations.xml",ndbc_metadata).get(sid)
         if not meta or not 23<=meta["latitude"]<=27 or not -84<=meta["longitude"]<=-79:
             return dict(site_id=site,status="metadata_not_verified",station=station),[],[],{}
-        url="https://www.ndbc.noaa.gov/data/historical/stdmet/"+sid.lower()+"h2025.txt.gz"
+        ocean=source=="ndbc_ocean"
+        year=station.get("year",2025)
+        url="https://www.ndbc.noaa.gov/data/historical/"+("ocean/" if ocean else "stdmet/")+sid.lower()+("o" if ocean else "h")+str(year)+".txt.gz"
         try:
-            data=archive.read(url,ndbc_rows)
+            data=archive.read(url,lambda raw:ocean_rows(raw,year) if ocean else ndbc_rows(raw,year))
         except AcquisitionError as exc:
             if not str(exc).startswith("HTTP 404 "): raise
             return dict(site_id=site,station=station,metadata=meta,status="annual_archive_not_found",source_url=url),[],[],{}
+        cutoff=str(year)+"-01-14"
+        if ocean:
+            # Select by first-window JOINT coverage only, never test skill.
+            choices=[]
+            for depth,group in data.items():
+                dd=[daily(group.get(c,[]),18) for c in station["core"]]
+                joint=sum(d<=cutoff for d in set.intersection(*(set(v) for v in dd)))
+                if joint>=7: choices.append((-joint,depth))
+            if not choices:
+                return dict(site_id=site,station=station,metadata=meta,status="core_pilot_insufficient"),[],[],{}
+            _,depth=min(choices); data=data[depth]
+            meta["archive_reported_depth_m"]=depth
+            meta["depth_reference_verified"]=False
+        mapping=OCEAN if ocean else NDBC
         for code in station["core"]+station["optional"]:
             d=daily(data.get(code,[]),18)
-            pilot[code]=sum(k<="2025-01-14" for k in d)
+            pilot[code]=sum(k<=cutoff for k in d)
             if pilot[code]<7: continue
-            c,u,*_=NDBC[code]; cs.append(c); units[c]=u; series[c]=d
-    core=[(COOPS if source=="coops" else NDBC)[c][0] for c in station["core"]]
-    if source=="ndbc" and set(core)<=set(cs):
-        joint=sum(d<="2025-01-14" for d in set.intersection(*(set(series[c]) for c in core)))
+            c,u,*_=mapping[code]; cs.append(c); units[c]=u; series[c]=d
+    core=[(COOPS if source=="coops" else OCEAN if source=="ndbc_ocean" else NDBC)[c][0] for c in station["core"]]
+    if source!="coops" and set(core)<=set(cs):
+        joint=sum(d<=cutoff for d in set.intersection(*(set(series[c]) for c in core)))
         if joint<7: cs=[]
     report=dict(site_id=site,station=station,metadata=meta,pilot_complete_days=pilot,units=units,
                 historical_sensor_depth_verified=False,regional_pooling_authorized=False,

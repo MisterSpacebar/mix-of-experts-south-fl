@@ -11,6 +11,7 @@ from statistics import mean
 from math import sqrt
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from southfl.marine_sources import Archive,STATIONS,START,END,acquire_station
+from southfl.marine_regional import evaluate_bay
 from southfl.regional_pipeline import Stages,sha,save,json_at
 from southfl.audit import read_csv
 from southfl.net import write_csv
@@ -25,7 +26,7 @@ AUDIT=Path("data/m11/regime_audit_v1")
 REGIONS=["florida_bay","upper_keys","middle_keys","lower_keys","dry_tortugas"]
 # Catalog entries are access leads, never acquired observations.
 LEADS=[
- ("NPS","Florida Bay Monitoring Program","https://www.nps.gov/ever/learn/nature/flbaymon.htm","salinity;temperature;water level;rainfall","continuous network; archive export not implemented"),
+ ("NPS","Florida Bay Monitoring Program","https://www.nps.gov/ever/learn/nature/flbaymon.htm","salinity;temperature;water level;rainfall","NDBC ocean archive integrated; full NPS original archive export pending"),
  ("FDEP","Aquatic Preserve continuous monitoring","https://data.florida-seacar.org/programs/details/10004","salinity;temperature;DO;pH;turbidity","15-minute program; agency export adapter pending"),
  ("SFWMD","DBHYDRO","https://sfwmd.gov/science-data/dbhydro","salinity;hydrology;water quality","source-specific export and QA pending"),
  ("FKNMS/FIU","Water Quality Monitoring Project","https://gis.myfwc.com/FKNMS_WQPP/waterqualitymonitoring.htm","nutrients;salinity;DO;chlorophyll","monthly/quarterly surveys; not daily FCM targets"),
@@ -104,7 +105,7 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
     specs=STATIONS if station_specs is None else station_specs
     prior,lineage,prior_atlas=previous_registry()
     st=Stages(out,dict(protocol="m12_noaa_archive_2025_v1",start=START,end=END,stations=specs,
-                       raw_root=str(raw),include_usgs=include_usgs,**lineage),resume)
+                       raw_root=str(raw),nps_archive_year=2024,include_usgs=include_usgs,**lineage),resume)
     st.verify_all()
     roots=[]; deps=[]
     for spec in specs:
@@ -150,10 +151,11 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
             deps.append("usgs_location_screen")
     def integrate(p):
         p.mkdir(parents=True)
-        inventory=[]; preds=[]; registry=list(prior); cov=[]; raw_records={}
+        inventory=[]; preds=[]; registry=list(prior); cov=[]; raw_records={}; bay=[]
         for r in roots:
             m=json_at(r/"manifest.json"); s=m["station"]; site=m["site_id"]
-            inventory.append(dict(site_id=site,source=s["source"],region=s["region"],environment=s["environment"],
+            if s["source"]=="ndbc_ocean": bay.append((m,read_csv(r/"daily.csv")))
+            inventory.append(dict(site_id=site,source=s["source"],year=s.get("year",2025),region=s["region"],environment=s["environment"],
                                   status=m["status"],complete_days=m.get("complete_days",0),
                                   concepts=";".join(m.get("concepts",[])),pooling="not_authorized",
                                   pilot=json.dumps(m.get("pilot_complete_days",{})),metadata=json.dumps(m.get("metadata",{}))))
@@ -182,6 +184,20 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
                 if c in ("air_temperature","air_pressure"): cat,sub="oceanography","meteorological_forcing"
                 cov.append(dict(site_id=site,region=s["region"],environment=s["environment"],concept=c,category=cat,
                                 subcategory=sub,status=m["status"],regional_pooling=False))
+        regional,regional_predictions,regional_audit=evaluate_bay(bay)
+        save(p/"bay_fold_models.json",regional)
+        export(p/"bay_cohort_audit.csv",regional_audit,["site_id","depth_m","status","shared_test_dates"])
+        export(p/"bay_predictions.csv",regional_predictions)
+        bm,bp=score(regional_predictions)
+        export(p/"bay_metrics.csv",bm); export(p/"bay_paired_comparisons.csv",bp)
+        for site,bundle in regional.items():
+            # Register actual model artifacts, not a new cross-region gate.
+            for k in ("residual_regional","residual_local","residual_unbounded","level","zero_shot_gate","adapted_gate"):
+                registry.append(dict(expert_id="m12:bay:"+site+":"+k,bundle="m12_nps_regional",site_id=site,
+                    region="florida_bay",environment="nps_bay_monitoring",kind="mixture" if k.endswith("gate") else "regional_fold_component",
+                    level="regional",concepts=json.dumps(["salinity","water_temperature"]),
+                    status="retrospective_fold_evidence",source=str(p/"bay_fold_models.json"),
+                    source_selector=json.dumps([site,"residual",k]),deployable="False"))
         usgs_folds=0; usgs_registry=0; usgs_sites=0
         if usgs_compact:
             for x in read_csv(usgs_compact/"integration"/"expert_registry.csv"):
@@ -200,8 +216,8 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
             return "<table><tr>"+"".join("<th>"+escape(str(h))+"</th>" for h in headers)+"</tr>"+"".join("<tr>"+"".join("<td>"+escape(str(v))+"</td>" for v in row)+"</tr>" for row in rows)+"</table>"
         html=["<!doctype html><html lang='en'><meta charset='utf-8'><title>M12 marine evidence</title>",
               "<style>body{font:15px system-ui;margin:32px;color:#18324b}td,th{padding:8px;border:1px solid #abc}table{border-collapse:collapse}</style>",
-              "<h1>M12 — coastal and marine evidence</h1><p>Station-local research; no cross-site physical connectivity or reef health inference.</p>",
-              '<p><a href="'+escape(Path(os.path.relpath(prior_atlas/"atlas.html",p)).as_posix(),quote=True)+'">M10/M11 atlas</a> · <a href="expert_registry.csv">Integrated registry</a> · <a href="source_leads.csv">Outstanding source programs</a></p>',
+              "<h1>M12 — coastal and marine evidence</h1><p>Station-local and eligible bay regional retrospective research; no cross-site physical connectivity or reef health inference.</p>",
+              '<p><a href="'+escape(Path(os.path.relpath(prior_atlas/"atlas.html",p)).as_posix(),quote=True)+'">M10/M11 atlas</a> · <a href="expert_registry.csv">Integrated registry</a> · <a href="source_leads.csv">Outstanding source programs</a> · <a href="bay_cohort_audit.csv">NPS bay readiness</a> · <a href="bay_metrics.csv">NPS regional metrics</a></p>',
               table(["Site","Region","Environment","Status","Complete days"],[[x[k] for k in ("site_id","region","environment","status","complete_days")] for x in inventory]),
               "<h2>Native-unit matched performance</h2>",table(["Site","Concept","Unit","Model","MAE","Persistence MAE"],[[x[k] for k in ("site_id","concept","unit","model","mae","persistence_mae")] for x in metrics]),"</html>"]
         (p/"atlas.html").write_text("\n".join(html),encoding="utf-8")
@@ -212,7 +228,7 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
             (p/"atlas.html").write_text("\n".join(html),encoding="utf-8")
         report=dict(n_candidates=len(inventory),n_evaluated=sum(x["status"]=="evaluated" for x in inventory),
                     n_registry_entries=len(registry),n_marine_registry_entries=sum(x.get("bundle")=="m12_marine" for x in registry),
-                    n_predictions=len(preds),n_metrics=len(metrics),n_regional_fits=usgs_folds,n_usgs_registry_entries=usgs_registry,n_usgs_observed_sites=usgs_sites,
+                    n_predictions=len(preds),n_metrics=len(metrics),n_regional_fits=usgs_folds+len(regional),n_nps_regional_folds=len(regional),n_usgs_regional_folds=usgs_folds,n_bay_prediction_rows=len(regional_predictions),n_usgs_registry_entries=usgs_registry,n_usgs_observed_sites=usgs_sites,
                     no_deployment=True,physical_connectivity_verified=False,historical_depth_verified=False,
                     test_based_selection=False,source_lineage=lineage,raw_bytes=sum(x["bytes"] for x in raw_records.values()),
                     outputs_sha256={f.name:sha(f) for f in p.iterdir() if f.is_file()})
@@ -222,9 +238,9 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
     report=json_at(p/"manifest.json")
     lines=["# M12 — NOAA coastal and marine archive expansion","",f"{report['n_evaluated']} evaluated NOAA sites of {report['n_candidates']} candidates; {report['n_registry_entries']} registry entries.",
            f"{report['n_predictions']} prediction rows; {report['n_metrics']} metrics; {report[\'n_regional_fits\']} USGS regional holdout folds; {report['n_usgs_observed_sites']} USGS observed sites.",
-           "Observed physical oceanography, not coral-health forecasts. Historical depth/site equivalence not verified.",
+           "2025 NOAA physical stations and separate 2024 NPS bay archive. Not coral-health forecasts; exact depth reference/site equivalence not verified.",
            "",f"[Evidence atlas]({(p/'atlas.html').relative_to(out).as_posix()})","",
-           "NPS/FDEP/SFWMD and direct ecological sources remain cataloged leads, not acquired data."]
+           "Full original NPS export, FDEP/SFWMD and direct ecological sources remain cataloged leads."]
     (out/"INDEX.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     return report
 
