@@ -34,7 +34,7 @@ def ocean_netcdf(raw,sid):
     Do not infer a depth from missing values or infer depth reference.
     """
     import numpy as np
-    from netCDF4 import Dataset,num2date
+    from netCDF4 import Dataset
     with Dataset("archive.nc",mode="r",memory=raw) as ds:
         if str(getattr(ds,"station","")).casefold()!=sid.casefold(): raise ValueError("NetCDF station mismatch")
         v=ds.variables
@@ -46,6 +46,7 @@ def ocean_netcdf(raw,sid):
         # NDBC explicitly documents the UTC epoch. Do not guess timezone.
         if units not in ("seconds since 1970-01-01 00:00:00 UTC","seconds since 1970-01-01 00:00:00Z"):
             raise ValueError("unexpected NDBC time units: "+units)
+        if not np.isfinite(times).all(): raise ValueError("nonfinite time axis")
         stamps=[datetime.fromtimestamp(float(t),timezone.utc) for t in times]
         if len(set(stamps))!=len(stamps) or any(t.year!=2024 for t in stamps): raise ValueError("duplicate or off-year timestamps")
         def coordinate(name,lo,hi):
@@ -62,8 +63,12 @@ def ocean_netcdf(raw,sid):
             if u not in accepted: raise ValueError("unexpected "+name+" units: "+u)
             if a.dimensions!=("time","latitude","longitude") or a.shape!=(len(stamps),1,1):
                 raise ValueError("unexpected "+name+" dimensions")
-            if getattr(a,"ancillary_variables",""): raise ValueError("unhandled per-observation QC flags")
+            if getattr(a,"ancillary_variables","") or any(k in v for k in (name+"_qc",name+"_QC",name+"_quality_flag")):
+                raise ValueError("unhandled per-observation QC flags")
             data=np.ma.asarray(a[:],dtype=float).reshape(-1).filled(np.nan)
+            # netCDF4 applies mask/scale and valid-range attributes; retain the explicit screen.
+            if getattr(a,"_FillValue",None) is None and getattr(a,"missing_value",None) is None:
+                raise ValueError("missing explicit fill-value convention for "+name)
             return [float(x) if np.isfinite(x) and lo<=x<=hi else None for x in data],u
         dep,du=series("depth",{"meters","m","meter"},0,100)
         sal,su=series("salinity",{"psu","1","1e-3","pss-78"},0,80)
@@ -137,7 +142,7 @@ def reef_rows(raw):
                     raise ValueError("reef time order/grid/schema")
                 prev=stamp
                 t=stamp.replace(tzinfo=timezone(timedelta(hours=-4))).astimezone(timezone.utc)
-                if not 2024<=t.year<=2024: continue
+                if t.year!=2024: continue
                 for k,j in idx.items():
                     val=row[j].strip()
                     if not val: continue

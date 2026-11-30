@@ -58,6 +58,7 @@ def run(out,raw,old=OLD,old_raw=Path("data/raw/m12_noaa_v1"),resume=False,offlin
     if any(a.is_relative_to(b) or b.is_relative_to(a) for i,a in enumerate(paths) for b in paths[i+1:]):
         raise ValueError("M12, recovery outputs and both raw roots must be separate")
     cp,prior=source_state(old)
+    if not old_raw.is_dir(): raise ValueError("M12 raw archive unavailable; restore the original external cache")
     frozen=dict(protocol="m12_7_recovery_v1",old_checkpoint_sha256=sha(old/"checkpoint.json"),
                 old_registry_sha256=sha(prior/"expert_registry.csv"),raw_root=raw.as_posix(),
                 old_raw_root=old_raw.as_posix(),bay_year=2024,met_year=2025,
@@ -186,6 +187,8 @@ def run(out,raw,old=OLD,old_raw=Path("data/raw/m12_noaa_v1"),resume=False,offlin
                 reg[-1]["level"]="regional"
         if len(reg)!=len({r["expert_id"] for r in reg}): raise ValueError("duplicate registry identity")
         m,paired=score(preds); bm,bp=score(bpred)
+        for row in inventory:
+            row["regional_pooling"]="same_program_reported_depth_research_fold" if row["site_id"] in fitted else "not_authorized"
         for name,data in (("station_inventory.csv",inventory),("reef_inventory.csv",reef_inv),("expert_registry.csv",reg),
                           ("predictions.csv",preds),("metrics.csv",m),("paired_comparisons.csv",paired),
                           ("bay_cohort_audit.csv",baudit),("bay_predictions.csv",bpred),("bay_metrics.csv",bm),
@@ -213,6 +216,8 @@ def run(out,raw,old=OLD,old_raw=Path("data/raw/m12_noaa_v1"),resume=False,offlin
               "<h2>Bay cohort readiness</h2>",table(baudit,["site_id","depth_m","status","shared_test_dates"]),"</html>"]
         (p/"atlas.html").write_text("\n".join(html),encoding="utf-8")
         report=dict(n_prior_registry_entries=old_count,n_registry_entries=len(reg),
+            n_new_registry_entries=len(reg)-old_count,n_new_raw_bytes=sum(a["bytes"] for a in raw_records.values() if a["namespace"]=="recovery"),
+            n_reused_raw_bytes=sum(a["bytes"] for a in raw_records.values() if a["namespace"]=="m12"),
             n_met_evaluated=sum(r["status"]=="evaluated" and r["environment"]=="meteorological_platform" for r in inventory),
             n_bay_evaluated=sum(r["status"]=="evaluated" and r["environment"]=="nps_bay_monitoring" for r in inventory),
             n_reef_observed=sum(int(r["complete_days"])>0 for r in reef_inv),n_reef_evaluated=len(reef_models),

@@ -354,6 +354,14 @@ See [M12 runbook](docs/M12_MARINE_PIPELINE.md). Resumable NOAA and optional USGS
 python scripts/run_m12_marine.py --execute --resume --include-usgs --out data/m12/marine_v1 --raw data/raw/m12_noaa_v1
 ```
 
+## M12.7 — marine archive recovery
+
+See [M12.7 runbook](docs/M12_7_ARCHIVE_RECOVERY.md). Reuse M12's external cache and recover Florida Bay NetCDF and direct reef temperatures in a separate run.
+
+```powershell
+python scripts/run_m12_recovery.py --execute --resume
+```
+
 ## Documentation
 
 - [18-dataset source catalog](catalog/datasets.json)
