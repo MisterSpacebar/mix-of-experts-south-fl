@@ -35,7 +35,7 @@ def save(p,value):
     tmp.replace(p)
 
 
-def choose(stations,periods,regions,start,end,excluded,per_region=6,max_concepts=4):
+def choose(stations,periods,regions,start,end,excluded,per_region=6,max_concepts=4,environments=None,required_position=None):
     if not 1<=per_region<=6 or not 2<=max_concepts<=4:
         raise ValueError("invalid recruitment quotas")
     sites={}
@@ -45,6 +45,10 @@ def choose(stations,periods,regions,start,end,excluded,per_region=6,max_concepts
             continue
         if site in excluded:
             continue
+        if environments is not None:
+            from .environment_regimes import environment
+            env,evidence=environment(r)
+            if evidence!='source_type' or env not in environments: continue
         membership=set(regions_for(r.get("latitude"),r.get("longitude")))&set(regions)
         if not membership:
             continue
@@ -78,6 +82,8 @@ def choose(stations,periods,regions,start,end,excluded,per_region=6,max_concepts
         selected={}
         for c,group in groups.items():
             items=[r for sid,r in group.items() if (site,c,sid) not in conflicts]
+            if required_position is not None and c in CORE:
+                items=[r for r in items if r.get("sublocation_identifier","").strip().casefold()==required_position.strip().casefold()]
             if not items:
                 continue
             selected[c]=min(items,key=lambda r:(

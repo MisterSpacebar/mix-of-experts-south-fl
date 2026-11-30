@@ -132,7 +132,7 @@ def usgs(bbox=DOMAIN, page_size=1000, max_pages=MAX_PAGES, conflict_sink=None):
                 raise AcquisitionError("USGS monitoring location missing canonical agency-qualified ID")
             name = p.get("monitoring_location_name") or p.get("site_name") or sid
             row = station("usgs_water", "USGS", sid, name, coords[1], coords[0],
-                          base, "monitoring location")
+                          base, str(p.get("monitoring_location_type") or p.get("site_type") or "monitoring location"))
             if row and inside(row["latitude"], row["longitude"], bbox):
                 rows.append(row)
         links = data.get("links") or []

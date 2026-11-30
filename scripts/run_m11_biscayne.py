@@ -95,7 +95,7 @@ def integration(out,bundles,findings):
     return report
 
 
-def run(out,config,resume=False,inventory=None):
+def run(out,config,resume=False,inventory=None,window_cache=None):
     out=Path(out)
     # Freeze source choices and protocol before any observation is fetched.
     config=dict(config)
@@ -174,7 +174,7 @@ def run(out,config,resume=False,inventory=None):
                     continue
         def history(p):
             m=fetch(ip/"history_plan.csv",p,execute=True,max_tasks=4,
-                    max_requests=request_count(group),delay_seconds=config["delay"],require_identity=True)
+                    max_requests=request_count(group),delay_seconds=config["delay"],require_identity=True,window_cache=window_cache)
             if attempt_is_throttled(m):
                 raise RuntimeError("USGS throttle; resume later")
             return m
@@ -242,6 +242,8 @@ def main():
     p.add_argument("--execute",action="store_true")
     p.add_argument("--resume",action="store_true")
     p.add_argument("--out",type=Path,required=True)
+    p.add_argument("--window-cache",type=Path,help="External certified request-window cache")
+    p.add_argument("--rate-log",type=Path,help="External USGS quota JSONL log and reserve guard")
     p.add_argument("--stations",type=Path)
     p.add_argument("--periods",type=Path)
     p.add_argument("--query",nargs=3,metavar=("SITE","DATE","CONCEPT"))
@@ -265,7 +267,15 @@ def main():
         print(json.dumps(DEFAULT,indent=2))
         print("Dry run; no network or files. --execute enables bounded acquisition.")
         return
-    run(a.out,DEFAULT,a.resume,(a.stations,a.periods) if a.stations else None)
+    for pth in (a.window_cache,a.rate_log):
+        if pth is not None and pth.resolve().is_relative_to(a.out.resolve()):
+            p.error("cache and quota log must be outside checkpoint root")
+    if a.rate_log:
+        from southfl.net import monitor_usgs
+        with monitor_usgs(a.rate_log):
+            run(a.out,DEFAULT,a.resume,(a.stations,a.periods) if a.stations else None,a.window_cache)
+    else:
+        run(a.out,DEFAULT,a.resume,(a.stations,a.periods) if a.stations else None,a.window_cache)
 
 
 if __name__=="__main__":
