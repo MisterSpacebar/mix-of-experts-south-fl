@@ -346,6 +346,14 @@ See [runbook](docs/M11_REGIMES_AND_ACQUISITION.md). No new acquisition required.
 python scripts/run_m11_regime_audit.py --verify-raw --out data/m11/regime_audit_v1
 ```
 
+## M12 — marine and estuarine expansion
+
+See [M12 runbook](docs/M12_MARINE_PIPELINE.md). Resumable NOAA and optional USGS acquisition, external raw archive, station and eligible regional evidence.
+
+```powershell
+python scripts/run_m12_marine.py --execute --resume --include-usgs --out data/m12/marine_v1 --raw data/raw/m12_noaa_v1
+```
+
 ## Documentation
 
 - [18-dataset source catalog](catalog/datasets.json)
