@@ -1,0 +1,12 @@
+site_id,region,environment,concept,category,subcategory,status,regional_pooling
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,water_quality,thermal_conditions,evaluated,False
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,oceanography,coastal_water_level,evaluated,False
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,oceanography,meteorological_forcing,evaluated,False
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,water_quality,thermal_conditions,evaluated,False
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,oceanography,coastal_water_level,evaluated,False
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,oceanography,meteorological_forcing,evaluated,False
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,water_quality,thermal_conditions,evaluated,False
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,oceanography,coastal_water_level,evaluated,False
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,oceanography,meteorological_forcing,evaluated,False
+NOAA-NDBC-42095,lower_keys,offshore_wave_buoy,water_temperature,water_quality,thermal_conditions,evaluated,False
+NOAA-NDBC-42095,lower_keys,offshore_wave_buoy,wave_height,oceanography,wave_conditions,evaluated,False

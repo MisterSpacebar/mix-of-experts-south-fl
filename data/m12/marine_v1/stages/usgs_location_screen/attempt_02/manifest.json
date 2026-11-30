@@ -1,0 +1,37 @@
+{
+  "n_candidate_metadata_before_cap": 4,
+  "n_metadata_candidates": 4,
+  "n_source_typed_estuary": 0,
+  "raw_records": [
+    {
+      "bytes": 2550,
+      "cache_key": "9730cbc68cfca28a0d1d613b394ef3ef44a5a97852843ff6dd45e754a0fe0086",
+      "retrieved_at_utc": "2026-11-30T06:32:10.328419+00:00",
+      "sha256": "8d65004e8c9beae8515340b6ac9d4ef730dc1fdc816ddbf20e967184ced5b98e",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/monitoring-locations/items?id=USGS-250802081035500&limit=2&f=json"
+    },
+    {
+      "bytes": 2917,
+      "cache_key": "2739a36e4794ef93de435a238761892618620f1e46cffc239a57da30115bf7e9",
+      "retrieved_at_utc": "2026-11-30T06:32:11.407044+00:00",
+      "sha256": "7e8e485e2c5fb4a1bd8d6451aca6d8d69583eca4b7bf401d9f34f55432173020",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/monitoring-locations/items?id=USGS-251003080435500&limit=2&f=json"
+    },
+    {
+      "bytes": 2805,
+      "cache_key": "6d42becbec675dd270de7b0f2cc0e28f753987a03a4e2a0161536c3d1ccd11d5",
+      "retrieved_at_utc": "2026-11-30T06:32:12.228689+00:00",
+      "sha256": "92e8c867788c3cb4042df3fc77a92dff2c1782d24b0df3724c5d5716a1ea4c1e",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/monitoring-locations/items?id=USGS-251253080320100&limit=2&f=json"
+    },
+    {
+      "bytes": 3072,
+      "cache_key": "4993c9135a3e6d2f2da0abc36445880c98c1240e211bdc3db0d5fc1027cf694b",
+      "retrieved_at_utc": "2026-11-30T06:32:13.040926+00:00",
+      "sha256": "8fadbc69bf37ca13aa1424d0005d991e5c7bf65904a133d7c37a60d876f99356",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v1/collections/monitoring-locations/items?id=USGS-251457080395802&limit=2&f=json"
+    }
+  ],
+  "source_inventory_sha256": "d8026fd6def49de808d34ddcd14e4cf788479e66b7ace8c784930011db677255",
+  "source_periods_sha256": "5c0eea5df2e7dabadbc76ef42ab945fc5c8936af3331032a721cc373cb374e96"
+}

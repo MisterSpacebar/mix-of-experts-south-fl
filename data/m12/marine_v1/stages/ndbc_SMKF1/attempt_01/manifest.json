@@ -1,0 +1,51 @@
+{
+  "historical_sensor_depth_verified": false,
+  "metadata": {
+    "latitude": 24.628,
+    "longitude": -81.109,
+    "platform_type": "fixed",
+    "source_name": "Sombrero Key, FL"
+  },
+  "pilot_complete_days": {
+    "ATMP": 0,
+    "PRES": 0,
+    "WSPD": 0,
+    "WTMP": 0
+  },
+  "qa": "CO-OPS zero flags, verified levels; NDBC historical archive sentinels and range screen",
+  "raw_records": [
+    {
+      "bytes": 273705,
+      "cache_key": "6c978d7856a1d1d29c32109234012a47801f289153b59dd278b91235945a9766",
+      "retrieved_at_utc": "2026-11-30T06:26:22.427992+00:00",
+      "sha256": "6a027910a94005d57f0366bb50e0b9d31f308ff58319b6be06541bee40ad3fb6",
+      "url": "https://www.ndbc.noaa.gov/activestations.xml"
+    },
+    {
+      "bytes": 342532,
+      "cache_key": "8a65e4953f22a6562f41d137b12864fa4bf7f5e0b6ff43968c67ed68e340143f",
+      "retrieved_at_utc": "2026-11-30T06:26:23.959213+00:00",
+      "sha256": "74ebd6434d62d05fcf1692c107de847242692d580502e600bd6a28c0be7a45a2",
+      "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/smkf1h2025.txt.gz"
+    }
+  ],
+  "regional_pooling_authorized": false,
+  "site_id": "NOAA-NDBC-SMKF1",
+  "station": {
+    "core": [
+      "WTMP",
+      "WSPD"
+    ],
+    "environment": "reef_adjacent_platform",
+    "id": "SMKF1",
+    "name": "Sombrero Key",
+    "optional": [
+      "PRES",
+      "ATMP"
+    ],
+    "region": "middle_keys",
+    "source": "ndbc"
+  },
+  "status": "core_pilot_insufficient",
+  "units": {}
+}

@@ -50,8 +50,10 @@ def prepare(out,raw,m11,excluded,offline=False):
     arc=Archive(raw/"location_metadata",offline=offline); records=[]; eligible=[]
     for c in candidates:
         site=c["site_id"]
+        # The OGC collection's queryable feature identity filter is "id", not
+        # "monitoring_location_id" (which is a non-filterable response property).
         url=url_with_params("https://api.waterdata.usgs.gov/ogcapi/v1/collections/monitoring-locations/items",
-                            {"monitoring_location_id":site,"limit":2,"f":"json"})
+                            {"id":site,"limit":2,"f":"json"})
         m=arc.read(url,lambda raw:official_location(raw,site))
         env,proof=environment(m)
         member=bool(set(REGIONS)&set(regions_for(m["latitude"],m["longitude"])))

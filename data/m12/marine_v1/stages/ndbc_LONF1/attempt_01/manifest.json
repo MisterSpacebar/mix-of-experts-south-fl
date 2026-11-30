@@ -1,0 +1,55 @@
+{
+  "historical_sensor_depth_verified": false,
+  "metadata": {
+    "latitude": 24.844,
+    "longitude": -80.864,
+    "platform_type": "fixed",
+    "source_name": "Long Key, FL"
+  },
+  "pilot_complete_days": {
+    "ATMP": 14,
+    "PRES": 14,
+    "WSPD": 14,
+    "WTMP": 0
+  },
+  "qa": "CO-OPS zero flags, verified levels; NDBC historical archive sentinels and range screen",
+  "raw_records": [
+    {
+      "bytes": 273705,
+      "cache_key": "6c978d7856a1d1d29c32109234012a47801f289153b59dd278b91235945a9766",
+      "retrieved_at_utc": "2026-11-30T06:26:22.427992+00:00",
+      "sha256": "6a027910a94005d57f0366bb50e0b9d31f308ff58319b6be06541bee40ad3fb6",
+      "url": "https://www.ndbc.noaa.gov/activestations.xml"
+    },
+    {
+      "bytes": 585836,
+      "cache_key": "b3250237dd43ecd117f9ea81e7b5e8fa59093473ed0acf046f99a00d6bf5f8d4",
+      "retrieved_at_utc": "2026-11-30T06:26:23.213259+00:00",
+      "sha256": "16c2ccf6204b28dcdee044440164a6e219fffd552059934ae161354695dd39d9",
+      "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/lonf1h2025.txt.gz"
+    }
+  ],
+  "regional_pooling_authorized": false,
+  "site_id": "NOAA-NDBC-LONF1",
+  "station": {
+    "core": [
+      "WTMP",
+      "WSPD"
+    ],
+    "environment": "coastal_marine_platform",
+    "id": "LONF1",
+    "name": "Long Key",
+    "optional": [
+      "PRES",
+      "ATMP"
+    ],
+    "region": "middle_keys",
+    "source": "ndbc"
+  },
+  "status": "core_pilot_insufficient",
+  "units": {
+    "air_pressure": "hPa",
+    "air_temperature": "degC",
+    "wind_speed": "m/s"
+  }
+}

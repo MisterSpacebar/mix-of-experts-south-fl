@@ -10,9 +10,26 @@ from southfl.marine_sources import Archive,coops_rows,ndbc_rows,ocean_rows,acqui
 from southfl.marine_regional import evaluate_bay
 from southfl.window_cache import WindowCache
 from southfl.observations import _row
+from southfl.m12_estuary import official_location
 from scripts.run_m12_marine import run,infer,previous_registry
 
 class MarineTests(unittest.TestCase):
+    def test_official_location_identity_query_uses_id_not_monitoring_location_id(self):
+        # Regression: the USGS OGC monitoring-locations collection only
+        # supports filtering by the feature "id" property; the response
+        # properties do not include "monitoring_location_id" at all, so the
+        # prior filter name returned HTTP 400 InvalidQuery against the real
+        # API even though offline fixtures never exercised the live query.
+        raw=json.dumps({"type":"FeatureCollection","features":[{
+            "type":"Feature","id":"USGS-251949080313101",
+            "properties":{"id":"USGS-251949080313101","site_type_code":"GW"},
+            "geometry":{"type":"Point","coordinates":[-80.525058950945,25.3306720443508]}}]}).encode()
+        m=official_location(raw,"USGS-251949080313101")
+        self.assertEqual(m["site_id"],"USGS-251949080313101")
+        self.assertAlmostEqual(m["latitude"],25.3306720443508)
+        self.assertAlmostEqual(m["longitude"],-80.525058950945)
+        self.assertEqual(m["location_type"],"GW")
+
     def test_coops_flags(self):
         raw={"metadata":{"id":"8723970"},"data":[
             {"t":"2025-01-01 00:00","v":"0.2","f":"0,0,0,0","q":"v"},

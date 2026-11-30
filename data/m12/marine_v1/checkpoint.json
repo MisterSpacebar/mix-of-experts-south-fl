@@ -1,0 +1,484 @@
+{
+  "config": {
+    "end": "2025-12-31",
+    "include_usgs": true,
+    "m11_audit_manifest_sha256": "1b6e3cd9c46a9a0dfaec61fdafb707b909ae6df7fc479175cbbc30b252c0c189",
+    "m11_checkpoint_sha256": "960e9a80b3efeeaea3fe561407bc2765cef1c4b66eff567aae2e4d3ac00d1fcc",
+    "m11_registry_sha256": "b5397bc8ec412411811558a201b8d31b45e708b956cdeff6c711e2c321141b54",
+    "nps_archive_year": 2024,
+    "protocol": "m12_noaa_archive_2025_v1",
+    "raw_root": "data\\raw\\m12_noaa_v1",
+    "start": "2025-01-01",
+    "stations": [
+      {
+        "core": [
+          "water_temperature",
+          "water_level"
+        ],
+        "environment": "coastal_gauge",
+        "id": "8723970",
+        "name": "Vaca Key, Florida Bay",
+        "optional": [
+          "salinity",
+          "air_temperature"
+        ],
+        "region": "florida_bay",
+        "source": "coops"
+      },
+      {
+        "core": [
+          "water_temperature",
+          "water_level"
+        ],
+        "environment": "coastal_gauge",
+        "id": "8724580",
+        "name": "Key West",
+        "optional": [
+          "salinity",
+          "air_temperature"
+        ],
+        "region": "lower_keys",
+        "source": "coops"
+      },
+      {
+        "core": [
+          "water_temperature",
+          "water_level"
+        ],
+        "environment": "coastal_gauge",
+        "id": "8723214",
+        "name": "Virginia Key",
+        "optional": [
+          "salinity",
+          "air_temperature"
+        ],
+        "region": "central_south_biscayne",
+        "source": "coops"
+      },
+      {
+        "core": [
+          "WTMP",
+          "WSPD"
+        ],
+        "environment": "coastal_marine_platform",
+        "id": "LONF1",
+        "name": "Long Key",
+        "optional": [
+          "PRES",
+          "ATMP"
+        ],
+        "region": "middle_keys",
+        "source": "ndbc"
+      },
+      {
+        "core": [
+          "WTMP",
+          "WSPD"
+        ],
+        "environment": "reef_adjacent_platform",
+        "id": "SMKF1",
+        "name": "Sombrero Key",
+        "optional": [
+          "PRES",
+          "ATMP"
+        ],
+        "region": "middle_keys",
+        "source": "ndbc"
+      },
+      {
+        "core": [
+          "WTMP",
+          "WSPD"
+        ],
+        "environment": "reef_adjacent_platform",
+        "id": "SANF1",
+        "name": "Sand Key",
+        "optional": [
+          "PRES",
+          "ATMP"
+        ],
+        "region": "lower_keys",
+        "source": "ndbc"
+      },
+      {
+        "core": [
+          "WTMP",
+          "WVHT"
+        ],
+        "environment": "offshore_wave_buoy",
+        "id": "42095",
+        "name": "Satan Shoal",
+        "optional": [],
+        "region": "lower_keys",
+        "source": "ndbc"
+      },
+      {
+        "core": [
+          "SAL",
+          "OTMP"
+        ],
+        "environment": "nps_bay_monitoring",
+        "id": "BKYF1",
+        "name": "Buoy Key",
+        "optional": [],
+        "program": "Everglades National Park",
+        "program_source": "https://www.ndbc.noaa.gov/station_page.php?station=BKYF1",
+        "region": "florida_bay",
+        "source": "ndbc_ocean",
+        "year": 2024
+      },
+      {
+        "core": [
+          "SAL",
+          "OTMP"
+        ],
+        "environment": "nps_bay_monitoring",
+        "id": "BNKF1",
+        "name": "Butternut Key",
+        "optional": [],
+        "program": "Everglades National Park",
+        "program_source": "https://www.ndbc.noaa.gov/station_page.php?station=BNKF1",
+        "region": "florida_bay",
+        "source": "ndbc_ocean",
+        "year": 2024
+      },
+      {
+        "core": [
+          "SAL",
+          "OTMP"
+        ],
+        "environment": "nps_bay_monitoring",
+        "id": "DKKF1",
+        "name": "Duck Key",
+        "optional": [],
+        "program": "Everglades National Park",
+        "program_source": "https://www.ndbc.noaa.gov/station_page.php?station=DKKF1",
+        "region": "florida_bay",
+        "source": "ndbc_ocean",
+        "year": 2024
+      },
+      {
+        "core": [
+          "SAL",
+          "OTMP"
+        ],
+        "environment": "nps_bay_monitoring",
+        "id": "MDKF1",
+        "name": "Middle Key",
+        "optional": [],
+        "program": "Everglades National Park",
+        "program_source": "https://www.ndbc.noaa.gov/station_page.php?station=MDKF1",
+        "region": "florida_bay",
+        "source": "ndbc_ocean",
+        "year": 2024
+      },
+      {
+        "core": [
+          "SAL",
+          "OTMP"
+        ],
+        "environment": "nps_bay_monitoring",
+        "id": "MUKF1",
+        "name": "Murray Key",
+        "optional": [],
+        "program": "Everglades National Park",
+        "program_source": "https://www.ndbc.noaa.gov/station_page.php?station=MUKF1",
+        "region": "florida_bay",
+        "source": "ndbc_ocean",
+        "year": 2024
+      },
+      {
+        "core": [
+          "SAL",
+          "OTMP"
+        ],
+        "environment": "nps_bay_monitoring",
+        "id": "PKYF1",
+        "name": "Peterson Key",
+        "optional": [],
+        "program": "Everglades National Park",
+        "program_source": "https://www.ndbc.noaa.gov/station_page.php?station=PKYF1",
+        "region": "florida_bay",
+        "source": "ndbc_ocean",
+        "year": 2024
+      }
+    ]
+  },
+  "stages": {
+    "coops_8723214": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "97acb26c17c6860dd95d9ef92e8797df0b6f786a3cf9b1f36fe8ccbcf4874645",
+        "manifest.json": "35abda942192507bbd8c73621b8cddc0c69fd2f5c9083a31e98943868c05169d",
+        "models.json": "592447b819b53fb6e61a497e0d07454ca922c7425ff2fd14a5a311d79ccc141a",
+        "predictions.csv": "57b8ac58cb321bf95c3f58c984b4a2ee03200db123dd1147c45407a99ccd0bcf"
+      },
+      "path": "stages/coops_8723214/attempt_01",
+      "status": "complete"
+    },
+    "coops_8723970": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "b537cb12b509b5efaf35e92c980cfa9e1f781951dd407f6f84ceab921601067d",
+        "manifest.json": "72b1cacd63e020555dfc2cd481ed58c2025935d557dcf1fb844851a5c6e15abf",
+        "models.json": "cf1db6073a136940085e43dad08683615095d64b66ee7a603963971fcfee118b",
+        "predictions.csv": "65922d713cccccea9187725a8ac0f9cc6c91e76684dc84f496c70a61ba938daf"
+      },
+      "path": "stages/coops_8723970/attempt_01",
+      "status": "complete"
+    },
+    "coops_8724580": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "6b6173aabd1abbbaf51b29845e52665a40f5b2acae9a7b122310ad547ba940e3",
+        "manifest.json": "345d35988c230c87dcbb3afa708a571ab3d6a92e64d16949c7f4359309c13bd0",
+        "models.json": "3a0ff1149f8c2483bf96d4c20e626ff521fa64923cd8a387dd4686aaafd2f524",
+        "predictions.csv": "a19226fc9bd64d22dcd5a248feaf1cbb1702512049665f6463b4a265ea500444"
+      },
+      "path": "stages/coops_8724580/attempt_01",
+      "status": "complete"
+    },
+    "integration": {
+      "attempt": 1,
+      "dependencies": {
+        "coops_8723214": {
+          "daily.csv": "97acb26c17c6860dd95d9ef92e8797df0b6f786a3cf9b1f36fe8ccbcf4874645",
+          "manifest.json": "35abda942192507bbd8c73621b8cddc0c69fd2f5c9083a31e98943868c05169d",
+          "models.json": "592447b819b53fb6e61a497e0d07454ca922c7425ff2fd14a5a311d79ccc141a",
+          "predictions.csv": "57b8ac58cb321bf95c3f58c984b4a2ee03200db123dd1147c45407a99ccd0bcf"
+        },
+        "coops_8723970": {
+          "daily.csv": "b537cb12b509b5efaf35e92c980cfa9e1f781951dd407f6f84ceab921601067d",
+          "manifest.json": "72b1cacd63e020555dfc2cd481ed58c2025935d557dcf1fb844851a5c6e15abf",
+          "models.json": "cf1db6073a136940085e43dad08683615095d64b66ee7a603963971fcfee118b",
+          "predictions.csv": "65922d713cccccea9187725a8ac0f9cc6c91e76684dc84f496c70a61ba938daf"
+        },
+        "coops_8724580": {
+          "daily.csv": "6b6173aabd1abbbaf51b29845e52665a40f5b2acae9a7b122310ad547ba940e3",
+          "manifest.json": "345d35988c230c87dcbb3afa708a571ab3d6a92e64d16949c7f4359309c13bd0",
+          "models.json": "3a0ff1149f8c2483bf96d4c20e626ff521fa64923cd8a387dd4686aaafd2f524",
+          "predictions.csv": "a19226fc9bd64d22dcd5a248feaf1cbb1702512049665f6463b4a265ea500444"
+        },
+        "ndbc_42095": {
+          "daily.csv": "afdf6def9e031eb93513fba9bfd4a0d4beadca76df1fa380ed6d9c3486f31b7e",
+          "manifest.json": "353329d9b28548bb21c8fb28202ae1bad70bf44df389a0e1c2c5339c930736e4",
+          "models.json": "879a1dc1aa3940814d555a63245219acd5f31183855e3a297095157c9d849444",
+          "predictions.csv": "69d61395d0a3ffca2e4c0d066b8598a1cba51e3db46995d11cf3887115da8cfa"
+        },
+        "ndbc_LONF1": {
+          "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+          "manifest.json": "299d0f3fce4c5879cfb3cc0e583f5aac055a39e90e7fb1620751642dc559b3a4",
+          "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+          "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+        },
+        "ndbc_SANF1": {
+          "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+          "manifest.json": "52924712ce8e9f549792b0ea90c651ba00e08a624d3c16383c5c02863aeff7f5",
+          "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+          "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+        },
+        "ndbc_SMKF1": {
+          "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+          "manifest.json": "fdd71ac325f92687be5035083f9a03a08f5e322127f7af18a5baf5a7ca55cbe1",
+          "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+          "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+        },
+        "ndbc_ocean_BKYF1": {
+          "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+          "manifest.json": "37c8315138788b41c25c18b9de815d1b3317f1607f1e45c50dcf4c5b2f106596",
+          "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+          "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+        },
+        "ndbc_ocean_BNKF1": {
+          "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+          "manifest.json": "81acb8e6212431eb59f656c70b1ffc299d6959767d76097e39fbea34a17d81af",
+          "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+          "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+        },
+        "ndbc_ocean_DKKF1": {
+          "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+          "manifest.json": "2769b1ef4132d2beb99a3f86acebdb0a7c7ae1466a00d8e5b95600e4dbc53c5f",
+          "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+          "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+        },
+        "ndbc_ocean_MDKF1": {
+          "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+          "manifest.json": "3e13cc6ae0e8045164b4fcff4acce61d07b4b50b7303d664b177ee79c67b37c1",
+          "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+          "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+        },
+        "ndbc_ocean_MUKF1": {
+          "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+          "manifest.json": "d444310f6d84ce8de0807bc82991725251e2ff47ceda06939bfb2546d98ac3b8",
+          "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+          "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+        },
+        "ndbc_ocean_PKYF1": {
+          "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+          "manifest.json": "2b4cea72af28faa89c55d80afec26b80cae03f3b56a58b1ef21d742a2d651529",
+          "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+          "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+        },
+        "usgs_location_screen": {
+          "location_screen.csv": "672cfc4a7baba78cda273a1432300576a88cba8ed234f016a1b850443ce1b1f3",
+          "manifest.json": "c461e600496c560287c64bd2baaa404b09d435976bc850439576c35d99e76116",
+          "parameter_periods.csv": "3bc571a22397a9127eda8472cf8c27727de4e8b89ccce7eae9b0c709f0a3d143",
+          "stations.csv": "d68717f8f281953034e673067ac8fe310eab02373b2c4e06cef9dfa95f3224fd"
+        }
+      },
+      "files": {
+        "atlas.html": "9fce1f710699e363ec908fbb1689aae8e23468084eed838e2cd46fd1a006a43e",
+        "bay_cohort_audit.csv": "5baa52b49b583329b9bbda6463891f3a545279a7d435ae05d7a079cee6a5f101",
+        "bay_fold_models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "bay_metrics.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c",
+        "bay_paired_comparisons.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c",
+        "bay_predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c",
+        "concept_coverage.csv": "ce07ca9b454b29de221852c3017a6588d54466ee8125c64c2f43be5af689909d",
+        "expert_registry.csv": "b1d2e8be27266b82fb690f9f1bf7bdc7e889c0459fcbb8f89679c94b81876518",
+        "manifest.json": "d6f106a3fb9b7dc64719bcb07867e06c532e41bf74349742f62b8edd95b72021",
+        "metrics.csv": "87d67ebc09c8d30ebab00f776ff5f2a31c6215dff7fe7c7aa4ef9332b4ef8cf2",
+        "paired_comparisons.csv": "36ef20f5c195f99de48d21361656e0d2e460d4237530b2f24c33e130739305e6",
+        "raw_manifest.json": "4a4685458185e51ac0f21b2debcd758fff4f356562326d00109d79e3c21a0925",
+        "source_leads.csv": "b204bdbaedd1d3fba55240580709d2d0a972811b789e5e3360457f6f152c8b45",
+        "station_inventory.csv": "56ff0ad9f074b51a0cfa40460259564519c13a6da11d096759d602318892dcea"
+      },
+      "path": "stages/integration/attempt_01",
+      "status": "complete"
+    },
+    "ndbc_42095": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "afdf6def9e031eb93513fba9bfd4a0d4beadca76df1fa380ed6d9c3486f31b7e",
+        "manifest.json": "353329d9b28548bb21c8fb28202ae1bad70bf44df389a0e1c2c5339c930736e4",
+        "models.json": "879a1dc1aa3940814d555a63245219acd5f31183855e3a297095157c9d849444",
+        "predictions.csv": "69d61395d0a3ffca2e4c0d066b8598a1cba51e3db46995d11cf3887115da8cfa"
+      },
+      "path": "stages/ndbc_42095/attempt_01",
+      "status": "complete"
+    },
+    "ndbc_LONF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+        "manifest.json": "299d0f3fce4c5879cfb3cc0e583f5aac055a39e90e7fb1620751642dc559b3a4",
+        "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+      },
+      "path": "stages/ndbc_LONF1/attempt_01",
+      "status": "complete"
+    },
+    "ndbc_SANF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+        "manifest.json": "52924712ce8e9f549792b0ea90c651ba00e08a624d3c16383c5c02863aeff7f5",
+        "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+      },
+      "path": "stages/ndbc_SANF1/attempt_01",
+      "status": "complete"
+    },
+    "ndbc_SMKF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+        "manifest.json": "fdd71ac325f92687be5035083f9a03a08f5e322127f7af18a5baf5a7ca55cbe1",
+        "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+      },
+      "path": "stages/ndbc_SMKF1/attempt_01",
+      "status": "complete"
+    },
+    "ndbc_ocean_BKYF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+        "manifest.json": "37c8315138788b41c25c18b9de815d1b3317f1607f1e45c50dcf4c5b2f106596",
+        "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+      },
+      "path": "stages/ndbc_ocean_BKYF1/attempt_01",
+      "status": "complete"
+    },
+    "ndbc_ocean_BNKF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+        "manifest.json": "81acb8e6212431eb59f656c70b1ffc299d6959767d76097e39fbea34a17d81af",
+        "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+      },
+      "path": "stages/ndbc_ocean_BNKF1/attempt_01",
+      "status": "complete"
+    },
+    "ndbc_ocean_DKKF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+        "manifest.json": "2769b1ef4132d2beb99a3f86acebdb0a7c7ae1466a00d8e5b95600e4dbc53c5f",
+        "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+      },
+      "path": "stages/ndbc_ocean_DKKF1/attempt_01",
+      "status": "complete"
+    },
+    "ndbc_ocean_MDKF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+        "manifest.json": "3e13cc6ae0e8045164b4fcff4acce61d07b4b50b7303d664b177ee79c67b37c1",
+        "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+      },
+      "path": "stages/ndbc_ocean_MDKF1/attempt_01",
+      "status": "complete"
+    },
+    "ndbc_ocean_MUKF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+        "manifest.json": "d444310f6d84ce8de0807bc82991725251e2ff47ceda06939bfb2546d98ac3b8",
+        "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+      },
+      "path": "stages/ndbc_ocean_MUKF1/attempt_01",
+      "status": "complete"
+    },
+    "ndbc_ocean_PKYF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "a6b06a32179b8375822bd0a94fb9eaeb61323c999731df917e4b0e87a0168dc3",
+        "manifest.json": "2b4cea72af28faa89c55d80afec26b80cae03f3b56a58b1ef21d742a2d651529",
+        "models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+        "predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c"
+      },
+      "path": "stages/ndbc_ocean_PKYF1/attempt_01",
+      "status": "complete"
+    },
+    "usgs_location_screen": {
+      "attempt": 2,
+      "dependencies": {},
+      "files": {
+        "location_screen.csv": "672cfc4a7baba78cda273a1432300576a88cba8ed234f016a1b850443ce1b1f3",
+        "manifest.json": "c461e600496c560287c64bd2baaa404b09d435976bc850439576c35d99e76116",
+        "parameter_periods.csv": "3bc571a22397a9127eda8472cf8c27727de4e8b89ccce7eae9b0c709f0a3d143",
+        "stations.csv": "d68717f8f281953034e673067ac8fe310eab02373b2c4e06cef9dfa95f3224fd"
+      },
+      "path": "stages/usgs_location_screen/attempt_02",
+      "status": "complete"
+    }
+  }
+}

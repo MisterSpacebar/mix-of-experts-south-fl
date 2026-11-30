@@ -1,0 +1,55 @@
+{
+  "historical_sensor_depth_verified": false,
+  "metadata": {
+    "latitude": 24.456,
+    "longitude": -81.877,
+    "platform_type": "fixed",
+    "source_name": "Sand Key, FL"
+  },
+  "pilot_complete_days": {
+    "ATMP": 14,
+    "PRES": 14,
+    "WSPD": 14,
+    "WTMP": 0
+  },
+  "qa": "CO-OPS zero flags, verified levels; NDBC historical archive sentinels and range screen",
+  "raw_records": [
+    {
+      "bytes": 273705,
+      "cache_key": "6c978d7856a1d1d29c32109234012a47801f289153b59dd278b91235945a9766",
+      "retrieved_at_utc": "2026-11-30T06:26:22.427992+00:00",
+      "sha256": "6a027910a94005d57f0366bb50e0b9d31f308ff58319b6be06541bee40ad3fb6",
+      "url": "https://www.ndbc.noaa.gov/activestations.xml"
+    },
+    {
+      "bytes": 606044,
+      "cache_key": "a4dee40b43c4e999c3f626875e8cd904579e318a81ec1ca21a61de6c0ab7d3d3",
+      "retrieved_at_utc": "2026-11-30T06:26:25.010952+00:00",
+      "sha256": "33e5ae640b5f4a2368cf9a5684ec550202d9649dd1e46daf36e7b722a0269239",
+      "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/sanf1h2025.txt.gz"
+    }
+  ],
+  "regional_pooling_authorized": false,
+  "site_id": "NOAA-NDBC-SANF1",
+  "station": {
+    "core": [
+      "WTMP",
+      "WSPD"
+    ],
+    "environment": "reef_adjacent_platform",
+    "id": "SANF1",
+    "name": "Sand Key",
+    "optional": [
+      "PRES",
+      "ATMP"
+    ],
+    "region": "lower_keys",
+    "source": "ndbc"
+  },
+  "status": "core_pilot_insufficient",
+  "units": {
+    "air_pressure": "hPa",
+    "air_temperature": "degC",
+    "wind_speed": "m/s"
+  }
+}

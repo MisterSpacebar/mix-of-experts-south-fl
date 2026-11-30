@@ -1,0 +1,35 @@
+{
+  "metadata": {
+    "latitude": 24.918,
+    "longitude": -80.747,
+    "platform_type": "fixed",
+    "source_name": "Peterson Key, FL"
+  },
+  "raw_records": [
+    {
+      "bytes": 273705,
+      "cache_key": "6c978d7856a1d1d29c32109234012a47801f289153b59dd278b91235945a9766",
+      "retrieved_at_utc": "2026-11-30T06:26:22.427992+00:00",
+      "sha256": "6a027910a94005d57f0366bb50e0b9d31f308ff58319b6be06541bee40ad3fb6",
+      "url": "https://www.ndbc.noaa.gov/activestations.xml"
+    }
+  ],
+  "site_id": "NOAA-NDBC_OCEAN-PKYF1",
+  "source_url": "https://www.ndbc.noaa.gov/data/historical/ocean/pkyf1o2024.txt.gz",
+  "station": {
+    "core": [
+      "SAL",
+      "OTMP"
+    ],
+    "environment": "nps_bay_monitoring",
+    "id": "PKYF1",
+    "name": "Peterson Key",
+    "optional": [],
+    "program": "Everglades National Park",
+    "program_source": "https://www.ndbc.noaa.gov/station_page.php?station=PKYF1",
+    "region": "florida_bay",
+    "source": "ndbc_ocean",
+    "year": 2024
+  },
+  "status": "annual_archive_not_found"
+}

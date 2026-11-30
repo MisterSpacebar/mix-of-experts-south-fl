@@ -1,0 +1,6 @@
+agency,program,url,concepts,status
+NPS,Florida Bay Monitoring Program,https://www.nps.gov/ever/learn/nature/flbaymon.htm,salinity;temperature;water level;rainfall,NDBC ocean archive integrated; full NPS original archive export pending
+FDEP,Aquatic Preserve continuous monitoring,https://data.florida-seacar.org/programs/details/10004,salinity;temperature;DO;pH;turbidity,15-minute program; agency export adapter pending
+SFWMD,DBHYDRO,https://sfwmd.gov/science-data/dbhydro,salinity;hydrology;water quality,source-specific export and QA pending
+FKNMS/FIU,Water Quality Monitoring Project,https://gis.myfwc.com/FKNMS_WQPP/waterqualitymonitoring.htm,nutrients;salinity;DO;chlorophyll,monthly/quarterly surveys; not daily FCM targets
+NOAA,Sanctuary monitoring programs,https://sanctuaries.noaa.gov/science/monitoring/mi_fknms.html,coral condition;reef temperature;physical monitoring,direct ecological and reef-depth observations not acquired

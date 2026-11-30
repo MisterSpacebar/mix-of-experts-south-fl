@@ -1,0 +1,696 @@
+{
+  "complete_days": 365,
+  "concepts": [
+    "water_temperature",
+    "water_level",
+    "air_temperature"
+  ],
+  "historical_sensor_depth_verified": false,
+  "metadata": {
+    "current_sensor_metadata": {
+      "self": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8724580/sensors.json",
+      "sensors": [
+        {
+          "dcp": 3,
+          "elevation": 11.13,
+          "message": "",
+          "name": "Wind",
+          "refdatum": "Site Elevation",
+          "sensorID": "C1",
+          "status": 1
+        },
+        {
+          "dcp": 1,
+          "elevation": 1.51,
+          "message": "",
+          "name": "Air Temperature",
+          "refdatum": "Site Elevation",
+          "sensorID": "D1",
+          "status": 1
+        },
+        {
+          "dcp": 1,
+          "elevation": -0.85,
+          "message": "",
+          "name": "Water Temperature",
+          "refdatum": "MLLW",
+          "sensorID": "E1",
+          "status": 1
+        },
+        {
+          "dcp": 1,
+          "elevation": 4.14,
+          "message": "",
+          "name": "Barometric Pressure",
+          "refdatum": "MSL",
+          "sensorID": "F1",
+          "status": 1
+        },
+        {
+          "dcp": 0,
+          "elevation": 3.71,
+          "message": "",
+          "name": "site",
+          "refdatum": "MSL",
+          "sensorID": "site",
+          "status": 1
+        },
+        {
+          "dcp": 1,
+          "elevation": null,
+          "message": "",
+          "name": "Tsunami WL",
+          "refdatum": "",
+          "sensorID": "U1",
+          "status": 1
+        },
+        {
+          "dcp": 1,
+          "elevation": null,
+          "message": "",
+          "name": "Microwave WL",
+          "refdatum": "",
+          "sensorID": "Y1",
+          "status": 1
+        }
+      ],
+      "units": "meters"
+    },
+    "latitude": 24.5557,
+    "longitude": -81.8079,
+    "source_name": "Key West"
+  },
+  "pilot_complete_days": {
+    "air_temperature": 14,
+    "salinity": 0,
+    "water_level": 14,
+    "water_temperature": 14
+  },
+  "qa": "CO-OPS zero flags, verified levels; NDBC historical archive sentinels and range screen",
+  "raw_records": [
+    {
+      "bytes": 4289,
+      "cache_key": "dd14be38a8f66a9e8e509e2d2b6b60ffce53eb01b4e950fed12da5f4e39f5b6e",
+      "retrieved_at_utc": "2026-11-30T06:24:07.751062+00:00",
+      "sha256": "1e012522737e377a0ed4cf8a05dc67d78dd810eb821b0a5230c244b4710bfd18",
+      "url": "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations/8724580.json?expand=sensors&units=metric"
+    },
+    {
+      "bytes": 168088,
+      "cache_key": "e3db6f204940f63ece6218d97583185a7063981b88a6f67ba5bba74fd8e3dc62",
+      "retrieved_at_utc": "2026-11-30T06:24:08.474723+00:00",
+      "sha256": "af411ae073b9859bca9524bdc92e8be8d5fd9d5a41d4825023f37e7096f4a630",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250101&end_date=20250114&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 253166,
+      "cache_key": "6429e55d7649edf172ca2f426f760b064a4a9b7d976a3bcb03a7e6633951cc82",
+      "retrieved_at_utc": "2026-11-30T06:24:09.441995+00:00",
+      "sha256": "5e2473ea77d4a8916790bfebcad4b8070b3f0e3a29c099b2b2a77aab42a217be",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250101&end_date=20250114&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 115,
+      "cache_key": "1096e94be946ef698a269f63f49d86acce35a6780350275dc41df0db8b5197e8",
+      "retrieved_at_utc": "2026-11-30T06:24:10.053110+00:00",
+      "sha256": "500bdf8b7540e3b178fa94711e95e7bd7633578dac4778da5faed9dc45cbfb0f",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=salinity&begin_date=20250101&end_date=20250114&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168088,
+      "cache_key": "cfd8d5a07ecf44b8c5a4ca74e18845fa7e5af7b9bb1ebd0ab7b4dd0e485b30bd",
+      "retrieved_at_utc": "2026-11-30T06:24:10.742061+00:00",
+      "sha256": "e208a5694022a432e18ccf9fa995ac3c19ddc2dbd367705ee7c3f965446c1d22",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250101&end_date=20250114&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "629ccdf7cb1648b2eb51bc5f1bee24f99691fcacaf396bc11361fd418b19d8c0",
+      "retrieved_at_utc": "2026-11-30T06:24:11.470199+00:00",
+      "sha256": "e7d6eb84001b417f6c894ba822199d7bb8a1c4d24e760d1c3e16951bee51f787",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250115&end_date=20250128&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "4a53e302bab0cabf3ef4568794ddefbcca568e1aa5648e4504d94a96ae24c5f6",
+      "retrieved_at_utc": "2026-11-30T06:24:12.580807+00:00",
+      "sha256": "6b0b68c3335a0bb29fd96087b8928731a9b052a282770d6a8129d604950f7a36",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250129&end_date=20250211&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168030,
+      "cache_key": "48452325f039a8427d581ac75bbc96e0b41710423aba7ea0dbbdce9c76d5a3e4",
+      "retrieved_at_utc": "2026-11-30T06:24:13.250363+00:00",
+      "sha256": "6e28206fa2d56d61281ad04e4d53c296b0ee994af7d2e8d2ea1ee1f408317c47",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250212&end_date=20250225&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168012,
+      "cache_key": "3f8092186ad0872b3607b7e76709a5a9e0b9d2c29c8fe174c50a0195b7dc3ed7",
+      "retrieved_at_utc": "2026-11-30T06:24:13.943835+00:00",
+      "sha256": "2ace1016b7bcf44dcd4906bd83709ee58d205e873ab06cfe796913f8690f523a",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250226&end_date=20250311&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168084,
+      "cache_key": "e78c708c376984fdd11c3ee42a12bdde0f27f863df40935bbbb7eaeac1bccfc1",
+      "retrieved_at_utc": "2026-11-30T06:24:14.831963+00:00",
+      "sha256": "a36e486316f4d2feed2313ae7bc33949578f73644754143b519cc33534334634",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250312&end_date=20250325&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "242e24a0b65a3a08710bca0d895486484a888746d444f6bbd4e42128a6a37a79",
+      "retrieved_at_utc": "2026-11-30T06:24:15.833499+00:00",
+      "sha256": "86ee292a3f682b01667462a80051b6a9ed138e77f5cf7a9dec227dcf4ab2c287",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250326&end_date=20250408&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "ed3639bedec51ec281811c90a54b91b95c883f0af41aff04d2c1d52ad8bdf41e",
+      "retrieved_at_utc": "2026-11-30T06:24:16.563993+00:00",
+      "sha256": "c398caf99646d2dee5460caf11aca1abc3c620ce30a8f61eaa83b9c34f4f0474",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250409&end_date=20250422&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "78920521c0e994d0b9855e8d3f2d4e7afaee23b03fbf56378753f355e0eb414d",
+      "retrieved_at_utc": "2026-11-30T06:24:17.435968+00:00",
+      "sha256": "65efd1de74a37e29c43995714192373494f2987798f8da5a656899038d2ab78f",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250423&end_date=20250506&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "f1f80e60a7f8214f9babc5b0ffec675bfbbd6624df4aa9da13c0f3d9df9f47e8",
+      "retrieved_at_utc": "2026-11-30T06:24:18.105195+00:00",
+      "sha256": "a1864799fa0b26f7c4a3e68c81f6f4e6eb2d8e5a970ab4fed49a88e87e64193a",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250507&end_date=20250520&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "4f30be932986950ca6a879da78873347d672b93a661ec6199d203474bd0599e1",
+      "retrieved_at_utc": "2026-11-30T06:24:18.810057+00:00",
+      "sha256": "3b84de7c22e3cccbb1eb1f2312d3ff5b7341406c2ad6997ca71843c3265de71b",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250521&end_date=20250603&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "032a68cdab6cf92cffad4bcdb38939df70de5381f130be3b2e501b29a78f0add",
+      "retrieved_at_utc": "2026-11-30T06:24:19.491779+00:00",
+      "sha256": "bccfcf2f2127090b2a74d4be08dc82b37fd2ab9c0474b45c0641186349a9214e",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250604&end_date=20250617&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "d126568b856a37d01c9a5774fb70b33c0f8ac6288700799a7809de1a97a720e1",
+      "retrieved_at_utc": "2026-11-30T06:24:20.407883+00:00",
+      "sha256": "837028f1cf658db6a9b915d56be6a17d1007cf59835dc5ce836d45a9c6dbdc08",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250618&end_date=20250701&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "55201267873a216c5478e2dcff08957f9d3e840e90c7a3d1bd55f09faa196b36",
+      "retrieved_at_utc": "2026-11-30T06:24:21.833094+00:00",
+      "sha256": "cb78ed34773d44212426774208950cfc776fb30ea8d3b926a0b271e1b71ad694",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250702&end_date=20250715&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "e78c2a879eea92c17158fb4c3b6d2b7d5b5b42aba60645b9b83cc1d351a3691d",
+      "retrieved_at_utc": "2026-11-30T06:24:22.624596+00:00",
+      "sha256": "ac535faea57632c6f989bb6e60d7a724f48d61ee1a241694907fd2eb51cc5169",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250716&end_date=20250729&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168024,
+      "cache_key": "fbd9cfa5392c6de14b82492061d6f1b5197901c3c7458c72e1c3622c79db78f2",
+      "retrieved_at_utc": "2026-11-30T06:24:23.521951+00:00",
+      "sha256": "2785e41e83cee628882b1ebb9445fbfea43f7456bfd4139d7e6cf620a85a5617",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250730&end_date=20250812&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168088,
+      "cache_key": "b60a6a357fb481ac9734efd1b73fe6da05ef830aaaf28ef080faca469e76f18f",
+      "retrieved_at_utc": "2026-11-30T06:24:24.206328+00:00",
+      "sha256": "f5036c70ab69e734171e05733c6bac353e7709008f133419dd9356a53fd95d91",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250813&end_date=20250826&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "4a6834adae2082ebb55510e1538b3692b46282fd4b63e89b0691694d8d481103",
+      "retrieved_at_utc": "2026-11-30T06:24:25.078242+00:00",
+      "sha256": "2f0f8963e15449750421b4c7d90bb0e88c12d7640eec48a9a57b34bf8ae55a35",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250827&end_date=20250909&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "00ef41c9fc4d524506f71706e0836fb5dcc208fe6123609e990768e19b2d7c2a",
+      "retrieved_at_utc": "2026-11-30T06:24:26.008505+00:00",
+      "sha256": "af27241ad497be5cd5833591dcac2a9b64f377fbc9b74071abeced48a88c59c7",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250910&end_date=20250923&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168076,
+      "cache_key": "a11cdf4b6605293e17f17a38d866aff47f112702264867ae94ea82287dc485a6",
+      "retrieved_at_utc": "2026-11-30T06:24:26.739608+00:00",
+      "sha256": "640835c040cb36036a588ffa1658e87f5d10307b3ffc0b3f71289a656169ec30",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20250924&end_date=20251007&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168084,
+      "cache_key": "5d57cb27fc489af7c8579a556ed08c266eb4aef109df0f3a0753586337e767ef",
+      "retrieved_at_utc": "2026-11-30T06:24:27.415104+00:00",
+      "sha256": "821f6ec6f6e1178c71d4be7ce688d43c885eb078ba4bf9e5ce2148240a6fcc74",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20251008&end_date=20251021&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "cdf95d9377620bce522e42ef902955eb8353a18eaf4ffa1c7beff1e36609f9bf",
+      "retrieved_at_utc": "2026-11-30T06:24:28.602741+00:00",
+      "sha256": "5bd3c4a9a1dffbf833d6755be807aaf7a1c4661881d5f3539eb86b05ce4e4cec",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20251022&end_date=20251104&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "f42d0cd3df3156e1d6bfe60d923c02af737cec9807df3fb69f3ab7ede9a1e032",
+      "retrieved_at_utc": "2026-11-30T06:24:29.385526+00:00",
+      "sha256": "bc8d48be47bf236ad8455acd3ed924b7e3528e521843fffd5e843b81dae61e1f",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20251105&end_date=20251118&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "28ee7bde9fc35db7ec5f7b7cfc55ee0be46e095c4b2240cc9dae9cfa49f882e5",
+      "retrieved_at_utc": "2026-11-30T06:24:30.134230+00:00",
+      "sha256": "5734ff04424452bd4eb7c6af949066847099ed8ad2ec21540f027fd6c33d878b",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20251119&end_date=20251202&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "886d3b60a4fdf1d4f9bcbe0433a3d0a3b742f0287ffe9922e1ebfd66fc520b07",
+      "retrieved_at_utc": "2026-11-30T06:24:31.215556+00:00",
+      "sha256": "65e3153221d969e3fb1f30611d99c36d3765d38e6680b35e252b04da0c232a21",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20251203&end_date=20251216&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "9f0ed88370a04454801dacc6a822a7fd7be464f43593b2011ec05814574ce96d",
+      "retrieved_at_utc": "2026-11-30T06:24:31.915171+00:00",
+      "sha256": "330ebfd87543d15610b401edca6ff571a372918c632d38aba1d316f3b2dcd77d",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20251217&end_date=20251230&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 12092,
+      "cache_key": "fc0dd376b42ec56fcf54abd01c46bb8056cbd3a346038a1c1d1b317f04335916",
+      "retrieved_at_utc": "2026-11-30T06:24:32.386717+00:00",
+      "sha256": "0521ab4e478ad29bfe19a0813ea64afad344276200b8816c5fad1f653881a1a8",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_temperature&begin_date=20251231&end_date=20251231&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 253155,
+      "cache_key": "455b37c25343e7a3b05a3e0c7da174db6435c5155e4f8d480664add496727f26",
+      "retrieved_at_utc": "2026-11-30T06:24:33.475107+00:00",
+      "sha256": "b933fdc54022dc6d2e78ae23c4b164bb33a0ddced8773a816a186d262f14cd36",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250115&end_date=20250128&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 253561,
+      "cache_key": "4c5227df0d2bae97f7e888c30e5cb70e785e900da4a77f49d0c6445b27334c25",
+      "retrieved_at_utc": "2026-11-30T06:24:34.549951+00:00",
+      "sha256": "9d8ecda645f1bf519ac1e97e48fcd5a370cc70bdcc885f4331cca5df281e8b3f",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250129&end_date=20250211&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 253182,
+      "cache_key": "5e5aa1d613d65ffb82d29aa144bae779d8b8ffd452ee2d1daf953b32ac3ef56e",
+      "retrieved_at_utc": "2026-11-30T06:24:35.284925+00:00",
+      "sha256": "bbfa15a7155e823a164994af0538ed8cd938504cc277c195d39751e8ffa1587b",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250212&end_date=20250225&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 252611,
+      "cache_key": "370675c5297ced1cc832e4cf8ae0f8de249fc923e3b49892c46e1cf47e3acd6a",
+      "retrieved_at_utc": "2026-11-30T06:24:36.120242+00:00",
+      "sha256": "7adeb62d9ad711ef9e3cafef319a0018c7a7619cd8647023ee12c15c942223c5",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250226&end_date=20250311&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 253006,
+      "cache_key": "1bcfd59289c63f36af29e0b40f98af379782d36cbbe09552959177b92575cc8a",
+      "retrieved_at_utc": "2026-11-30T06:24:37.000264+00:00",
+      "sha256": "2c46f9cd287b4367ec4e6c23719245be977376f5374b91fabdfbb4f4d57c6ede",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250312&end_date=20250325&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 253016,
+      "cache_key": "63b1d0d62d453c623809a7aa8ecb575d5582343c6260baaf9158d8b0737aedb4",
+      "retrieved_at_utc": "2026-11-30T06:24:37.719880+00:00",
+      "sha256": "209e1258f3b34bdfca99c94d29e2ace390b357c581e48ee357a44f8752f7eff1",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250326&end_date=20250408&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 253154,
+      "cache_key": "624ad2b82548afa7f3d15b872bce07da39a3a3ee84694e5ae1a6e70c092560d4",
+      "retrieved_at_utc": "2026-11-30T06:24:38.686739+00:00",
+      "sha256": "b1af070be89b297a8d831d903e60db08b0c45b476cb13ae3529de9a40107e777",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250409&end_date=20250422&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 252727,
+      "cache_key": "234f258084244a04b30b01315b4ff63f2e669f9fadf67ed57e35f1f2fa3ae0cc",
+      "retrieved_at_utc": "2026-11-30T06:24:39.400358+00:00",
+      "sha256": "8066dbf526d1b00804bd6a67a3212bd1ffd3550cf38d304322604ac4d54bcecc",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250423&end_date=20250506&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 252816,
+      "cache_key": "74c2940b850e3b3cacaddf255c3539e2ae629bc56e324db9056bd49fc537754d",
+      "retrieved_at_utc": "2026-11-30T06:24:40.214466+00:00",
+      "sha256": "0d7716831db6df7e4cad8ae0e2a6428e36ec7a51ef8f2b3f2d7c9453a1584f72",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250507&end_date=20250520&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 252640,
+      "cache_key": "b3d04607ec52ddb1c0e8a2ee69bbb83a4fff1a942f96ce8bfb784f6840d3c381",
+      "retrieved_at_utc": "2026-11-30T06:24:41.032876+00:00",
+      "sha256": "ff73993409e994bc53c756dc5adeeddddd30a2091b3f4492150e67be40c7aa4c",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250521&end_date=20250603&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 252640,
+      "cache_key": "8e6e18e8564d6a312c4b81f4d823f013d3015d811d932e3f796acde1ffcae732",
+      "retrieved_at_utc": "2026-11-30T06:24:41.890847+00:00",
+      "sha256": "42d0b619270195dbbd366860daf4da1cc8e5314d2a50a024aff4104e912ff097",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250604&end_date=20250617&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 252462,
+      "cache_key": "856398d3456e1bb5157ce002b64731575d37b07ae76c8dc451d5c1514629ae1f",
+      "retrieved_at_utc": "2026-11-30T06:24:42.618478+00:00",
+      "sha256": "38747ac09ecb06fb67cfdb9ee2ac8831d6d69e820f6d5a2c111ea88d38292d89",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250618&end_date=20250701&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 253009,
+      "cache_key": "999d55eb476ff99254adc9a215275203754810b079e21034b2310a2c2d38f088",
+      "retrieved_at_utc": "2026-11-30T06:24:43.366042+00:00",
+      "sha256": "ad86c5e4c418a65162cfc6b006b37073aca102b6d8f7aea16ef19050ceaa62e6",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250702&end_date=20250715&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 252707,
+      "cache_key": "208f5007d4e0959b5701e9c2ba261e576647c765cbdecb36f4c7f6fd9da3567f",
+      "retrieved_at_utc": "2026-11-30T06:24:44.350497+00:00",
+      "sha256": "1a285b0e31944f130147620c3e1752c39659df16fb4a52a6b42ae49ba38bbcaf",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250716&end_date=20250729&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 252609,
+      "cache_key": "357a842fa76ed7a95d38cb66688140f45a401081a4874b3144ea5818518f501b",
+      "retrieved_at_utc": "2026-11-30T06:24:45.233620+00:00",
+      "sha256": "3ced85ac38a41f8a6144882db2d3a17486c40cc7b5deab0f8845c65b07ed0c3a",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250730&end_date=20250812&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 252027,
+      "cache_key": "02880cc71acef5539d16ad05a03ced2b5132375fa6f8a2703ae6862fb2fe731d",
+      "retrieved_at_utc": "2026-11-30T06:24:47.650266+00:00",
+      "sha256": "f868c1430d15874d62c48a26e1d391f1193e992d9dded471ed649d3e03736509",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250813&end_date=20250826&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 251653,
+      "cache_key": "9d7880bbe5b191cfa2606202d57b4dbb691595128408fe5b11d87183f0693ae0",
+      "retrieved_at_utc": "2026-11-30T06:24:48.363479+00:00",
+      "sha256": "2199b0753d8624a168910cf0e54df06d0cae3d0fbb9a1f5f6803276ae3e5060b",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250827&end_date=20250909&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 251710,
+      "cache_key": "5b50633229877601fef22d8b6403ddfc1f6834aae64d0300ac58533464fd099c",
+      "retrieved_at_utc": "2026-11-30T06:24:49.524894+00:00",
+      "sha256": "fcdfd5c2ef919460a607ce6eb1590afe2ef2d49684aa205710d794a97dd08776",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250910&end_date=20250923&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 251559,
+      "cache_key": "7e37c83c45d576e19b4ac706a846f4a41f9fc88c9c6cf417f2577b61c61fbfc0",
+      "retrieved_at_utc": "2026-11-30T06:24:50.450488+00:00",
+      "sha256": "f181859a235f7ba2f7311f6513f82b5f9e7dbe1542f64ec25f6201269922c455",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20250924&end_date=20251007&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 251472,
+      "cache_key": "22d7bd0e404ec7505ecbf05893ade111b0a210de7ac72282f8c17465cd6b6993",
+      "retrieved_at_utc": "2026-11-30T06:24:51.322731+00:00",
+      "sha256": "ca72ecff420f66ca486e39c27d38f6f7f6d6f42dbec59837d18e88fdfa7be01a",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20251008&end_date=20251021&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 251527,
+      "cache_key": "7ba42885c881e78303a1925709dfc33f5a2ac97b77c19b131a3fa426c5da379d",
+      "retrieved_at_utc": "2026-11-30T06:24:52.296963+00:00",
+      "sha256": "f3a45e461a8f22db27cc7a7e71a1d0d9893d1a79f477dc7f21d63664074ef963",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20251022&end_date=20251104&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 252061,
+      "cache_key": "c1282bb1d62193a4d2ae40552fc3d4908b6e32a0433b45b1d8706e691b97c697",
+      "retrieved_at_utc": "2026-11-30T06:24:53.177074+00:00",
+      "sha256": "aacc70fec3664a16875fbb3f5ff4ab5c8003b36e8047c925faa6036af99c9d2c",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20251105&end_date=20251118&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 252028,
+      "cache_key": "fee510f61c38dd19c0f214bfd0863713879d99c8b44ace8ec98379c07826c361",
+      "retrieved_at_utc": "2026-11-30T06:24:53.886556+00:00",
+      "sha256": "fc32e3856d5d932cbce3f9ae67ed192aceea01d5dab56257692684e9b8600f2e",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20251119&end_date=20251202&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 252579,
+      "cache_key": "1002629ac5f22e0df59efa80c1231493012ce4a39247750956eb9d6cea721eff",
+      "retrieved_at_utc": "2026-11-30T06:24:54.747335+00:00",
+      "sha256": "11e1adb512d8e5fc135c7547caac7e245ca7fcc2ead270a0ed79ad4d57679dda",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20251203&end_date=20251216&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 252700,
+      "cache_key": "892079d0c9a016f9535ab9ad1c92942fb7b328efb1e927d27746ba9bb6df8539",
+      "retrieved_at_utc": "2026-11-30T06:24:55.947564+00:00",
+      "sha256": "544a2af75b2438589160d8dac927210b3a59ae53502a322c5158bd62e443bf83",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20251217&end_date=20251230&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 18155,
+      "cache_key": "dca3a1ebd7ff6612405eac9e76cd7fabfff9f56a666f96943ddc39e13836bb87",
+      "retrieved_at_utc": "2026-11-30T06:24:56.436499+00:00",
+      "sha256": "6627b8c8dd1e5e3cd27b452d6b65fa6197b06a7087f67cfd607af47c7b65267e",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=water_level&begin_date=20251231&end_date=20251231&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "3e25636d54dac129adff5d6141404c34ac25173931654bc940b43c80b666a87a",
+      "retrieved_at_utc": "2026-11-30T06:24:57.390627+00:00",
+      "sha256": "c55602b6b8d9de5e9b00e58ca78c20069d5be3288935cb43d7a6872258be1004",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250115&end_date=20250128&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "75cfd3926b7eca8e00942b9f5ef1963aadf6eac64d0b582b47c2290cbbca4525",
+      "retrieved_at_utc": "2026-11-30T06:24:58.205169+00:00",
+      "sha256": "a39667e0f8a901d73eb9eb78207fccbf264086e631a4bd135dad6967641f7114",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250129&end_date=20250211&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168030,
+      "cache_key": "721f1370b24a213f26818f881eb45b08e77e0023c4e946e29126d6366828ef8c",
+      "retrieved_at_utc": "2026-11-30T06:24:58.949898+00:00",
+      "sha256": "65d2659015f4869f887e58212ead421442ae43a6d0134528c99e71a2ab02e843",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250212&end_date=20250225&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168012,
+      "cache_key": "6aeff24dc1b5e07eb755be8f0a6e5a703988886132c1a691f1c197cef1835b03",
+      "retrieved_at_utc": "2026-11-30T06:24:59.711896+00:00",
+      "sha256": "47f9d0ba3274e2d35f62b9bcb09358a8a76b13ab5d15119dfe67582415844062",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250226&end_date=20250311&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168084,
+      "cache_key": "24c3844c32dd1d54177ae6acb768cf4c32df2351be69822a3afca67f05febe0d",
+      "retrieved_at_utc": "2026-11-30T06:25:00.704504+00:00",
+      "sha256": "f637ba521f60b57d3f4f68382f335c23c6fcc43732232b0298ebc19b9a33b594",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250312&end_date=20250325&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "e38b6a240e9bffa847b41044df5d634330b83c0885d49c7249cd5f166a42ccaf",
+      "retrieved_at_utc": "2026-11-30T06:25:01.331908+00:00",
+      "sha256": "59e83299a9ff83162e79bac66d91fb55432ac2680f41d3f92e233da396e45a5a",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250326&end_date=20250408&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "7de1e628a5c7d5611db29a6e829103826a8a5c4fe071e7ed4b63a4e4fc4e9785",
+      "retrieved_at_utc": "2026-11-30T06:25:02.003276+00:00",
+      "sha256": "3dd635079dedc33f8da6bd86a86a6672d74f533dbaad5ac8caefea2063663389",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250409&end_date=20250422&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "0f1239017d4524baf99595167ed08a2ab3f9332c3343bb30ffd21eaf0af49fd5",
+      "retrieved_at_utc": "2026-11-30T06:25:02.669575+00:00",
+      "sha256": "dd8ab526f5c2e5e7003d93cd50f666e966e5670bc159d8db36c8033c2180c37d",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250423&end_date=20250506&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "03bc0cfc871a885ddb0a72a9161050fc9a2ecc05b090317ee98de72ff6919781",
+      "retrieved_at_utc": "2026-11-30T06:25:03.510539+00:00",
+      "sha256": "9d9928cd3be553565a60e090f28ae627c912b1c18bfa84a316688e70e86440a0",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250507&end_date=20250520&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "13461e2ff35611d121a1552defc605f0a814158658196a5811080168ac867de7",
+      "retrieved_at_utc": "2026-11-30T06:25:04.232955+00:00",
+      "sha256": "cd3bac2ae2434aad5be165fa66aea4901d7699fe38dea7296fd605bc9bda7853",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250521&end_date=20250603&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "928114ef4974effc733c91a2f55b8c1ad1ca917e63ea2ab2ed7ce4f39047da87",
+      "retrieved_at_utc": "2026-11-30T06:25:05.073937+00:00",
+      "sha256": "7d426aff9760dc9748231aceaadee669097d1e21276621e1b646108e23717529",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250604&end_date=20250617&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "1c0c45d0848d4dffd5756a131c8f857f2fed5353e20481374b2894bddbab3b22",
+      "retrieved_at_utc": "2026-11-30T06:25:05.866799+00:00",
+      "sha256": "886660abc692a7f2744f51d880b2f696feb618c4fe0e8f7db55790b73f2febac",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250618&end_date=20250701&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "25cee3e3bfbf6abf67f7d8716fe082c4baba5a9489a364be4f3ae1a618eda596",
+      "retrieved_at_utc": "2026-11-30T06:25:06.585874+00:00",
+      "sha256": "b1cc0b5256192fd734fb2861123e8d181d8a1b2efedeba3576edb6a7de68eff5",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250702&end_date=20250715&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "5332fac46d8c1ac8881c703c5c6e2ad6a690e5422401df5e0181f3d0edac463f",
+      "retrieved_at_utc": "2026-11-30T06:25:07.302036+00:00",
+      "sha256": "1e4f71a9a71c0b959a051b28a3e7c743f5ab6f0aeb4299410b9fbecd7ea52a3b",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250716&end_date=20250729&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168024,
+      "cache_key": "a3060cb985603c79b2a5147769c77fd0303bbd4a7722d458da24eee81b5a6d16",
+      "retrieved_at_utc": "2026-11-30T06:25:08.029394+00:00",
+      "sha256": "0543c662ddf697ef957360a517b3b0f6797a82c9d7bea1d50c3c16a11483f45a",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250730&end_date=20250812&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168088,
+      "cache_key": "4930a8ddd013efe044e024d53e3c2e1bc0f673dfcb3905ede5bc5f79e9adc1ab",
+      "retrieved_at_utc": "2026-11-30T06:25:08.841548+00:00",
+      "sha256": "1c26c080fe28ce1731e50dbdac3fc02d5987e228cfa9322f24b8345addd30792",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250813&end_date=20250826&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "09f7f03240a4b0ade878933928ef63f2c581b470834f0046d0b0b615f25aa8b9",
+      "retrieved_at_utc": "2026-11-30T06:25:09.599710+00:00",
+      "sha256": "f4971fd465ddbfc0680185d770564a7e20f9506f46d75bf9ded0d5856a9a39df",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250827&end_date=20250909&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "ab6bc8c51a0d67bc654c4503af0b3da8eb37d5d59fe6bc0cd19b88e7f64809ef",
+      "retrieved_at_utc": "2026-11-30T06:25:10.430560+00:00",
+      "sha256": "cfdc358285f492f879c5ee6fdc695f208d768c24790c30867b2207d7ba81ace2",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250910&end_date=20250923&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168076,
+      "cache_key": "86f1b309e4297f08b57724f0795d948f9667790372e3d651179cdfa31bf63bfb",
+      "retrieved_at_utc": "2026-11-30T06:25:11.237132+00:00",
+      "sha256": "4424b674fed27245305a028224b6036e823f2e0ec80c08aa9d0857bcc27dc2de",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20250924&end_date=20251007&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168084,
+      "cache_key": "e4f53baafac3b43b0ab23019c6af46ad8d9565b1925e5efa3dcc01d86cca6afc",
+      "retrieved_at_utc": "2026-11-30T06:25:11.882307+00:00",
+      "sha256": "145a160ac5d63c00147679457f27d8b0629155f4b74a43b4d94d990188234f70",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20251008&end_date=20251021&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "f505ed6fe40f3c08246279e94d53f82a4d73323058e436015887235129d3c465",
+      "retrieved_at_utc": "2026-11-30T06:25:12.578944+00:00",
+      "sha256": "12b39b09fd5078009e6b7ad8b175e5f1d2504ea16f2c944c888a9d5f370cc80e",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20251022&end_date=20251104&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "64ec7aa70c89d239e5aa73234c9d3407b184202883996c90a769b843e4b74368",
+      "retrieved_at_utc": "2026-11-30T06:25:13.463350+00:00",
+      "sha256": "c774549f514e87cf6e2aa6cd920846c583ecf126e2d8b71a77c6eed4cd787d10",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20251105&end_date=20251118&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "0b8068c7b8c02388a3466ecb7acff9ed99cc086836b6942c8c8e787812edbe3e",
+      "retrieved_at_utc": "2026-11-30T06:25:14.283607+00:00",
+      "sha256": "6bc34c7135e268232405acf4e17d6468b3d81c2875f3266807c5e28f849ddd83",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20251119&end_date=20251202&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "96f874b6291fad9b18ddc4381a3425b9fe30177451377ff9c37d5ac4faf2d9f9",
+      "retrieved_at_utc": "2026-11-30T06:25:14.959000+00:00",
+      "sha256": "0d1b209dd81eee999b64d2348c8382b440057894d32e363ab94f0e81a8798381",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20251203&end_date=20251216&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 168092,
+      "cache_key": "d00b56928bb5fd6aab02b5771d9c22500c0db1c209bb36115baced5231ff08dc",
+      "retrieved_at_utc": "2026-11-30T06:25:15.952475+00:00",
+      "sha256": "e6d64ec2acecbd4803facf548ae2cb63a83287a1a19157e698b069dc9116bd77",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20251217&end_date=20251230&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    },
+    {
+      "bytes": 12092,
+      "cache_key": "0fadad86da467b787bdf32e5e07fcab22a3df43cb91c777f5f1d733c23610395",
+      "retrieved_at_utc": "2026-11-30T06:25:16.574449+00:00",
+      "sha256": "e709ff1b9c38fdb40f08ff606a746e9bec47dfde98bdf266e3fcd15dbd645205",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20251231&end_date=20251231&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+    }
+  ],
+  "regional_pooling_authorized": false,
+  "site_id": "NOAA-COOPS-8724580",
+  "station": {
+    "core": [
+      "water_temperature",
+      "water_level"
+    ],
+    "environment": "coastal_gauge",
+    "id": "8724580",
+    "name": "Key West",
+    "optional": [
+      "salinity",
+      "air_temperature"
+    ],
+    "region": "lower_keys",
+    "source": "coops"
+  },
+  "status": "evaluated",
+  "units": {
+    "air_temperature": "degC",
+    "water_level": "m",
+    "water_temperature": "degC"
+  }
+}

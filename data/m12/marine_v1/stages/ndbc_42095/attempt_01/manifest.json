@@ -1,0 +1,54 @@
+{
+  "complete_days": 343,
+  "concepts": [
+    "water_temperature",
+    "wave_height"
+  ],
+  "historical_sensor_depth_verified": false,
+  "metadata": {
+    "latitude": 24.407,
+    "longitude": -81.968,
+    "platform_type": "buoy",
+    "source_name": "Satan Shoal, FL (244)"
+  },
+  "pilot_complete_days": {
+    "WTMP": 14,
+    "WVHT": 14
+  },
+  "qa": "CO-OPS zero flags, verified levels; NDBC historical archive sentinels and range screen",
+  "raw_records": [
+    {
+      "bytes": 273705,
+      "cache_key": "6c978d7856a1d1d29c32109234012a47801f289153b59dd278b91235945a9766",
+      "retrieved_at_utc": "2026-11-30T06:26:22.427992+00:00",
+      "sha256": "6a027910a94005d57f0366bb50e0b9d31f308ff58319b6be06541bee40ad3fb6",
+      "url": "https://www.ndbc.noaa.gov/activestations.xml"
+    },
+    {
+      "bytes": 197398,
+      "cache_key": "2d825a0ebb0db2569ddf6e428b39a0325dbdf44814f7a99d506cb261c34f301b",
+      "retrieved_at_utc": "2026-11-30T06:26:25.870361+00:00",
+      "sha256": "c79d7aa75962559fc72fec2fadfc417c2c0aeeb5af77f029f0dc2cff9280af8c",
+      "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/42095h2025.txt.gz"
+    }
+  ],
+  "regional_pooling_authorized": false,
+  "site_id": "NOAA-NDBC-42095",
+  "station": {
+    "core": [
+      "WTMP",
+      "WVHT"
+    ],
+    "environment": "offshore_wave_buoy",
+    "id": "42095",
+    "name": "Satan Shoal",
+    "optional": [],
+    "region": "lower_keys",
+    "source": "ndbc"
+  },
+  "status": "evaluated",
+  "units": {
+    "water_temperature": "degC",
+    "wave_height": "m"
+  }
+}

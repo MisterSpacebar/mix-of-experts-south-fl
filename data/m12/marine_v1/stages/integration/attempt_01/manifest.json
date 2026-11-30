@@ -1,0 +1,39 @@
+{
+  "historical_depth_verified": false,
+  "n_bay_prediction_rows": 0,
+  "n_candidates": 13,
+  "n_evaluated": 4,
+  "n_marine_registry_entries": 24,
+  "n_metrics": 88,
+  "n_nps_regional_folds": 0,
+  "n_predictions": 6216,
+  "n_regional_fits": 0,
+  "n_registry_entries": 216,
+  "n_usgs_observed_sites": 0,
+  "n_usgs_regional_folds": 0,
+  "n_usgs_registry_entries": 0,
+  "no_deployment": true,
+  "outputs_sha256": {
+    "atlas.html": "9fce1f710699e363ec908fbb1689aae8e23468084eed838e2cd46fd1a006a43e",
+    "bay_cohort_audit.csv": "5baa52b49b583329b9bbda6463891f3a545279a7d435ae05d7a079cee6a5f101",
+    "bay_fold_models.json": "e3566b3a06430868d71e9287dfd6c6c520a3da027aabea01951d407ee131dc2f",
+    "bay_metrics.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c",
+    "bay_paired_comparisons.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c",
+    "bay_predictions.csv": "7703741f562b3f2c276fc35a9aba6f2de114df21e80f56ebf257cdb5ea03115c",
+    "concept_coverage.csv": "ce07ca9b454b29de221852c3017a6588d54466ee8125c64c2f43be5af689909d",
+    "expert_registry.csv": "b1d2e8be27266b82fb690f9f1bf7bdc7e889c0459fcbb8f89679c94b81876518",
+    "metrics.csv": "87d67ebc09c8d30ebab00f776ff5f2a31c6215dff7fe7c7aa4ef9332b4ef8cf2",
+    "paired_comparisons.csv": "36ef20f5c195f99de48d21361656e0d2e460d4237530b2f24c33e130739305e6",
+    "raw_manifest.json": "4a4685458185e51ac0f21b2debcd758fff4f356562326d00109d79e3c21a0925",
+    "source_leads.csv": "b204bdbaedd1d3fba55240580709d2d0a972811b789e5e3360457f6f152c8b45",
+    "station_inventory.csv": "56ff0ad9f074b51a0cfa40460259564519c13a6da11d096759d602318892dcea"
+  },
+  "physical_connectivity_verified": false,
+  "raw_bytes": 47382401,
+  "source_lineage": {
+    "m11_audit_manifest_sha256": "1b6e3cd9c46a9a0dfaec61fdafb707b909ae6df7fc479175cbbc30b252c0c189",
+    "m11_checkpoint_sha256": "960e9a80b3efeeaea3fe561407bc2765cef1c4b66eff567aae2e4d3ac00d1fcc",
+    "m11_registry_sha256": "b5397bc8ec412411811558a201b8d31b45e708b956cdeff6c711e2c321141b54"
+  },
+  "test_based_selection": false
+}
