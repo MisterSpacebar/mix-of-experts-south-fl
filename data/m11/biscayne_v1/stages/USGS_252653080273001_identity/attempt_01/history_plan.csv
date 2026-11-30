@@ -1,0 +1,4 @@
+panel_id,region,dataset_id,site_id,concept,parameter_code,series_id,unit,vertical_datum,start_date,end_date,mode,metadata_start,metadata_end,selection_status
+m11_USGS_252653080273001,central_south_biscayne,usgs_water,USGS-252653080273001,salinity,00480,6c4a588e12ad470aa92860fdc11f06e1,ppt,,2025-11-01,2026-10-31,continuous,2024-05-09T14:33:19+00:00,2026-11-24T00:00:00+00:00,metadata_candidate_validate_real_observations
+m11_USGS_252653080273001,central_south_biscayne,usgs_water,USGS-252653080273001,water_temperature,00010,f66f5a08c8a24bc59d51bc2b80b337a7,degC,,2025-11-01,2026-10-31,continuous,2024-05-09T14:33:19+00:00,2026-11-24T00:00:00+00:00,metadata_candidate_validate_real_observations
+m11_USGS_252653080273001,central_south_biscayne,usgs_water,USGS-252653080273001,specific_conductance,00095,de3afba7cae7496c9acf235eb849a042,uS/cm,,2025-11-01,2026-10-31,continuous,2024-05-09T14:33:19+00:00,2026-11-24T00:00:00+00:00,metadata_candidate_validate_real_observations

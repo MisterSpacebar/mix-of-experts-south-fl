@@ -1,0 +1,48 @@
+{
+  "concepts": [
+    "salinity",
+    "specific_conductance"
+  ],
+  "n_pairs": 364,
+  "train_pairs": 218,
+  "validation_pairs": 72,
+  "test_pairs": 74,
+  "train_start": "2025-11-02",
+  "train_end": "2026-06-07",
+  "validation_start": "2026-06-08",
+  "validation_end": "2026-08-18",
+  "test_start": "2026-08-19",
+  "test_end": "2026-10-31",
+  "normalization_mean": [
+    0.3070670871559633,
+    667.1260824990861
+  ],
+  "normalization_scale": [
+    0.03455255919767915,
+    69.51488490876764
+  ],
+  "ridge_alpha": 0.1,
+  "self_ar_alphas": [
+    0.1,
+    0.1
+  ],
+  "intercepts": [
+    -3.142018582369308e-16,
+    -0.000869530841786903
+  ],
+  "matrix_source_to_target": [
+    [
+      0.5553505235982699,
+      -0.07375183780288375
+    ],
+    [
+      0.36560576875592377,
+      0.9976864961418723
+    ]
+  ],
+  "method": "train-standardized ridge, signed clipped FCM weights, bounded linear-threshold activation, chronological holdout",
+  "forecast_type": "one-day-ahead prediction conditioned on observed previous-day state",
+  "limitations": "predictive associations not causal effects; daily mean and one site only; test result not an operational risk estimate",
+  "scope_model_status": "independently_fitted_within_one_station",
+  "regional_category_expert": false
+}

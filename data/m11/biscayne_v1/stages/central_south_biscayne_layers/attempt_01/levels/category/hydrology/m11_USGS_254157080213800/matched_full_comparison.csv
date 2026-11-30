@@ -1,0 +1,3 @@
+panel_id,level,scope,concept,n_aligned_test_days,specialist_fcm_mae,full_panel_fcm_mae,self_ar_mae,persistence_mae,specialist_minus_full_mae,specialist_skill_vs_full,specialist_skill_vs_self_ar,specialist_skill_vs_persistence,interpretation
+m11_USGS_254157080213800,category,hydrology,discharge,74,83.623083,80.533497,85.446127,43.058586,3.089586,-0.03836398980946987,0.021335598270296963,-0.9420768429454518,same-site and same held-out dates; descriptive comparison only
+m11_USGS_254157080213800,category,hydrology,gage_height,74,0.051835,0.051156,0.047387,0.049096,0.000678,-0.013262476542806212,-0.09386048270575476,-0.055783906916604176,same-site and same held-out dates; descriptive comparison only

@@ -1,0 +1,17 @@
+source_concept,target_concept,weight,sign,edge_kind,interpretation
+salinity,salinity,0.850128,positive,self_memory,held-out predictive association; NOT demonstrated causality
+water_temperature,salinity,-0.049797,negative,cross_concept,held-out predictive association; NOT demonstrated causality
+discharge,salinity,-0.032041,negative,cross_concept,held-out predictive association; NOT demonstrated causality
+gage_height,salinity,0.072278,positive,cross_concept,held-out predictive association; NOT demonstrated causality
+salinity,water_temperature,0.001022,positive,cross_concept,held-out predictive association; NOT demonstrated causality
+water_temperature,water_temperature,0.977037,positive,self_memory,held-out predictive association; NOT demonstrated causality
+discharge,water_temperature,-0.02195,negative,cross_concept,held-out predictive association; NOT demonstrated causality
+gage_height,water_temperature,0.001162,positive,cross_concept,held-out predictive association; NOT demonstrated causality
+salinity,discharge,0.049594,positive,cross_concept,held-out predictive association; NOT demonstrated causality
+water_temperature,discharge,0.070924,positive,cross_concept,held-out predictive association; NOT demonstrated causality
+discharge,discharge,0.683499,positive,self_memory,held-out predictive association; NOT demonstrated causality
+gage_height,discharge,0.108938,positive,cross_concept,held-out predictive association; NOT demonstrated causality
+salinity,gage_height,-0.038919,negative,cross_concept,held-out predictive association; NOT demonstrated causality
+water_temperature,gage_height,-0.019906,negative,cross_concept,held-out predictive association; NOT demonstrated causality
+discharge,gage_height,0.056431,positive,cross_concept,held-out predictive association; NOT demonstrated causality
+gage_height,gage_height,0.927562,positive,self_memory,held-out predictive association; NOT demonstrated causality

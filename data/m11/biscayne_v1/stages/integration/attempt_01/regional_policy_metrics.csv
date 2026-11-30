@@ -1,0 +1,13 @@
+bundle,site_id,concept,policy,scope,expert_id,n,mae,persistence_mae,n_forcing_fallback,evidence
+m10_west,all_sites,salinity,adapted,unforced,,144,1.528599280094757,1.5257029362922705,0,original_spatial_temporal_holdout
+m10_west,all_sites,salinity,adapted,weather,,144,1.5043635747433783,1.5257029362922705,16,original_spatial_temporal_holdout
+m10_west,all_sites,salinity,adapted,weather_water_level,,144,1.468573541350926,1.5257029362922705,80,original_spatial_temporal_holdout
+m10_west,all_sites,salinity,zero_shot,unforced,,144,1.530097465360666,1.5257029362922705,0,original_spatial_temporal_holdout
+m10_west,all_sites,salinity,zero_shot,weather,,144,1.490908689544942,1.5257029362922705,16,original_spatial_temporal_holdout
+m10_west,all_sites,salinity,zero_shot,weather_water_level,,144,1.4935098909266293,1.5257029362922705,80,original_spatial_temporal_holdout
+m10_west,all_sites,water_temperature,adapted,unforced,,144,0.5440610532407407,0.5440610532407407,0,original_spatial_temporal_holdout
+m10_west,all_sites,water_temperature,adapted,weather,,144,0.5440610532407407,0.5440610532407407,16,original_spatial_temporal_holdout
+m10_west,all_sites,water_temperature,adapted,weather_water_level,,144,0.5440610532407407,0.5440610532407407,80,original_spatial_temporal_holdout
+m10_west,all_sites,water_temperature,zero_shot,unforced,,144,0.5440610532407407,0.5440610532407407,0,original_spatial_temporal_holdout
+m10_west,all_sites,water_temperature,zero_shot,weather,,144,0.5440610532407407,0.5440610532407407,16,original_spatial_temporal_holdout
+m10_west,all_sites,water_temperature,zero_shot,weather_water_level,,144,0.5440610532407407,0.5440610532407407,80,original_spatial_temporal_holdout

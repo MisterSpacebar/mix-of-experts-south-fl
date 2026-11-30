@@ -1,0 +1,22 @@
+{
+  "created_at_utc": "2026-11-27T07:00:04.714177+00:00",
+  "panel_inputs": [
+    "data\\m11\\biscayne_v1\\stages\\USGS_02290709_daily\\attempt_01",
+    "data\\m11\\biscayne_v1\\stages\\USGS_252653080273001_daily\\attempt_01",
+    "data\\m11\\biscayne_v1\\stages\\USGS_252654080220201_daily\\attempt_01",
+    "data\\m11\\biscayne_v1\\stages\\USGS_253256080205103_daily\\attempt_01",
+    "data\\m11\\biscayne_v1\\stages\\USGS_253335080213501_daily\\attempt_01"
+  ],
+  "n_panel_candidates": 5,
+  "n_fitted_dataset_models": 4,
+  "n_station_local_specialist_fits": 8,
+  "n_distinct_station_specialist_concept_sets": 8,
+  "n_redundant_scope_fits": 0,
+  "n_unfitted_scope_candidates": 4,
+  "regional_subcategory_experts_trained": 0,
+  "regional_category_experts_trained": 0,
+  "overall_experts_trained": 0,
+  "model_selection_on_test": false,
+  "causal_identification": false,
+  "all_source_data_stays_external": true
+}

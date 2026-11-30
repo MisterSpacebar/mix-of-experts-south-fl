@@ -1,0 +1,5 @@
+panel_id,region,site_id,n_concepts,n_test_pairs,concepts,beats_persistence,beats_self_ar,median_skill_persistence,median_skill_self_ar,n_defined_skill_persistence,n_defined_skill_self_ar,best_concept_vs_self_ar,best_skill_self_ar,worst_concept_vs_self_ar,worst_skill_self_ar
+m11_USGS_02286328,north_biscayne,USGS-02286328,2,74.0,salinity;specific_conductance,0,1,-0.4000931879258842,0.0005860955808240087,2,2,salinity,0.0014582290445646073,specific_conductance,-0.00028603788291658994
+m11_USGS_254838080155301,north_biscayne,USGS-254838080155301,2,71.0,salinity;specific_conductance,0,1,-0.05672792129464321,0.006045943719629243,2,2,salinity,0.01243061527636613,specific_conductance,-0.0003387278371076441
+m11_USGS_255242080110901,north_biscayne,USGS-255242080110901,2,74.0,salinity;specific_conductance,0,1,-0.03315289929023868,-0.0006503067180974598,2,2,salinity,0.005653280034738306,specific_conductance,-0.006953893470933226
+m11_USGS_255358080114102,north_biscayne,USGS-255358080114102,2,73.0,salinity;specific_conductance,1,1,-0.05135793681883538,-0.019220196451260052,2,2,specific_conductance,0.0008793978023120541,salinity,-0.03931979070483216

@@ -1,0 +1,16 @@
+{
+  "created_at_utc": "2026-11-27T05:50:01.139657+00:00",
+  "input_plan": "data\\m11\\biscayne_v1\\stages\\USGS_02290709_plan\\attempt_01\\history_plan.csv",
+  "input_sha256": "3d7c69c0ec66664bbee65fcc4120e02e9508a4f97866d2f82c2b921110433c9e",
+  "usgs_key_configured": true,
+  "n_input_tasks": 4,
+  "n_verified_tasks": 4,
+  "n_changed_series_ids": 0,
+  "n_failed_or_unattempted_tasks": 0,
+  "n_verified_complete_panels": 1,
+  "verified_plan_sha256": "6beb1ba53bdbc7024123c01d049ca7089ca6e1c0979cdb0f1df09e5c0a187c56",
+  "failed_or_incomplete_panels": [],
+  "source_identity_verified": true,
+  "observation_coverage_verified": false,
+  "note": "Only complete panels enter the revised history plan; each new ID must be supported by current USGS time-series metadata and exact source ID in short observed probe. No approval inferred for source timestamps or FCM training."
+}

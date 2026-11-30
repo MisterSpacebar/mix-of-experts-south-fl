@@ -1,0 +1,10 @@
+source_concept,target_concept,weight,sign,edge_kind,interpretation
+salinity,salinity,0.327837,positive,self_memory,held-out predictive association; NOT demonstrated causality
+water_temperature,salinity,-0.006673,negative,cross_concept,held-out predictive association; NOT demonstrated causality
+specific_conductance,salinity,0.616578,positive,cross_concept,held-out predictive association; NOT demonstrated causality
+salinity,water_temperature,-0.038469,negative,cross_concept,held-out predictive association; NOT demonstrated causality
+water_temperature,water_temperature,0.984648,positive,self_memory,held-out predictive association; NOT demonstrated causality
+specific_conductance,water_temperature,0.060307,positive,cross_concept,held-out predictive association; NOT demonstrated causality
+salinity,specific_conductance,0.253626,positive,cross_concept,held-out predictive association; NOT demonstrated causality
+water_temperature,specific_conductance,-0.012641,negative,cross_concept,held-out predictive association; NOT demonstrated causality
+specific_conductance,specific_conductance,0.693888,positive,self_memory,held-out predictive association; NOT demonstrated causality

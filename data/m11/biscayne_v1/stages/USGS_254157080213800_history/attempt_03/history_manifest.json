@@ -1,0 +1,70 @@
+{
+  "generated_at_utc": "2026-11-27T06:53:00.987123+00:00",
+  "input_plan": "data\\m11\\biscayne_v1\\stages\\USGS_254157080213800_identity\\attempt_01\\history_plan.csv",
+  "plan_sha256": "99a58ae28b58ff79f7887644041ba175a939e5a9cf3a316f23f55262d691d5c9",
+  "observations_sha256": "e2b3881a99a334d61fca9589b3afa9835a310f2f96ca92bd1b699feba9d614e2",
+  "n_tasks": 4,
+  "n_failed_tasks": 4,
+  "identity_preflight_required": true,
+  "delay_seconds_between_requests": 2.0,
+  "n_panels": 1,
+  "incomplete_panels": [
+    "m11_USGS_254157080213800"
+  ],
+  "n_observations": 0,
+  "continuous_interval_policy": "explicit_utc_half_open_v1",
+  "by_concept": {},
+  "requests": [
+    {
+      "panel_id": "m11_USGS_254157080213800",
+      "site_id": "USGS-254157080213800",
+      "concept": "salinity",
+      "series_id": "11907be9ef694a34b161c27a865a53b2",
+      "status": "failed",
+      "n_records": 0,
+      "n_other_source_series_records": 0,
+      "n_identical_duplicates_removed": 0,
+      "query_urls": [],
+      "error": "USGS HTTP 429: Retry-After exceeds 15 seconds; stop rather than hammering service"
+    },
+    {
+      "panel_id": "m11_USGS_254157080213800",
+      "site_id": "USGS-254157080213800",
+      "concept": "water_temperature",
+      "series_id": "75374a87e8a54078a6fabd75e2fc46b8",
+      "status": "not_attempted_due_to_rate_limit",
+      "n_records": 0,
+      "n_other_source_series_records": 0,
+      "n_identical_duplicates_removed": 0,
+      "query_urls": [],
+      "error": "earlier 429; remaining requests intentionally skipped"
+    },
+    {
+      "panel_id": "m11_USGS_254157080213800",
+      "site_id": "USGS-254157080213800",
+      "concept": "discharge",
+      "series_id": "670a4581904449c2bef1f3737e3b9dbb",
+      "status": "not_attempted_due_to_rate_limit",
+      "n_records": 0,
+      "n_other_source_series_records": 0,
+      "n_identical_duplicates_removed": 0,
+      "query_urls": [],
+      "error": "earlier 429; remaining requests intentionally skipped"
+    },
+    {
+      "panel_id": "m11_USGS_254157080213800",
+      "site_id": "USGS-254157080213800",
+      "concept": "gage_height",
+      "series_id": "47f8bc5bc6da4de7b57317374f62d981",
+      "status": "not_attempted_due_to_rate_limit",
+      "n_records": 0,
+      "n_other_source_series_records": 0,
+      "n_identical_duplicates_removed": 0,
+      "query_urls": [],
+      "error": "earlier 429; remaining requests intentionally skipped"
+    }
+  ],
+  "observation_coverage_verified": false,
+  "trained_models": 0,
+  "note": "Selected source time_series_id only. Empty complete requests are distinct from API errors. No interpolation or training claim."
+}

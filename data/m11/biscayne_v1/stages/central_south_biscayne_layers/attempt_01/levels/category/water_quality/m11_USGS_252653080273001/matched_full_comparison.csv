@@ -1,0 +1,4 @@
+panel_id,level,scope,concept,n_aligned_test_days,specialist_fcm_mae,full_panel_fcm_mae,self_ar_mae,persistence_mae,specialist_minus_full_mae,specialist_skill_vs_full,specialist_skill_vs_self_ar,specialist_skill_vs_persistence,interpretation
+m11_USGS_252653080273001,category,water_quality,salinity,74,0.009966,0.009966,0.003801,0.00335,0.0,0.0,-1.6219755835736818,-1.9749639382577802,same-site and same held-out dates; descriptive comparison only
+m11_USGS_252653080273001,category,water_quality,water_temperature,74,0.062569,0.062569,0.071789,0.01723,0.0,0.0,0.1284322976479536,-2.63139720163384,same-site and same held-out dates; descriptive comparison only
+m11_USGS_252653080273001,category,water_quality,specific_conductance,74,6.339374,6.339374,5.819108,6.384558,0.0,0.0,-0.08940648777566684,0.007077074361720115,same-site and same held-out dates; descriptive comparison only

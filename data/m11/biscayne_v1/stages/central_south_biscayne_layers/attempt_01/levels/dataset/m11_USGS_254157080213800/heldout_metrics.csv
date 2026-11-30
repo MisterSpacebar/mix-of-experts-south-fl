@@ -1,0 +1,5 @@
+concept,n_test_pairs,fcm_mae,fcm_rmse,self_ar_mae,persistence_mae,train_climatology_mae,fcm_vs_persistence_mae_delta,fcm_vs_self_ar_mae_delta,test_target_mean,unit_note
+salinity,74,0.017469,0.027137,0.016474,0.015822,0.029454,0.001647,0.000995,0.272523,ppt
+water_temperature,74,0.314449,0.392846,0.258763,0.261807,2.392738,0.052642,0.055686,27.377165,degC
+discharge,74,80.533497,108.258342,85.446127,43.058586,224.933012,37.474911,-4.912631,281.551507,ft^3/s
+gage_height,74,0.051156,0.07575,0.047387,0.049096,0.085806,0.002061,0.00377,2.897425,ft

@@ -1,0 +1,42 @@
+{
+  "region_screen": "north_biscayne",
+  "start": "2025-11-01",
+  "end": "2026-10-31",
+  "train_target_date_end": "2026-06-07",
+  "validation_target_date_end": "2026-08-19",
+  "n_observed_sites": 1,
+  "eligible_sites": [],
+  "common_days": 0,
+  "common_transitions": 0,
+  "longest_common_stretch": 0,
+  "temporal_metadata_screen_pass": false,
+  "n_spatial_folds": 0,
+  "concepts": [
+    "salinity",
+    "water_temperature"
+  ],
+  "hydrological_connectivity_verified": false,
+  "exact_sensor_depth_verified": false,
+  "raw_bytes_verified": true,
+  "regional_fcms_trained": 0,
+  "snapshots": {
+    "data\\m11\\biscayne_v1\\stages\\USGS_02286328_daily\\attempt_01": {
+      "history_manifest": "745fd382346b74df2608974b4f2820f4ab32d7e88b4d8d8c7426f6193d907f34",
+      "panels_manifest": "11e3177aaf924f5b6049dcd8ed6c2bcdf057fe30463304d652df069da99de899",
+      "identity_manifest": "528c884a854e021c101840a5600980c0ca3ed4af0f7dfffd47ce0d89eae42ecf",
+      "identity_audit": "3010fe1deed26b595dae9cebdfa17cca8af8919b447065108e807dfcf6c91d91",
+      "panel_readiness": "4b0cf1abf70d811a4441e40f5a873e6523101755aa955792e48b58c03a1b98fa",
+      "raw_sha256_recorded": "8e12d93cfd101c72aad867ab1fc88a87436d1d643c5447ab2806c42aa193a70b",
+      "raw_bytes_verified": true,
+      "raw_verification": {
+        "actual_sha256": "8e12d93cfd101c72aad867ab1fc88a87436d1d643c5447ab2806c42aa193a70b",
+        "recorded_sha256": "8e12d93cfd101c72aad867ab1fc88a87436d1d643c5447ab2806c42aa193a70b",
+        "match": "exact"
+      }
+    }
+  },
+  "coordinate_sources": {
+    "data\\m11\\biscayne_v1\\stages\\plan\\attempt_01\\shortlist.csv": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+  },
+  "note": "Near Bottom matching and discovery rectangle membership are screening evidence only; complete full-panel days are used conservatively."
+}

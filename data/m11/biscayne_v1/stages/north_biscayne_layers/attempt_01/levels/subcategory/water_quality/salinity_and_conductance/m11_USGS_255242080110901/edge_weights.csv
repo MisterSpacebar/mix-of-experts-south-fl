@@ -1,0 +1,5 @@
+source_concept,target_concept,weight,sign,edge_kind,interpretation
+salinity,salinity,0.324026,positive,self_memory,held-out predictive association; NOT demonstrated causality
+specific_conductance,salinity,0.618828,positive,cross_concept,held-out predictive association; NOT demonstrated causality
+salinity,specific_conductance,0.246407,positive,cross_concept,held-out predictive association; NOT demonstrated causality
+specific_conductance,specific_conductance,0.69815,positive,self_memory,held-out predictive association; NOT demonstrated causality

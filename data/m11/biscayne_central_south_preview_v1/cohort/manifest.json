@@ -1,0 +1,98 @@
+{
+  "region_screen": "central_south_biscayne",
+  "start": "2025-11-01",
+  "end": "2026-10-31",
+  "train_target_date_end": "2026-06-07",
+  "validation_target_date_end": "2026-08-19",
+  "n_observed_sites": 5,
+  "eligible_sites": [],
+  "common_days": 0,
+  "common_transitions": 0,
+  "longest_common_stretch": 0,
+  "temporal_metadata_screen_pass": false,
+  "n_spatial_folds": 0,
+  "concepts": [
+    "salinity",
+    "water_temperature"
+  ],
+  "hydrological_connectivity_verified": false,
+  "exact_sensor_depth_verified": false,
+  "raw_bytes_verified": true,
+  "regional_fcms_trained": 0,
+  "snapshots": {
+    "data\\m11\\biscayne_v1\\stages\\USGS_02290709_daily\\attempt_01": {
+      "history_manifest": "68ebb2b114b3eaafb2b7161118451551c29b0b274282f03a399ca9acacec1c64",
+      "panels_manifest": "da033edc81e6d6de38bc1b179afe49939f18aa25f1228778535d7d511147c522",
+      "identity_manifest": "da95460eed40e0d71488cd1f733fa611b6f74cf20d198e10f4c56043f1c78747",
+      "identity_audit": "7f3f4dd82709cc9859d7575e5dafe4d69dc5a615ecf8af71b93b87dc061a36af",
+      "panel_readiness": "def13b33f4eb722dd6eecc573934fca438c3351eff0c77d99433747d5d7b4e34",
+      "raw_sha256_recorded": "05a7486e9fda0766a836a2695ff74c28c540b5ab4b686e24c4dddc7e474468d7",
+      "raw_bytes_verified": true,
+      "raw_verification": {
+        "actual_sha256": "05a7486e9fda0766a836a2695ff74c28c540b5ab4b686e24c4dddc7e474468d7",
+        "recorded_sha256": "05a7486e9fda0766a836a2695ff74c28c540b5ab4b686e24c4dddc7e474468d7",
+        "match": "exact"
+      }
+    },
+    "data\\m11\\biscayne_v1\\stages\\USGS_252653080273001_daily\\attempt_01": {
+      "history_manifest": "5457ddc1458100b2a86b6c89441beff94f4854cece6bd2ecb3020aa4ee9dc6b2",
+      "panels_manifest": "62e295e2f549e6efcca5a3f85b18b5f9872bdbb4a1419ac5ceb4ab814e2f1fb5",
+      "identity_manifest": "66a1f14ffe07b338062befc21c8d5bec8ca041d7126e5463fd5b8034e9aa2739",
+      "identity_audit": "ffe8392bd1f731cd17ae7926c6bad3afdb72a0a534535263b181bfc71a7b7b53",
+      "panel_readiness": "22ce287c6c3158d81c881524abdeca3455c2da5d30ff9104b3a4ea47fea49bcc",
+      "raw_sha256_recorded": "f3a9abea6b52d8c6043681ab65224adfd3698cbff08b70d629021d77cbda73b1",
+      "raw_bytes_verified": true,
+      "raw_verification": {
+        "actual_sha256": "f3a9abea6b52d8c6043681ab65224adfd3698cbff08b70d629021d77cbda73b1",
+        "recorded_sha256": "f3a9abea6b52d8c6043681ab65224adfd3698cbff08b70d629021d77cbda73b1",
+        "match": "exact"
+      }
+    },
+    "data\\m11\\biscayne_v1\\stages\\USGS_252654080220201_daily\\attempt_01": {
+      "history_manifest": "bc1f9aacc57c5ee322480c75bda02aee5b1b2cde6019ef056ae66f17dc80e8dc",
+      "panels_manifest": "4a6723554929fa4e35f4633052094a82c6d99801d5f741b51f26c55990cdd3fe",
+      "identity_manifest": "7ec2d5b5888af01c825b72d8d037db2b72f21e10807ae3e590d2eddb26182242",
+      "identity_audit": "8c4945c1ae1ad7e5e2010ed5675b1f7dde904668a0292b44a9bb680024de6c30",
+      "panel_readiness": "1df1619cb10111271ef4ed631324e41e60d03d62abfacb62b52b0a65b963d957",
+      "raw_sha256_recorded": "3656577c20c6cfc6f11020a25050add36422c4fa8ab66f92273282a507679f6f",
+      "raw_bytes_verified": true,
+      "raw_verification": {
+        "actual_sha256": "3656577c20c6cfc6f11020a25050add36422c4fa8ab66f92273282a507679f6f",
+        "recorded_sha256": "3656577c20c6cfc6f11020a25050add36422c4fa8ab66f92273282a507679f6f",
+        "match": "exact"
+      }
+    },
+    "data\\m11\\biscayne_v1\\stages\\USGS_253256080205103_daily\\attempt_01": {
+      "history_manifest": "9e655fdce95c1b943014f5da55bca17ffddccf762154e273ed5b029aadaab37c",
+      "panels_manifest": "c56681d35b7532ce879438b24535c791d368e32cc3110159dab78ca58720c6c1",
+      "identity_manifest": "4b407d375a5d48cb58f248a6e6b04ac948b59977a4c0aef9bfda7d63b60aa0c1",
+      "identity_audit": "1813752d8a3cde60614ae5d598a22d5914c1e59d4784cc817481f7064f649994",
+      "panel_readiness": "15ce0c40b2b9794842f0467282aced9d8cdfaaeec15bd47e4d03b48b9cb88ae4",
+      "raw_sha256_recorded": "a04e3df1ce430c5aeeec9aaaf370590dcbd2d53d7afd035940c71df5979012d1",
+      "raw_bytes_verified": true,
+      "raw_verification": {
+        "actual_sha256": "a04e3df1ce430c5aeeec9aaaf370590dcbd2d53d7afd035940c71df5979012d1",
+        "recorded_sha256": "a04e3df1ce430c5aeeec9aaaf370590dcbd2d53d7afd035940c71df5979012d1",
+        "match": "exact"
+      }
+    },
+    "data\\m11\\biscayne_v1\\stages\\USGS_253335080213501_daily\\attempt_01": {
+      "history_manifest": "fd06522466d65f2ae1d79e1ea7ab6babf1975395663d0b70da9455504cd2f037",
+      "panels_manifest": "61a0dace334c3e33160070d293109b81673a347871f275e0e64c876d6e52b4f8",
+      "identity_manifest": "7d413090cf4fea0f0c2b26b638ac0c1c013866fd554bdc856b60790c72a24956",
+      "identity_audit": "820b0a6f89b23b7dc2bacc3480d5427e16eeca1302f2106f782197185e1e2a7f",
+      "panel_readiness": "a3751639f623ed1267fd3a95b8ba69e35a653aaa65760d049775509fc43183da",
+      "raw_sha256_recorded": "565b949ead239d65ceaf72c08f24b7c08c36d69419d14dc7d9b80c2474553b02",
+      "raw_bytes_verified": true,
+      "raw_verification": {
+        "actual_sha256": "565b949ead239d65ceaf72c08f24b7c08c36d69419d14dc7d9b80c2474553b02",
+        "recorded_sha256": "565b949ead239d65ceaf72c08f24b7c08c36d69419d14dc7d9b80c2474553b02",
+        "match": "exact"
+      }
+    }
+  },
+  "coordinate_sources": {
+    "data\\m11\\biscayne_v1\\stages\\plan\\attempt_01\\shortlist.csv": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+  },
+  "note": "Near Bottom matching and discovery rectangle membership are screening evidence only; complete full-panel days are used conservatively."
+}

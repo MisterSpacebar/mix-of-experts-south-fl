@@ -1,0 +1,16 @@
+site_id,site_name,latitude,longitude,screening_regions,selected_region,near_bottom_metadata,concepts,status
+USGS-02286328,"C-8 CANAL AT NE 135 ST AT NORTH MIAMI, FL",25.9002222222222,-80.1949722222222,north_biscayne,north_biscayne,False,salinity;water_temperature;gage_height;specific_conductance,metadata_only_not_observed
+USGS-02290709,10B BLACK CREEK CANAL AT OLD CUTLER RD NR GOULDS,25.55986111111111,-80.35955555555554,central_south_biscayne,central_south_biscayne,False,salinity;water_temperature;gage_height;specific_conductance,metadata_only_not_observed
+USGS-252653080273001,"FLORIDA CITY CANAL NR FIRE STATION IN HOMESTEAD,FL",25.447964,-80.458389,central_south_biscayne,central_south_biscayne,False,salinity;water_temperature;specific_conductance,metadata_only_not_observed
+USGS-252654080220201,"FLORIDA CITY CANAL NR SW 117TH AVE IN HOMESTEAD,FL",25.4484,-80.3673,central_south_biscayne,central_south_biscayne,False,salinity;water_temperature;specific_conductance,metadata_only_not_observed
+USGS-253256080205103,"BLACK CREEK CANAL UPSTREAM OF S-21 AT MIAMI, FL",25.5488,-80.3476,central_south_biscayne,central_south_biscayne,False,salinity;water_temperature;specific_conductance,metadata_only_not_observed
+USGS-253335080213501,G -3967,25.5598361111111,-80.3597277777778,central_south_biscayne,central_south_biscayne,False,salinity;water_temperature;specific_conductance,metadata_only_not_observed
+USGS-254016080170201,"SNAPPER CRK CANAL UPSTREAM OF S-22 AT MIAMI, FL",25.671,-80.2839,central_south_biscayne,,False,salinity;water_temperature;specific_conductance,metadata_only_not_observed
+USGS-254120080170500,"SNAPPER CREEK CA AT SW 57th AVE NR SOUTH MIAMI, FL",25.688794444444444,-80.28475833333333,central_south_biscayne,,False,salinity;water_temperature;specific_conductance,metadata_only_not_observed
+USGS-254153080213903,G  -3908,25.6982361111111,-80.3611027777778,central_south_biscayne,,False,salinity;water_temperature;specific_conductance,metadata_only_not_observed
+USGS-254154080213703,G  -3911,25.6985138888889,-80.3605277777778,central_south_biscayne,,False,salinity;water_temperature;specific_conductance,metadata_only_not_observed
+USGS-254157080213800,"SNAPPER CREEK NO.5 ABV WATER PIPE NR S. MIAMI, FL",25.6990555555556,-80.3606111111111,central_south_biscayne,central_south_biscayne,False,salinity;water_temperature;discharge;gage_height,metadata_only_not_observed
+USGS-254838080155301,"MIAMI CANAL UPSTREAM OF S-26 AT MIAMI, FL",25.8106,-80.2648,north_biscayne,north_biscayne,False,salinity;water_temperature;specific_conductance,metadata_only_not_observed
+USGS-254929080170101,"MIAMI CANAL UPSTREAM OF S-26 AT MIAMI SPRINGS, FL",25.8246,-80.2836,north_biscayne,north_biscayne,False,salinity;water_temperature;specific_conductance,metadata_only_not_observed
+USGS-255242080110901,"C-8 CANAL UPSTREAM OF S-28 AT NORTH MIAMI, FL",25.8783,-80.1857,north_biscayne,north_biscayne,False,salinity;water_temperature;specific_conductance,metadata_only_not_observed
+USGS-255358080114102,G  -3601I,25.900175,-80.194775,north_biscayne,north_biscayne,False,salinity;water_temperature;specific_conductance,metadata_only_not_observed

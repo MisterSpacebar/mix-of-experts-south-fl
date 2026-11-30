@@ -1,0 +1,72 @@
+{
+  "n_observed_stations": 1,
+  "n_registry_entries": 7,
+  "registry_counts": {
+    "station_fcm": 3,
+    "unfitted_candidate": 3,
+    "persistence": 1
+  },
+  "n_duplicate_scope_aliases": 0,
+  "n_regional_holdout_folds": 0,
+  "n_station_replay_targets": 666,
+  "n_mixture_replay_targets": 0,
+  "n_route_replay_rows": 666,
+  "n_station_edges": 29,
+  "n_residual_edges": 0,
+  "n_mixture_weight_rows": 0,
+  "n_region_category_cells": 70,
+  "replay_matches_original": true,
+  "raw_reverified": false,
+  "source_lineage": {
+    "data\\m11\\biscayne_v1\\stages\\USGS_02286328_daily\\attempt_01": {
+      "history_manifest": "745fd382346b74df2608974b4f2820f4ab32d7e88b4d8d8c7426f6193d907f34",
+      "panels_manifest": "11e3177aaf924f5b6049dcd8ed6c2bcdf057fe30463304d652df069da99de899",
+      "identity_manifest": "528c884a854e021c101840a5600980c0ca3ed4af0f7dfffd47ce0d89eae42ecf",
+      "identity_audit": "3010fe1deed26b595dae9cebdfa17cca8af8919b447065108e807dfcf6c91d91",
+      "panel_readiness": "4b0cf1abf70d811a4441e40f5a873e6523101755aa955792e48b58c03a1b98fa",
+      "raw_sha256_recorded": "8e12d93cfd101c72aad867ab1fc88a87436d1d643c5447ab2806c42aa193a70b",
+      "raw_bytes_verified": false
+    }
+  },
+  "source_hashes": {
+    "data\\m11\\biscayne_north_preview_v1\\cohort\\station_cohort.csv": "c23afab03a4a0c54fa4b40b9b718d02f6b71c9f18b23212d1bf74cbf3bd5865c",
+    "data\\m11\\biscayne_north_preview_v1\\layers\\manifest.json": "10ef13386b2c38af82166960c0b3eaa5cfd338af425299037cdc4b7b07a33bc6",
+    "data\\m11\\biscayne_north_preview_v1\\layers\\model_registry.csv": "45a7e1ce6d753bc3978f1e7dd8923f63108ef558f1917a78320232ba04de5322",
+    "data\\m11\\biscayne_v1\\stages\\USGS_02286328_daily\\attempt_01\\m11_USGS_02286328.csv": "74821d6142cb6e64385cd611854640556efd075533199108b7b9b53172f19e5f",
+    "data\\m11\\biscayne_v1\\stages\\USGS_02286328_daily\\attempt_01\\panel_readiness.csv": "4b0cf1abf70d811a4441e40f5a873e6523101755aa955792e48b58c03a1b98fa",
+    "data\\m11\\biscayne_north_preview_v1\\layers\\levels\\dataset\\m11_USGS_02286328\\fcm_model.json": "0566a5294bfe2936750d35bd6a1cfc3a96858d168c4937a891edc11e07093784",
+    "data\\m11\\biscayne_north_preview_v1\\layers\\levels\\dataset\\m11_USGS_02286328\\edge_weights.csv": "4886e36671e01a65f361be7daca4151fa8dbe811425fa8a2686da2d4e1592818",
+    "data\\m11\\biscayne_north_preview_v1\\layers\\levels\\dataset\\m11_USGS_02286328\\heldout_predictions.csv": "4610ce1d2a9160de232579d12659565bd8a55dbd81108f0cf7db82bf5e537bc8",
+    "data\\m11\\biscayne_north_preview_v1\\layers\\levels\\dataset\\m11_USGS_02286328\\heldout_metrics.csv": "266297bfb06c289daf7af6a92001e00f389c3542227936697b823187f16a9efa",
+    "data\\m11\\biscayne_north_preview_v1\\layers\\levels\\category\\water_quality\\m11_USGS_02286328\\fcm_model.json": "aae6cb14f02b14ae572acf8d87a3bcadd732bf96b45ddd9900e49544bddb2690",
+    "data\\m11\\biscayne_north_preview_v1\\layers\\levels\\category\\water_quality\\m11_USGS_02286328\\edge_weights.csv": "8bcb23a33823f9ab1c0276baedf08c5cf9b56da212df166b5aa6bee9e2f22373",
+    "data\\m11\\biscayne_north_preview_v1\\layers\\levels\\category\\water_quality\\m11_USGS_02286328\\heldout_predictions.csv": "845e910ca7d32e964082edad7485096b5496c6adcadc6aff8af890efc6b76994",
+    "data\\m11\\biscayne_north_preview_v1\\layers\\levels\\category\\water_quality\\m11_USGS_02286328\\heldout_metrics.csv": "c2b46e0b1f13e93187a18612bd39b242e9c435388f05a7abf479abaf3ab3d1de",
+    "data\\m11\\biscayne_north_preview_v1\\layers\\levels\\subcategory\\water_quality\\salinity_and_conductance\\m11_USGS_02286328\\fcm_model.json": "4883627ca229592105e7fce881e9c2427f993f679a9210ae0ff39517c38b5a03",
+    "data\\m11\\biscayne_north_preview_v1\\layers\\levels\\subcategory\\water_quality\\salinity_and_conductance\\m11_USGS_02286328\\edge_weights.csv": "5fcbefbaa22f01862c594be330ff6285d60ac7dc68d01ef5dd77f6f088d1bbe4",
+    "data\\m11\\biscayne_north_preview_v1\\layers\\levels\\subcategory\\water_quality\\salinity_and_conductance\\m11_USGS_02286328\\heldout_predictions.csv": "6dff65ed775c8aa02ddd465e838406012b22230b067754e3c9dee06b4114a2bb",
+    "data\\m11\\biscayne_north_preview_v1\\layers\\levels\\subcategory\\water_quality\\salinity_and_conductance\\m11_USGS_02286328\\heldout_metrics.csv": "609e4d7dbb931bc6698de5c08e86c8df1aedceb99bf434c6aec6ece0b84dfa5a"
+  },
+  "source_experiment_manifest_sha256": null,
+  "model_selection_on_test": false,
+  "exploratory_reused_test_period": false,
+  "deployed_experts": 0,
+  "overall_ecosystem_fcms_trained": 0,
+  "new_models_trained": 0,
+  "regional_transport_model_trained": false,
+  "hydrological_connectivity_verified": false,
+  "as_issued_availability_verified": false,
+  "exact_sensor_depth_verified": false,
+  "outputs_sha256": {
+    "atlas.html": "d6abc007b5cd95e3ad971e58f62d63fc05644a3c1c0df852a726763f0fb2f6c3",
+    "expert_registry.csv": "a072919dd6d6be114b67a7d35af02ae816de295334359a23f8be91d7a3c35bc2",
+    "mixture_weights.csv": "9ba0d6f18194224d935d2fa5bac93e73ca101d72cfc5a54459499d437e199648",
+    "paired_policy_evidence.csv": "5569b7d00e0c0cae1783a94d22df8c1453384e59e7a10b36cb46987e73178eeb",
+    "region_category_coverage.csv": "b3211c8d282c3af310ac1d09f3db06aadf816c673747ffd26e2d1c5b15a91109",
+    "residual_edges.csv": "50cf6590214124f1abc75ffbc035cdc1f328931f2e0ea406fc40977556f2ecfa",
+    "route_metrics.csv": "079b29f6d0561c58303a0b07ee3e658ff7fa06c7dd03de859f3b170daed2cfb4",
+    "route_replay.csv": "a6addb7778e796092c60303bf1f4539c81cc2377ccf1f9cd143f9da378ca9cf3",
+    "station_edges.csv": "3fb0754a92ed16b71cba61769b8b1f028dfc1cda1017a587c752097e7b02852a",
+    "INDEX.md": "ef97202b5a26bc831a169697620716ea4af1df6fa6c1007ec724f67f8191ade4"
+  }
+}

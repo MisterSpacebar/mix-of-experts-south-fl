@@ -1,0 +1,1872 @@
+{
+  "config": {
+    "delay": 2.0,
+    "end": "2026-10-31",
+    "excluded_m10_sites": [
+      "USGS-0229070854",
+      "USGS-02290930",
+      "USGS-255138081321701",
+      "USGS-255327081275900",
+      "USGS-255432081303900",
+      "USGS-255534081324000",
+      "USGS-255654081350200",
+      "USGS-255726081303700"
+    ],
+    "identity_max_age_days": 7,
+    "inventory": [
+      {
+        "path": "data\\inventory\\combined_v3\\stations.csv",
+        "sha256": "d8026fd6def49de808d34ddcd14e4cf788479e66b7ace8c784930011db677255"
+      },
+      {
+        "path": "data\\inventory\\parameters_harmonized_v1\\parameter_periods.csv",
+        "sha256": "5c0eea5df2e7dabadbc76ef42ab945fc5c8936af3331032a721cc373cb374e96"
+      }
+    ],
+    "max_concepts": 4,
+    "max_requests": 1296,
+    "min_sites": 4,
+    "per_region": 6,
+    "protocol": "m11_frozen_m10_v1",
+    "regions": [
+      "north_biscayne",
+      "central_south_biscayne"
+    ],
+    "start": "2025-11-01",
+    "tide_id": "8723214",
+    "weather_id": "USW00012839"
+  },
+  "stages": {
+    "USGS_02286328_daily": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_02286328_history": {
+          "history_manifest.json": "745fd382346b74df2608974b4f2820f4ab32d7e88b4d8d8c7426f6193d907f34",
+          "history_plan_used.csv": "e2baed073cae367cd3685a8154400586859557d00283a04cc57825d247fb5ee7",
+          "observations.csv": "8e12d93cfd101c72aad867ab1fc88a87436d1d643c5447ab2806c42aa193a70b"
+        }
+      },
+      "files": {
+        "m11_USGS_02286328.csv": "74821d6142cb6e64385cd611854640556efd075533199108b7b9b53172f19e5f",
+        "panel_readiness.csv": "4b0cf1abf70d811a4441e40f5a873e6523101755aa955792e48b58c03a1b98fa",
+        "panels_manifest.json": "11e3177aaf924f5b6049dcd8ed6c2bcdf057fe30463304d652df069da99de899"
+      },
+      "path": "stages/USGS_02286328_daily/attempt_01",
+      "status": "complete"
+    },
+    "USGS_02286328_history": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_02286328_identity": {
+          "history_plan.csv": "e2baed073cae367cd3685a8154400586859557d00283a04cc57825d247fb5ee7",
+          "identity_manifest.json": "528c884a854e021c101840a5600980c0ca3ed4af0f7dfffd47ce0d89eae42ecf",
+          "series_identity_audit.csv": "3010fe1deed26b595dae9cebdfa17cca8af8919b447065108e807dfcf6c91d91"
+        }
+      },
+      "files": {
+        "history_manifest.json": "745fd382346b74df2608974b4f2820f4ab32d7e88b4d8d8c7426f6193d907f34",
+        "history_plan_used.csv": "e2baed073cae367cd3685a8154400586859557d00283a04cc57825d247fb5ee7",
+        "observations.csv": "8e12d93cfd101c72aad867ab1fc88a87436d1d643c5447ab2806c42aa193a70b"
+      },
+      "path": "stages/USGS_02286328_history/attempt_01",
+      "status": "complete"
+    },
+    "USGS_02286328_identity": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_02286328_plan": {
+          "history_plan.csv": "bacc6b2b7be74a75c4f12f857581e2dcc9fb63ea4cd8596d0f1e937a288047be"
+        }
+      },
+      "files": {
+        "history_plan.csv": "e2baed073cae367cd3685a8154400586859557d00283a04cc57825d247fb5ee7",
+        "identity_manifest.json": "528c884a854e021c101840a5600980c0ca3ed4af0f7dfffd47ce0d89eae42ecf",
+        "series_identity_audit.csv": "3010fe1deed26b595dae9cebdfa17cca8af8919b447065108e807dfcf6c91d91"
+      },
+      "path": "stages/USGS_02286328_identity/attempt_01",
+      "status": "complete"
+    },
+    "USGS_02286328_plan": {
+      "attempt": 1,
+      "dependencies": {
+        "plan": {
+          "history_plan.csv": "75757c5b3573a740ed2b5f7f932a0bacbd849f57cada289e9f83a3047e2112a1",
+          "manifest.json": "8c2bc465a1a2053618943627c5d8d9092ddcccd8d8aeae80e0801f3c82fb48d9",
+          "shortlist.csv": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+        }
+      },
+      "files": {
+        "history_plan.csv": "bacc6b2b7be74a75c4f12f857581e2dcc9fb63ea4cd8596d0f1e937a288047be"
+      },
+      "path": "stages/USGS_02286328_plan/attempt_01",
+      "status": "complete"
+    },
+    "USGS_02290709_daily": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_02290709_history": {
+          "history_manifest.json": "68ebb2b114b3eaafb2b7161118451551c29b0b274282f03a399ca9acacec1c64",
+          "history_plan_used.csv": "6beb1ba53bdbc7024123c01d049ca7089ca6e1c0979cdb0f1df09e5c0a187c56",
+          "observations.csv": "05a7486e9fda0766a836a2695ff74c28c540b5ab4b686e24c4dddc7e474468d7"
+        }
+      },
+      "files": {
+        "m11_USGS_02290709.csv": "46d6430a42c694fe10e99f2d1f1b52e96936efbe0d188504dc27435dbb735405",
+        "panel_readiness.csv": "def13b33f4eb722dd6eecc573934fca438c3351eff0c77d99433747d5d7b4e34",
+        "panels_manifest.json": "da033edc81e6d6de38bc1b179afe49939f18aa25f1228778535d7d511147c522"
+      },
+      "path": "stages/USGS_02290709_daily/attempt_01",
+      "status": "complete"
+    },
+    "USGS_02290709_history": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_02290709_identity": {
+          "history_plan.csv": "6beb1ba53bdbc7024123c01d049ca7089ca6e1c0979cdb0f1df09e5c0a187c56",
+          "identity_manifest.json": "da95460eed40e0d71488cd1f733fa611b6f74cf20d198e10f4c56043f1c78747",
+          "series_identity_audit.csv": "7f3f4dd82709cc9859d7575e5dafe4d69dc5a615ecf8af71b93b87dc061a36af"
+        }
+      },
+      "files": {
+        "history_manifest.json": "68ebb2b114b3eaafb2b7161118451551c29b0b274282f03a399ca9acacec1c64",
+        "history_plan_used.csv": "6beb1ba53bdbc7024123c01d049ca7089ca6e1c0979cdb0f1df09e5c0a187c56",
+        "observations.csv": "05a7486e9fda0766a836a2695ff74c28c540b5ab4b686e24c4dddc7e474468d7"
+      },
+      "path": "stages/USGS_02290709_history/attempt_01",
+      "status": "complete"
+    },
+    "USGS_02290709_identity": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_02290709_plan": {
+          "history_plan.csv": "3d7c69c0ec66664bbee65fcc4120e02e9508a4f97866d2f82c2b921110433c9e"
+        }
+      },
+      "files": {
+        "history_plan.csv": "6beb1ba53bdbc7024123c01d049ca7089ca6e1c0979cdb0f1df09e5c0a187c56",
+        "identity_manifest.json": "da95460eed40e0d71488cd1f733fa611b6f74cf20d198e10f4c56043f1c78747",
+        "series_identity_audit.csv": "7f3f4dd82709cc9859d7575e5dafe4d69dc5a615ecf8af71b93b87dc061a36af"
+      },
+      "path": "stages/USGS_02290709_identity/attempt_01",
+      "status": "complete"
+    },
+    "USGS_02290709_plan": {
+      "attempt": 1,
+      "dependencies": {
+        "plan": {
+          "history_plan.csv": "75757c5b3573a740ed2b5f7f932a0bacbd849f57cada289e9f83a3047e2112a1",
+          "manifest.json": "8c2bc465a1a2053618943627c5d8d9092ddcccd8d8aeae80e0801f3c82fb48d9",
+          "shortlist.csv": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+        }
+      },
+      "files": {
+        "history_plan.csv": "3d7c69c0ec66664bbee65fcc4120e02e9508a4f97866d2f82c2b921110433c9e"
+      },
+      "path": "stages/USGS_02290709_plan/attempt_01",
+      "status": "complete"
+    },
+    "USGS_252653080273001_daily": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_252653080273001_history": {
+          "history_manifest.json": "5457ddc1458100b2a86b6c89441beff94f4854cece6bd2ecb3020aa4ee9dc6b2",
+          "history_plan_used.csv": "0d8a083b740207aa595347b915e99dafbfed9ff5e4b12fb6c55aa094a96c92fa",
+          "observations.csv": "f3a9abea6b52d8c6043681ab65224adfd3698cbff08b70d629021d77cbda73b1"
+        }
+      },
+      "files": {
+        "m11_USGS_252653080273001.csv": "8d4fdf59c2106d3ee853f6d9e28b5dc8c9ab9d57deb582c9f5948947488f2f84",
+        "panel_readiness.csv": "22ce287c6c3158d81c881524abdeca3455c2da5d30ff9104b3a4ea47fea49bcc",
+        "panels_manifest.json": "62e295e2f549e6efcca5a3f85b18b5f9872bdbb4a1419ac5ceb4ab814e2f1fb5"
+      },
+      "path": "stages/USGS_252653080273001_daily/attempt_01",
+      "status": "complete"
+    },
+    "USGS_252653080273001_history": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_252653080273001_identity": {
+          "history_plan.csv": "0d8a083b740207aa595347b915e99dafbfed9ff5e4b12fb6c55aa094a96c92fa",
+          "identity_manifest.json": "66a1f14ffe07b338062befc21c8d5bec8ca041d7126e5463fd5b8034e9aa2739",
+          "series_identity_audit.csv": "ffe8392bd1f731cd17ae7926c6bad3afdb72a0a534535263b181bfc71a7b7b53"
+        }
+      },
+      "files": {
+        "history_manifest.json": "5457ddc1458100b2a86b6c89441beff94f4854cece6bd2ecb3020aa4ee9dc6b2",
+        "history_plan_used.csv": "0d8a083b740207aa595347b915e99dafbfed9ff5e4b12fb6c55aa094a96c92fa",
+        "observations.csv": "f3a9abea6b52d8c6043681ab65224adfd3698cbff08b70d629021d77cbda73b1"
+      },
+      "path": "stages/USGS_252653080273001_history/attempt_01",
+      "status": "complete"
+    },
+    "USGS_252653080273001_identity": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_252653080273001_plan": {
+          "history_plan.csv": "e1e067fd13904c45360798a37c54ce1c49b19e4340d1ee48585dc3ec4c15bac3"
+        }
+      },
+      "files": {
+        "history_plan.csv": "0d8a083b740207aa595347b915e99dafbfed9ff5e4b12fb6c55aa094a96c92fa",
+        "identity_manifest.json": "66a1f14ffe07b338062befc21c8d5bec8ca041d7126e5463fd5b8034e9aa2739",
+        "series_identity_audit.csv": "ffe8392bd1f731cd17ae7926c6bad3afdb72a0a534535263b181bfc71a7b7b53"
+      },
+      "path": "stages/USGS_252653080273001_identity/attempt_01",
+      "status": "complete"
+    },
+    "USGS_252653080273001_plan": {
+      "attempt": 1,
+      "dependencies": {
+        "plan": {
+          "history_plan.csv": "75757c5b3573a740ed2b5f7f932a0bacbd849f57cada289e9f83a3047e2112a1",
+          "manifest.json": "8c2bc465a1a2053618943627c5d8d9092ddcccd8d8aeae80e0801f3c82fb48d9",
+          "shortlist.csv": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+        }
+      },
+      "files": {
+        "history_plan.csv": "e1e067fd13904c45360798a37c54ce1c49b19e4340d1ee48585dc3ec4c15bac3"
+      },
+      "path": "stages/USGS_252653080273001_plan/attempt_01",
+      "status": "complete"
+    },
+    "USGS_252654080220201_daily": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_252654080220201_history": {
+          "history_manifest.json": "bc1f9aacc57c5ee322480c75bda02aee5b1b2cde6019ef056ae66f17dc80e8dc",
+          "history_plan_used.csv": "a30150ee46e51cec4bb48d2ed617ecf7ec8190e27568c256b80ba9c5dd682514",
+          "observations.csv": "3656577c20c6cfc6f11020a25050add36422c4fa8ab66f92273282a507679f6f"
+        }
+      },
+      "files": {
+        "m11_USGS_252654080220201.csv": "2204d3bb9efac7ff4e4659804a066af82e2df0e3fc4358e88fb072957b671483",
+        "panel_readiness.csv": "1df1619cb10111271ef4ed631324e41e60d03d62abfacb62b52b0a65b963d957",
+        "panels_manifest.json": "4a6723554929fa4e35f4633052094a82c6d99801d5f741b51f26c55990cdd3fe"
+      },
+      "path": "stages/USGS_252654080220201_daily/attempt_01",
+      "status": "complete"
+    },
+    "USGS_252654080220201_history": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_252654080220201_identity": {
+          "history_plan.csv": "a30150ee46e51cec4bb48d2ed617ecf7ec8190e27568c256b80ba9c5dd682514",
+          "identity_manifest.json": "7ec2d5b5888af01c825b72d8d037db2b72f21e10807ae3e590d2eddb26182242",
+          "series_identity_audit.csv": "8c4945c1ae1ad7e5e2010ed5675b1f7dde904668a0292b44a9bb680024de6c30"
+        }
+      },
+      "files": {
+        "history_manifest.json": "bc1f9aacc57c5ee322480c75bda02aee5b1b2cde6019ef056ae66f17dc80e8dc",
+        "history_plan_used.csv": "a30150ee46e51cec4bb48d2ed617ecf7ec8190e27568c256b80ba9c5dd682514",
+        "observations.csv": "3656577c20c6cfc6f11020a25050add36422c4fa8ab66f92273282a507679f6f"
+      },
+      "path": "stages/USGS_252654080220201_history/attempt_01",
+      "status": "complete"
+    },
+    "USGS_252654080220201_identity": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_252654080220201_plan": {
+          "history_plan.csv": "5aab11a15d734b2baf5fde6b1b55a1fc776a40727fc204223cd84cfdda80596b"
+        }
+      },
+      "files": {
+        "history_plan.csv": "a30150ee46e51cec4bb48d2ed617ecf7ec8190e27568c256b80ba9c5dd682514",
+        "identity_manifest.json": "7ec2d5b5888af01c825b72d8d037db2b72f21e10807ae3e590d2eddb26182242",
+        "series_identity_audit.csv": "8c4945c1ae1ad7e5e2010ed5675b1f7dde904668a0292b44a9bb680024de6c30"
+      },
+      "path": "stages/USGS_252654080220201_identity/attempt_01",
+      "status": "complete"
+    },
+    "USGS_252654080220201_plan": {
+      "attempt": 1,
+      "dependencies": {
+        "plan": {
+          "history_plan.csv": "75757c5b3573a740ed2b5f7f932a0bacbd849f57cada289e9f83a3047e2112a1",
+          "manifest.json": "8c2bc465a1a2053618943627c5d8d9092ddcccd8d8aeae80e0801f3c82fb48d9",
+          "shortlist.csv": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+        }
+      },
+      "files": {
+        "history_plan.csv": "5aab11a15d734b2baf5fde6b1b55a1fc776a40727fc204223cd84cfdda80596b"
+      },
+      "path": "stages/USGS_252654080220201_plan/attempt_01",
+      "status": "complete"
+    },
+    "USGS_253256080205103_daily": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_253256080205103_history": {
+          "history_manifest.json": "9e655fdce95c1b943014f5da55bca17ffddccf762154e273ed5b029aadaab37c",
+          "history_plan_used.csv": "2788b944b6f0261729f462ee4eb3422519bc4e62cc935af023964f86d9cc1891",
+          "observations.csv": "a04e3df1ce430c5aeeec9aaaf370590dcbd2d53d7afd035940c71df5979012d1"
+        }
+      },
+      "files": {
+        "m11_USGS_253256080205103.csv": "f21df5ba2175f0d163c5f09df0645f9a64e3c069456454f1d295442a4a091e54",
+        "panel_readiness.csv": "15ce0c40b2b9794842f0467282aced9d8cdfaaeec15bd47e4d03b48b9cb88ae4",
+        "panels_manifest.json": "c56681d35b7532ce879438b24535c791d368e32cc3110159dab78ca58720c6c1"
+      },
+      "path": "stages/USGS_253256080205103_daily/attempt_01",
+      "status": "complete"
+    },
+    "USGS_253256080205103_history": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_253256080205103_identity": {
+          "history_plan.csv": "2788b944b6f0261729f462ee4eb3422519bc4e62cc935af023964f86d9cc1891",
+          "identity_manifest.json": "4b407d375a5d48cb58f248a6e6b04ac948b59977a4c0aef9bfda7d63b60aa0c1",
+          "series_identity_audit.csv": "1813752d8a3cde60614ae5d598a22d5914c1e59d4784cc817481f7064f649994"
+        }
+      },
+      "files": {
+        "history_manifest.json": "9e655fdce95c1b943014f5da55bca17ffddccf762154e273ed5b029aadaab37c",
+        "history_plan_used.csv": "2788b944b6f0261729f462ee4eb3422519bc4e62cc935af023964f86d9cc1891",
+        "observations.csv": "a04e3df1ce430c5aeeec9aaaf370590dcbd2d53d7afd035940c71df5979012d1"
+      },
+      "path": "stages/USGS_253256080205103_history/attempt_01",
+      "status": "complete"
+    },
+    "USGS_253256080205103_identity": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_253256080205103_plan": {
+          "history_plan.csv": "a7e4c6d6fc2b899982a3c05e0dbb74cf18b89e423955fc5c54a5d0c6e1947ed1"
+        }
+      },
+      "files": {
+        "history_plan.csv": "2788b944b6f0261729f462ee4eb3422519bc4e62cc935af023964f86d9cc1891",
+        "identity_manifest.json": "4b407d375a5d48cb58f248a6e6b04ac948b59977a4c0aef9bfda7d63b60aa0c1",
+        "series_identity_audit.csv": "1813752d8a3cde60614ae5d598a22d5914c1e59d4784cc817481f7064f649994"
+      },
+      "path": "stages/USGS_253256080205103_identity/attempt_01",
+      "status": "complete"
+    },
+    "USGS_253256080205103_plan": {
+      "attempt": 1,
+      "dependencies": {
+        "plan": {
+          "history_plan.csv": "75757c5b3573a740ed2b5f7f932a0bacbd849f57cada289e9f83a3047e2112a1",
+          "manifest.json": "8c2bc465a1a2053618943627c5d8d9092ddcccd8d8aeae80e0801f3c82fb48d9",
+          "shortlist.csv": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+        }
+      },
+      "files": {
+        "history_plan.csv": "a7e4c6d6fc2b899982a3c05e0dbb74cf18b89e423955fc5c54a5d0c6e1947ed1"
+      },
+      "path": "stages/USGS_253256080205103_plan/attempt_01",
+      "status": "complete"
+    },
+    "USGS_253335080213501_daily": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_253335080213501_history": {
+          "history_manifest.json": "fd06522466d65f2ae1d79e1ea7ab6babf1975395663d0b70da9455504cd2f037",
+          "history_plan_used.csv": "1e4d6ca50929bb491bff46f5490dc640c644d4ce34fe38181bdf41594ebdeff0",
+          "observations.csv": "565b949ead239d65ceaf72c08f24b7c08c36d69419d14dc7d9b80c2474553b02"
+        }
+      },
+      "files": {
+        "m11_USGS_253335080213501.csv": "9a1ce69a1659312db71bbed262102b92d4807796d21f4da56a5707cf1052fae4",
+        "panel_readiness.csv": "a3751639f623ed1267fd3a95b8ba69e35a653aaa65760d049775509fc43183da",
+        "panels_manifest.json": "61a0dace334c3e33160070d293109b81673a347871f275e0e64c876d6e52b4f8"
+      },
+      "path": "stages/USGS_253335080213501_daily/attempt_01",
+      "status": "complete"
+    },
+    "USGS_253335080213501_history": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_253335080213501_identity": {
+          "history_plan.csv": "1e4d6ca50929bb491bff46f5490dc640c644d4ce34fe38181bdf41594ebdeff0",
+          "identity_manifest.json": "7d413090cf4fea0f0c2b26b638ac0c1c013866fd554bdc856b60790c72a24956",
+          "series_identity_audit.csv": "820b0a6f89b23b7dc2bacc3480d5427e16eeca1302f2106f782197185e1e2a7f"
+        }
+      },
+      "files": {
+        "history_manifest.json": "fd06522466d65f2ae1d79e1ea7ab6babf1975395663d0b70da9455504cd2f037",
+        "history_plan_used.csv": "1e4d6ca50929bb491bff46f5490dc640c644d4ce34fe38181bdf41594ebdeff0",
+        "observations.csv": "565b949ead239d65ceaf72c08f24b7c08c36d69419d14dc7d9b80c2474553b02"
+      },
+      "path": "stages/USGS_253335080213501_history/attempt_01",
+      "status": "complete"
+    },
+    "USGS_253335080213501_identity": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_253335080213501_plan": {
+          "history_plan.csv": "6e6c1fcffdfc7c8b8e34c8101f8948f2daf715c7f46a9af0fd5280a20aed9070"
+        }
+      },
+      "files": {
+        "history_plan.csv": "1e4d6ca50929bb491bff46f5490dc640c644d4ce34fe38181bdf41594ebdeff0",
+        "identity_manifest.json": "7d413090cf4fea0f0c2b26b638ac0c1c013866fd554bdc856b60790c72a24956",
+        "series_identity_audit.csv": "820b0a6f89b23b7dc2bacc3480d5427e16eeca1302f2106f782197185e1e2a7f"
+      },
+      "path": "stages/USGS_253335080213501_identity/attempt_01",
+      "status": "complete"
+    },
+    "USGS_253335080213501_plan": {
+      "attempt": 1,
+      "dependencies": {
+        "plan": {
+          "history_plan.csv": "75757c5b3573a740ed2b5f7f932a0bacbd849f57cada289e9f83a3047e2112a1",
+          "manifest.json": "8c2bc465a1a2053618943627c5d8d9092ddcccd8d8aeae80e0801f3c82fb48d9",
+          "shortlist.csv": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+        }
+      },
+      "files": {
+        "history_plan.csv": "6e6c1fcffdfc7c8b8e34c8101f8948f2daf715c7f46a9af0fd5280a20aed9070"
+      },
+      "path": "stages/USGS_253335080213501_plan/attempt_01",
+      "status": "complete"
+    },
+    "USGS_254157080213800_daily": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_254157080213800_history": {
+          "history_manifest.json": "e19766b07c150e9bdbb8ef203972c865a022d05baf2596f41182a3648c4abc16",
+          "history_plan_used.csv": "99a58ae28b58ff79f7887644041ba175a939e5a9cf3a316f23f55262d691d5c9",
+          "observations.csv": "5247ae67d3bfa780ceb920d63aa7449b1f7223c205bc86850f82cfc9e7465856"
+        }
+      },
+      "files": {
+        "m11_USGS_254157080213800.csv": "f5f69770e8c11fc4f73a8388a8f7d1e5724a692a128061cd43972346c42f0ff4",
+        "panel_readiness.csv": "466b08958a54f3b0474ee59ce9e12e5c8085b98ff57ce6ebf2c96f34030272d6",
+        "panels_manifest.json": "eaa276d7d3ce1c2ba63056c69231ceb2d01601d26ea0d31fcecc32136547e0ab"
+      },
+      "path": "stages/USGS_254157080213800_daily/attempt_01",
+      "status": "complete"
+    },
+    "USGS_254157080213800_history": {
+      "attempt": 4,
+      "dependencies": {
+        "USGS_254157080213800_identity": {
+          "history_plan.csv": "99a58ae28b58ff79f7887644041ba175a939e5a9cf3a316f23f55262d691d5c9",
+          "identity_manifest.json": "79eb43838d9de5be05196e0394db025d7dfb2df74b838c9fa4b9a5c7c4502e18",
+          "series_identity_audit.csv": "1cf39dce96a47c630cb1e2d2857be3bdfdda70648fe60c4559509a8d836ea4b3"
+        }
+      },
+      "files": {
+        "history_manifest.json": "e19766b07c150e9bdbb8ef203972c865a022d05baf2596f41182a3648c4abc16",
+        "history_plan_used.csv": "99a58ae28b58ff79f7887644041ba175a939e5a9cf3a316f23f55262d691d5c9",
+        "observations.csv": "5247ae67d3bfa780ceb920d63aa7449b1f7223c205bc86850f82cfc9e7465856"
+      },
+      "path": "stages/USGS_254157080213800_history/attempt_04",
+      "status": "complete"
+    },
+    "USGS_254157080213800_identity": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_254157080213800_plan": {
+          "history_plan.csv": "1ebe4917b99d72cfcbd1e0ed45f6e0a3037f2c0de83e3411e9017724642e459a"
+        }
+      },
+      "files": {
+        "history_plan.csv": "99a58ae28b58ff79f7887644041ba175a939e5a9cf3a316f23f55262d691d5c9",
+        "identity_manifest.json": "79eb43838d9de5be05196e0394db025d7dfb2df74b838c9fa4b9a5c7c4502e18",
+        "series_identity_audit.csv": "1cf39dce96a47c630cb1e2d2857be3bdfdda70648fe60c4559509a8d836ea4b3"
+      },
+      "path": "stages/USGS_254157080213800_identity/attempt_01",
+      "status": "complete"
+    },
+    "USGS_254157080213800_plan": {
+      "attempt": 1,
+      "dependencies": {
+        "plan": {
+          "history_plan.csv": "75757c5b3573a740ed2b5f7f932a0bacbd849f57cada289e9f83a3047e2112a1",
+          "manifest.json": "8c2bc465a1a2053618943627c5d8d9092ddcccd8d8aeae80e0801f3c82fb48d9",
+          "shortlist.csv": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+        }
+      },
+      "files": {
+        "history_plan.csv": "1ebe4917b99d72cfcbd1e0ed45f6e0a3037f2c0de83e3411e9017724642e459a"
+      },
+      "path": "stages/USGS_254157080213800_plan/attempt_01",
+      "status": "complete"
+    },
+    "USGS_254838080155301_daily": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_254838080155301_history": {
+          "history_manifest.json": "69fcbb23f9e67cf55bc666eb671f2bedfb8676f6016f75f1b1fba2b92ddffc47",
+          "history_plan_used.csv": "b573483a2530200633f44311392a5cf12e411b3df65988588dfc1cc04b56b2b6",
+          "observations.csv": "6ace904d78d7ace02636bb635caeb7a6e54330fc18ac18de704ab2d85bfa2eac"
+        }
+      },
+      "files": {
+        "m11_USGS_254838080155301.csv": "f5d73b7a158569d7912a805d5cc1f69f3ca89a367b9a5bd943cc10a3aaf86d8a",
+        "panel_readiness.csv": "c318a4820d0466fe43d9e6b961dedf7d96aa2fb05f05f2b062e683efaf344d4d",
+        "panels_manifest.json": "8e1b3d74eec1836b347066b70ee7f6e0bebb94c9f7f18d489af5982a31e7e2d9"
+      },
+      "path": "stages/USGS_254838080155301_daily/attempt_01",
+      "status": "complete"
+    },
+    "USGS_254838080155301_history": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_254838080155301_identity": {
+          "history_plan.csv": "b573483a2530200633f44311392a5cf12e411b3df65988588dfc1cc04b56b2b6",
+          "identity_manifest.json": "34698aa478fb87890237150da7c92de9d90228d5f6f7c478553f2884cbb9f589",
+          "series_identity_audit.csv": "791938afb6677de6aa84b8d1cd0a6af62e15366cc1f7c635218978a1512b07f2"
+        }
+      },
+      "files": {
+        "history_manifest.json": "69fcbb23f9e67cf55bc666eb671f2bedfb8676f6016f75f1b1fba2b92ddffc47",
+        "history_plan_used.csv": "b573483a2530200633f44311392a5cf12e411b3df65988588dfc1cc04b56b2b6",
+        "observations.csv": "6ace904d78d7ace02636bb635caeb7a6e54330fc18ac18de704ab2d85bfa2eac"
+      },
+      "path": "stages/USGS_254838080155301_history/attempt_01",
+      "status": "complete"
+    },
+    "USGS_254838080155301_identity": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_254838080155301_plan": {
+          "history_plan.csv": "6f17e5fd5262973244056861a5036eb83ba119f010ddbfd42f678166a9b00082"
+        }
+      },
+      "files": {
+        "history_plan.csv": "b573483a2530200633f44311392a5cf12e411b3df65988588dfc1cc04b56b2b6",
+        "identity_manifest.json": "34698aa478fb87890237150da7c92de9d90228d5f6f7c478553f2884cbb9f589",
+        "series_identity_audit.csv": "791938afb6677de6aa84b8d1cd0a6af62e15366cc1f7c635218978a1512b07f2"
+      },
+      "path": "stages/USGS_254838080155301_identity/attempt_01",
+      "status": "complete"
+    },
+    "USGS_254838080155301_plan": {
+      "attempt": 1,
+      "dependencies": {
+        "plan": {
+          "history_plan.csv": "75757c5b3573a740ed2b5f7f932a0bacbd849f57cada289e9f83a3047e2112a1",
+          "manifest.json": "8c2bc465a1a2053618943627c5d8d9092ddcccd8d8aeae80e0801f3c82fb48d9",
+          "shortlist.csv": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+        }
+      },
+      "files": {
+        "history_plan.csv": "6f17e5fd5262973244056861a5036eb83ba119f010ddbfd42f678166a9b00082"
+      },
+      "path": "stages/USGS_254838080155301_plan/attempt_01",
+      "status": "complete"
+    },
+    "USGS_254929080170101_daily": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_254929080170101_history": {
+          "history_manifest.json": "31461f7d6d7bf6372ba90839bfc6fd5675e748a29bc9e4c47bce3377226e000e",
+          "history_plan_used.csv": "b216e9c30e6402b664cca366c03f2f94213aa16dbfd1e51283455fb40e976c4b",
+          "observations.csv": "453a06b3bb76eb14377698c52542ad2dc2781703d20ea6c414e286c8ddaf3851"
+        }
+      },
+      "files": {
+        "m11_USGS_254929080170101.csv": "38b941e59a2aa5b267ff458cba59f5979f39835508f82d2904105a315aa8275c",
+        "panel_readiness.csv": "edf4140d62b93f733fbc294c181692a78f49d02aa94101125e2c8276a28e40ba",
+        "panels_manifest.json": "f0f71b73185c8fa5f7ac4cdabf7b70a50cb938c9b322b7b68e9ba74eb12b9201"
+      },
+      "path": "stages/USGS_254929080170101_daily/attempt_01",
+      "status": "complete"
+    },
+    "USGS_254929080170101_history": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_254929080170101_identity": {
+          "history_plan.csv": "b216e9c30e6402b664cca366c03f2f94213aa16dbfd1e51283455fb40e976c4b",
+          "identity_manifest.json": "b46bf599abcbf6bcef49d893c3474967a1afa6da91db207cbcbdeb3801fe5b91",
+          "series_identity_audit.csv": "680ce5c7252cba51281719d5da492defb1e0d2830a9224170fed41bcd05ade88"
+        }
+      },
+      "files": {
+        "history_manifest.json": "31461f7d6d7bf6372ba90839bfc6fd5675e748a29bc9e4c47bce3377226e000e",
+        "history_plan_used.csv": "b216e9c30e6402b664cca366c03f2f94213aa16dbfd1e51283455fb40e976c4b",
+        "observations.csv": "453a06b3bb76eb14377698c52542ad2dc2781703d20ea6c414e286c8ddaf3851"
+      },
+      "path": "stages/USGS_254929080170101_history/attempt_01",
+      "status": "complete"
+    },
+    "USGS_254929080170101_identity": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_254929080170101_plan": {
+          "history_plan.csv": "083e3b70f77f31829bf33938d12c2e4eef49a9e4c761511b0db1c5491e87c7d2"
+        }
+      },
+      "files": {
+        "history_plan.csv": "b216e9c30e6402b664cca366c03f2f94213aa16dbfd1e51283455fb40e976c4b",
+        "identity_manifest.json": "b46bf599abcbf6bcef49d893c3474967a1afa6da91db207cbcbdeb3801fe5b91",
+        "series_identity_audit.csv": "680ce5c7252cba51281719d5da492defb1e0d2830a9224170fed41bcd05ade88"
+      },
+      "path": "stages/USGS_254929080170101_identity/attempt_01",
+      "status": "complete"
+    },
+    "USGS_254929080170101_plan": {
+      "attempt": 1,
+      "dependencies": {
+        "plan": {
+          "history_plan.csv": "75757c5b3573a740ed2b5f7f932a0bacbd849f57cada289e9f83a3047e2112a1",
+          "manifest.json": "8c2bc465a1a2053618943627c5d8d9092ddcccd8d8aeae80e0801f3c82fb48d9",
+          "shortlist.csv": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+        }
+      },
+      "files": {
+        "history_plan.csv": "083e3b70f77f31829bf33938d12c2e4eef49a9e4c761511b0db1c5491e87c7d2"
+      },
+      "path": "stages/USGS_254929080170101_plan/attempt_01",
+      "status": "complete"
+    },
+    "USGS_255242080110901_daily": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_255242080110901_history": {
+          "history_manifest.json": "d74827b3fb72afb55ab2c86139f61b093a508f814615f9173418ffc3fa688e51",
+          "history_plan_used.csv": "cedcc7bee9e97aa674f5facee779f94b7a8658bddb2e43e71e03c7692a7d215e",
+          "observations.csv": "c994e558aaa0b7366ce4d57d66cc94c2afdaa0d6419655bb4cc24b4d3fdec2c1"
+        }
+      },
+      "files": {
+        "m11_USGS_255242080110901.csv": "6e542e3ad66ffbf279647fec715f56c18827dd82a47b0cb5a6a67fa32ea827d4",
+        "panel_readiness.csv": "3e7a63a6f38b2217543586d389f13e208ae5fec49145cf61c6895c0a42a253c5",
+        "panels_manifest.json": "3b13085621760721237a455b9fe7a474b41f0f17d0cc0da08173741a1b302c48"
+      },
+      "path": "stages/USGS_255242080110901_daily/attempt_01",
+      "status": "complete"
+    },
+    "USGS_255242080110901_history": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_255242080110901_identity": {
+          "history_plan.csv": "cedcc7bee9e97aa674f5facee779f94b7a8658bddb2e43e71e03c7692a7d215e",
+          "identity_manifest.json": "8554a110ded88ddba4e925e2a9d7aa915bf71cce88f86f55c23c40036e8e41d7",
+          "series_identity_audit.csv": "235fe7a8b3f417a541005c5b83176b55ff849192b99600cc53c937d87770695f"
+        }
+      },
+      "files": {
+        "history_manifest.json": "d74827b3fb72afb55ab2c86139f61b093a508f814615f9173418ffc3fa688e51",
+        "history_plan_used.csv": "cedcc7bee9e97aa674f5facee779f94b7a8658bddb2e43e71e03c7692a7d215e",
+        "observations.csv": "c994e558aaa0b7366ce4d57d66cc94c2afdaa0d6419655bb4cc24b4d3fdec2c1"
+      },
+      "path": "stages/USGS_255242080110901_history/attempt_01",
+      "status": "complete"
+    },
+    "USGS_255242080110901_identity": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_255242080110901_plan": {
+          "history_plan.csv": "a94e602b3089881214a19ae8dac11dca36d1289f310b65c66337d9529a3f30de"
+        }
+      },
+      "files": {
+        "history_plan.csv": "cedcc7bee9e97aa674f5facee779f94b7a8658bddb2e43e71e03c7692a7d215e",
+        "identity_manifest.json": "8554a110ded88ddba4e925e2a9d7aa915bf71cce88f86f55c23c40036e8e41d7",
+        "series_identity_audit.csv": "235fe7a8b3f417a541005c5b83176b55ff849192b99600cc53c937d87770695f"
+      },
+      "path": "stages/USGS_255242080110901_identity/attempt_01",
+      "status": "complete"
+    },
+    "USGS_255242080110901_plan": {
+      "attempt": 1,
+      "dependencies": {
+        "plan": {
+          "history_plan.csv": "75757c5b3573a740ed2b5f7f932a0bacbd849f57cada289e9f83a3047e2112a1",
+          "manifest.json": "8c2bc465a1a2053618943627c5d8d9092ddcccd8d8aeae80e0801f3c82fb48d9",
+          "shortlist.csv": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+        }
+      },
+      "files": {
+        "history_plan.csv": "a94e602b3089881214a19ae8dac11dca36d1289f310b65c66337d9529a3f30de"
+      },
+      "path": "stages/USGS_255242080110901_plan/attempt_01",
+      "status": "complete"
+    },
+    "USGS_255358080114102_daily": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_255358080114102_history": {
+          "history_manifest.json": "f15a029a146bf78f6e6bc2b3455a178fa9b18f76cfd93b98cd8fe8cd0b08fbac",
+          "history_plan_used.csv": "e10a9b9d84fd75a8656f532559def6751859eef9963222d024c97472b5187a46",
+          "observations.csv": "494cb3c3ad20dfd6a20dd38410c2b45009a9a5692fb8fa11f8f669634345ebe3"
+        }
+      },
+      "files": {
+        "m11_USGS_255358080114102.csv": "ece556955445ef05586bbbbc605b69fe06b2955a7260db45089a2738d87c1099",
+        "panel_readiness.csv": "36ed97083ecfa90025069b2530024655a160c21af82abdff2437456608aff3d4",
+        "panels_manifest.json": "86918764b742aa208ba6dd8e1a26ab3d0e75caa45229163f0258b390bd1e496e"
+      },
+      "path": "stages/USGS_255358080114102_daily/attempt_01",
+      "status": "complete"
+    },
+    "USGS_255358080114102_history": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_255358080114102_identity": {
+          "history_plan.csv": "e10a9b9d84fd75a8656f532559def6751859eef9963222d024c97472b5187a46",
+          "identity_manifest.json": "430e479047a66d35340a31b645b58e8ae282d2e40ad20198eac916f301efdc9b",
+          "series_identity_audit.csv": "d645e2f239ffa03f37144939ecaeb131f6a58ecc022a44b43be46ae3c3d13496"
+        }
+      },
+      "files": {
+        "history_manifest.json": "f15a029a146bf78f6e6bc2b3455a178fa9b18f76cfd93b98cd8fe8cd0b08fbac",
+        "history_plan_used.csv": "e10a9b9d84fd75a8656f532559def6751859eef9963222d024c97472b5187a46",
+        "observations.csv": "494cb3c3ad20dfd6a20dd38410c2b45009a9a5692fb8fa11f8f669634345ebe3"
+      },
+      "path": "stages/USGS_255358080114102_history/attempt_01",
+      "status": "complete"
+    },
+    "USGS_255358080114102_identity": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_255358080114102_plan": {
+          "history_plan.csv": "3d94901484a23429fc33adac1a238c5d17464da7076489b0116c0cce41f19806"
+        }
+      },
+      "files": {
+        "history_plan.csv": "e10a9b9d84fd75a8656f532559def6751859eef9963222d024c97472b5187a46",
+        "identity_manifest.json": "430e479047a66d35340a31b645b58e8ae282d2e40ad20198eac916f301efdc9b",
+        "series_identity_audit.csv": "d645e2f239ffa03f37144939ecaeb131f6a58ecc022a44b43be46ae3c3d13496"
+      },
+      "path": "stages/USGS_255358080114102_identity/attempt_01",
+      "status": "complete"
+    },
+    "USGS_255358080114102_plan": {
+      "attempt": 1,
+      "dependencies": {
+        "plan": {
+          "history_plan.csv": "75757c5b3573a740ed2b5f7f932a0bacbd849f57cada289e9f83a3047e2112a1",
+          "manifest.json": "8c2bc465a1a2053618943627c5d8d9092ddcccd8d8aeae80e0801f3c82fb48d9",
+          "shortlist.csv": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+        }
+      },
+      "files": {
+        "history_plan.csv": "3d94901484a23429fc33adac1a238c5d17464da7076489b0116c0cce41f19806"
+      },
+      "path": "stages/USGS_255358080114102_plan/attempt_01",
+      "status": "complete"
+    },
+    "central_south_biscayne_atlas": {
+      "attempt": 1,
+      "dependencies": {
+        "central_south_biscayne_layers": {
+          "INDEX.md": "6564f3be5c7d1b3329852ff80d37798b03053845ebd033f605700e2760924931",
+          "levels/category/ecology/DATA.md": "8b65d07ecbc7b0192b1d7c9beeb7bd57bcf8844e009191e628c3cfaf0112d375",
+          "levels/category/ecology/FINDINGS.md": "bc0b0d7527f851002ffa96b9c75b120af4be981df354968e96ba7d8f12e50c8b",
+          "levels/category/ecology/INDEX.md": "47c106a4de1a19a84c406664f6d493d02b0076b867994cd90c952cd891245372",
+          "levels/category/ecology/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+          "levels/category/hydrology/DATA.md": "20c662903a952734d145f3bce83eb2ca489474d2a46d666cd0cd33cf50c4b236",
+          "levels/category/hydrology/FINDINGS.md": "3abf7bc925a5173a0646acb6ebc89e3b7f7bec9d3ef9aa0d80254dc3f2fc6166",
+          "levels/category/hydrology/INDEX.md": "f782b97ce84fb7565f0624fc9a32dc7b38e46d1e9a0fb680a57ef352bd0c4eef",
+          "levels/category/hydrology/m11_USGS_254157080213800/DATA.md": "f902b75f784b58d3d471d9f9446b7c80ffa314355634049c78a7e3f0ce352959",
+          "levels/category/hydrology/m11_USGS_254157080213800/FINDINGS.md": "d148906aae20a819c72b773d7a1b0e7a3098bc6e4ec65ab041ac589e7ec8db72",
+          "levels/category/hydrology/m11_USGS_254157080213800/edge_weights.csv": "296fb9d1251e1c8762ba7765511dbc6b07e0857ef435e7e8edfa19b553aac6ac",
+          "levels/category/hydrology/m11_USGS_254157080213800/fcm_model.json": "d2319cb7c144ed0202a7b107be98c51002688c30b4f2ff50dea6bac44956013a",
+          "levels/category/hydrology/m11_USGS_254157080213800/heldout_metrics.csv": "528d4b3c9b5f9eab415f1e50577d720814a85a7c235cfecbe6aa10dc38bea797",
+          "levels/category/hydrology/m11_USGS_254157080213800/heldout_predictions.csv": "e5cd2e5eec3395504063afbc2b1a4f5a76cd7da60f4325f1d5f0f95742717d53",
+          "levels/category/hydrology/m11_USGS_254157080213800/illustrative_rollout.csv": "0f43af43cdfacc157d1c2e676dacf42d7df76919a3f4e9695a3c96595ff2fcf4",
+          "levels/category/hydrology/m11_USGS_254157080213800/matched_full_comparison.csv": "ab9916108ab1c9282e8160e95a59e0d3b4284024b8577913d031ce17f115d72a",
+          "levels/category/hydrology/m11_USGS_254157080213800/visuals/baseline_comparison.png": "afd2c1efa8e8121db1b5eb558ce1ace670c158a4aad60da57cb6203540e01ccd",
+          "levels/category/hydrology/m11_USGS_254157080213800/visuals/edge_weight_heatmap.png": "35092c06ae21c7af2268f4d46f9a90e58290353ab0341e7c8eae05c63e9e43a0",
+          "levels/category/hydrology/m11_USGS_254157080213800/visuals/heldout_hindcast.svg": "3be71a17a41b46d915b3dfb30b2d65539a854ac8b87df7859a3bcda45cf0c7d9",
+          "levels/category/hydrology/m11_USGS_254157080213800/visuals/network.svg": "62c9ff909321c70e01a9124e00acdfbab42b8b5896d5c387628012b8ae493de5",
+          "levels/category/hydrology/station_performance.csv": "3eb5f8ea47f18439b45adcf120682b0fcd8125773457802c56c7db545cba8878",
+          "levels/category/hydrology/visuals/station_skill.png": "b62ab9b0fd9e8bb874dbc937a7b1eb5d547925623c37d29b3180281ac2d9de9b",
+          "levels/category/oceanography/DATA.md": "9868dd4af552458e4a2132ab90f5c8042f32e03c0dac5de9e35b2fc784524900",
+          "levels/category/oceanography/FINDINGS.md": "b82caa285381791f72e607f4dffdc1b8e5828504e6ff64f7e55777de80cf5315",
+          "levels/category/oceanography/INDEX.md": "2a9148bfd3ef22646ee5f0de6596c8aa0b2d701221c68a6936fdd066fd051cd5",
+          "levels/category/oceanography/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+          "levels/category/socioeconomic/DATA.md": "ab16a1bf52ffd325da0c240b58dc258faf0bc41fcf2ac1ab763ef42370c9fcc6",
+          "levels/category/socioeconomic/FINDINGS.md": "a022f5c207ecdbfde95d807fa3c16a25c95603a19ba78e101b34971b46dc173c",
+          "levels/category/socioeconomic/INDEX.md": "2864cb2abcad356ecdc57d37b087902a7d34f89c91f8ad566435c84a48b258fe",
+          "levels/category/socioeconomic/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+          "levels/category/water_quality/DATA.md": "1afb6303c55b8dd829b1be7e1c84b65d06e670c30b22958521d38ebcc300e4c2",
+          "levels/category/water_quality/FINDINGS.md": "38ff88e7bff9c039fa61c24b9d91913eb3395449d9cef7bc7a746c407cdf079b",
+          "levels/category/water_quality/INDEX.md": "d0c3157d8f702b2623745630f56b5ebd2611f8dd5674e021a5dc720be7b6ded6",
+          "levels/category/water_quality/m11_USGS_252653080273001/DATA.md": "f0f2d8877598831a2662feb38c1246c66d67f962974098905aeca8f94c7829fc",
+          "levels/category/water_quality/m11_USGS_252653080273001/FINDINGS.md": "0e54dd8d41d73698719439b2fbf3a1de2f531d5e64f87dd0d396256584fb3ebc",
+          "levels/category/water_quality/m11_USGS_252653080273001/edge_weights.csv": "ca5f64be10f64e3cda160ad18d7185543df3dddc27cf039bbef44f642569c41f",
+          "levels/category/water_quality/m11_USGS_252653080273001/fcm_model.json": "5f955bc456f754b956fcbcc612a50e569cf4eec1268e2284923f41898b7cf247",
+          "levels/category/water_quality/m11_USGS_252653080273001/heldout_metrics.csv": "c68cc5cca4faa9936eb14910cbe691d3a21e20c1b170d91dc1e75a935870bdec",
+          "levels/category/water_quality/m11_USGS_252653080273001/heldout_predictions.csv": "2fede28f012c457b156e5903a2a50a69dee1bbd408b848be8d7b24fe6339eb15",
+          "levels/category/water_quality/m11_USGS_252653080273001/illustrative_rollout.csv": "0839cc9b0e9795144890d58c13a09571275579d9fd0a302321232b1e68a5da61",
+          "levels/category/water_quality/m11_USGS_252653080273001/matched_full_comparison.csv": "bcba5d15f5f2219cbe4af42e06980b180ebd36f5484cfff0906ad80113b01cf3",
+          "levels/category/water_quality/m11_USGS_252653080273001/visuals/baseline_comparison.png": "2ff611c212cee01a7f1e7b668a1400ab339eeebadd11987fe3ad723094792ff4",
+          "levels/category/water_quality/m11_USGS_252653080273001/visuals/edge_weight_heatmap.png": "e55d99302d8bcc1a074b004d295cc539c46b142af137167a88b0997e988e905e",
+          "levels/category/water_quality/m11_USGS_252653080273001/visuals/heldout_hindcast.svg": "72ffe7fae8a9d91699b0706fa70cd5ec2c966f30541f89866a452f38aa554c02",
+          "levels/category/water_quality/m11_USGS_252653080273001/visuals/network.svg": "38dd70497be6b4055c92868e763377431dcdd1dd40835f38afceeec802164827",
+          "levels/category/water_quality/m11_USGS_252654080220201/DATA.md": "a4f477d4fa871b6a03e0d938386c5640c1b81e721a1325b85800e18da43b12ba",
+          "levels/category/water_quality/m11_USGS_252654080220201/FINDINGS.md": "f8770fb0030a3772f15f0eb62f2b4be44b4391b2d3896056d209b3e876341c3c",
+          "levels/category/water_quality/m11_USGS_252654080220201/edge_weights.csv": "f36c060df2b7cd60564cd012b88aea5ffd1af7a5a0c2a9a84c5ff2283c633928",
+          "levels/category/water_quality/m11_USGS_252654080220201/fcm_model.json": "ba961395ab1f9530fd76ee0e00d936938d1d26c7f25d371d17fd0fd515392853",
+          "levels/category/water_quality/m11_USGS_252654080220201/heldout_metrics.csv": "30ce8ab1d50c772bac0fb3c387d0f47376e10ac84fe3f33a49bd6f79e81849cc",
+          "levels/category/water_quality/m11_USGS_252654080220201/heldout_predictions.csv": "c9ff069cb9df70a451ce8d252d84c8252e32f74e3f0576e2e4fd6feb7480bf5f",
+          "levels/category/water_quality/m11_USGS_252654080220201/illustrative_rollout.csv": "66c6394c3d5a2ac00ad7c636f6d90b18b569210e6c1fdcdcb87ea7d7cffcab3d",
+          "levels/category/water_quality/m11_USGS_252654080220201/matched_full_comparison.csv": "69486be2f212f24228f91d14d7ea7dca97b3ae66b238a634e4e354b0c624e2a6",
+          "levels/category/water_quality/m11_USGS_252654080220201/visuals/baseline_comparison.png": "7d5e316d41442cd5d6bcd8803e201b9a78ffaac618f6a5ef72a242f1be224a25",
+          "levels/category/water_quality/m11_USGS_252654080220201/visuals/edge_weight_heatmap.png": "696c1f210c09afdaed6e08d594744e6add1d2c85b55f0aa7e4ffba30f4badef3",
+          "levels/category/water_quality/m11_USGS_252654080220201/visuals/heldout_hindcast.svg": "a5f675874c2d01a6138e11c54177b390287ae994a8e87130e2d120d3874c1071",
+          "levels/category/water_quality/m11_USGS_252654080220201/visuals/network.svg": "26565dfbd64f851d821c19de285d654391f0a8a011bfdfb876b7f7c88a88634c",
+          "levels/category/water_quality/m11_USGS_253256080205103/DATA.md": "a9c409ea34f376980f633badf02b63ffd636b777db2f0a6e1e842c29b3c3ae22",
+          "levels/category/water_quality/m11_USGS_253256080205103/FINDINGS.md": "8140561f12f8ddbe5f436091a40d41ea064760a138ab34dfdd32fd12aae9c224",
+          "levels/category/water_quality/m11_USGS_253256080205103/edge_weights.csv": "f67f9a199631ab0fd23333d8da346262cd7d5e54bd255d59c4ccf65c87e1c501",
+          "levels/category/water_quality/m11_USGS_253256080205103/fcm_model.json": "436d27cb327446f9e514d954419b47997df5ab600fb249ee044edf87ec096f22",
+          "levels/category/water_quality/m11_USGS_253256080205103/heldout_metrics.csv": "c0946d65e224a1e674b353148d5b080d570e792c6f7989b67c8125756afdef43",
+          "levels/category/water_quality/m11_USGS_253256080205103/heldout_predictions.csv": "178809b48a4dce6d9f293b6d1b4e9addbe6d135bf9231ded27f74d28e0791bc4",
+          "levels/category/water_quality/m11_USGS_253256080205103/illustrative_rollout.csv": "7a6c37140f4aa03bfb8c7dc7ff1907aee1db24461b1050785584a8362cb04b7b",
+          "levels/category/water_quality/m11_USGS_253256080205103/matched_full_comparison.csv": "6be0f8b7e0ac325fb791d6e8b71eb1c63e71b15a507626ed3f1cb40893d87392",
+          "levels/category/water_quality/m11_USGS_253256080205103/visuals/baseline_comparison.png": "f2305fc1f1156eed6997870389d03e51a0ab8ac864d7aa4193e31c3a4e234b73",
+          "levels/category/water_quality/m11_USGS_253256080205103/visuals/edge_weight_heatmap.png": "3ed73ac1a5469bd4c099bed3b19e891a3a5e7f30caa6df80997d0698fe415c65",
+          "levels/category/water_quality/m11_USGS_253256080205103/visuals/heldout_hindcast.svg": "82d5f70e1c07b51bfbd1272d79099a415429dc90000cb871b4e9415a7f9a8db4",
+          "levels/category/water_quality/m11_USGS_253256080205103/visuals/network.svg": "d1004c63d3b15ee4309ef065074650277368f0bf1a1c88204a9c0f327b0fd954",
+          "levels/category/water_quality/m11_USGS_253335080213501/DATA.md": "3864ccf95f4b3c8f03568a79eda2c1db6bd4dbdf008ff1cccf3ca54a917a1cc8",
+          "levels/category/water_quality/m11_USGS_253335080213501/FINDINGS.md": "ff9f8ca4308356ef243c2f780bbed5894f42bfc9d13557a9e7c758a77ab2e858",
+          "levels/category/water_quality/m11_USGS_253335080213501/edge_weights.csv": "fdd2f845e0f77e93170dea18630b3a76bb6859caf8e572a993c2f4d6b5750f10",
+          "levels/category/water_quality/m11_USGS_253335080213501/fcm_model.json": "724481e444097aa0dd867d6110b9ace20b9a350962d72dbaa69f46c703a19c99",
+          "levels/category/water_quality/m11_USGS_253335080213501/heldout_metrics.csv": "34abeb9414a7b1d5e66ca71bb5d0a1f81bb335368f08a267981531322d773be9",
+          "levels/category/water_quality/m11_USGS_253335080213501/heldout_predictions.csv": "50a4d4bdc99bf370f00425b046dae3c081567e59ef0ed1991f63226a8d76e178",
+          "levels/category/water_quality/m11_USGS_253335080213501/illustrative_rollout.csv": "31470ea9a29dca867248cbac7397de3ba085d2be5772f5bb7c6c61054062cbe4",
+          "levels/category/water_quality/m11_USGS_253335080213501/matched_full_comparison.csv": "ef45e8b17efc28f2e18c1a500a8faee40373e6ca3863606913f49bde737c0d0b",
+          "levels/category/water_quality/m11_USGS_253335080213501/visuals/baseline_comparison.png": "c0dc2379d6540fea4e4a36ee9f535d1958e5d361164ae8d79025c8d5d25c261e",
+          "levels/category/water_quality/m11_USGS_253335080213501/visuals/edge_weight_heatmap.png": "e0c5cb8449b3462a2ad7a16e946c6a140b99f38b436018df21d0a383ea88976c",
+          "levels/category/water_quality/m11_USGS_253335080213501/visuals/heldout_hindcast.svg": "e2d4df1ef166bb672651a70ad2290d82a9c2711cb7126d24b7acd0bed71c324d",
+          "levels/category/water_quality/m11_USGS_253335080213501/visuals/network.svg": "eba1c03609fe85fea72707df4dce9e88204425a90d37f6a4add6e94916ad230c",
+          "levels/category/water_quality/m11_USGS_254157080213800/DATA.md": "f902b75f784b58d3d471d9f9446b7c80ffa314355634049c78a7e3f0ce352959",
+          "levels/category/water_quality/m11_USGS_254157080213800/FINDINGS.md": "61e44b7e584580f2e04615376776f85bf84ba1838ef1fc5c6464afc8d2df24c7",
+          "levels/category/water_quality/m11_USGS_254157080213800/edge_weights.csv": "8ff24e87732ef998891e7c652b726168fc105d8d8cc71a3892c0079dec12a71b",
+          "levels/category/water_quality/m11_USGS_254157080213800/fcm_model.json": "df2b197be5d27ae7ca7cca28b973822a8a53e9458afc6d9c673e65fa2a90c9e2",
+          "levels/category/water_quality/m11_USGS_254157080213800/heldout_metrics.csv": "8c107d3bd6e6a7ee567d473702d591551eee0924f357fa6c5642ea5c85238d22",
+          "levels/category/water_quality/m11_USGS_254157080213800/heldout_predictions.csv": "9b077d3f7247cfc0fb97a077e7eff2195a752ec4ceb53231158d4b6300d38857",
+          "levels/category/water_quality/m11_USGS_254157080213800/illustrative_rollout.csv": "ae09fe6219671088b5b823c2cafd6e2c1978aebb0b51b19d0c9b74f291bfa2dd",
+          "levels/category/water_quality/m11_USGS_254157080213800/matched_full_comparison.csv": "af7142cf3dfd3d3c6df1a5aa4085cf6f20fd9ebde5eeee0d5f4dc19ed5f44d04",
+          "levels/category/water_quality/m11_USGS_254157080213800/visuals/baseline_comparison.png": "ffa559d91b6f89aeddde530cbc549995487994940c26cd7c6fa194923d7d2776",
+          "levels/category/water_quality/m11_USGS_254157080213800/visuals/edge_weight_heatmap.png": "ce63b5c066460294182ade646db0cf956378fb8e00503d8377a37b62a1de15a1",
+          "levels/category/water_quality/m11_USGS_254157080213800/visuals/heldout_hindcast.svg": "9e82ae4c48c3360e65849b3a62541f9841c8705e82043c5239ec657d8ce7c4c7",
+          "levels/category/water_quality/m11_USGS_254157080213800/visuals/network.svg": "9be5e8b15324c9dfdec0a0876ff3b1872104339eeebc392e1b15be99fd129ca1",
+          "levels/category/water_quality/station_performance.csv": "ecf5eb9b1631064a61849b4ddd2a42bf24551a6e8e06b38ed96da91de6fd626c",
+          "levels/category/water_quality/visuals/station_skill.png": "d958e17a8048dad6fa39134e6858918d78650fb5f2cd292cd84caa2db5492d21",
+          "levels/dataset/INDEX.md": "e48b191c1ffde8435ba36ea741e07596ffb20aad4c39989b7f40858eddb2a4cf",
+          "levels/dataset/m11_USGS_02290709/DATA.md": "a7be8ff365d1aca3ad0a4a11dbda9ba2134f78e853bf6d72f6c3c38f52c676d4",
+          "levels/dataset/m11_USGS_02290709/STATUS.md": "0d14087dacc61b946b99b23f04352651eb558ecf6b1940af353ef85a565389cd",
+          "levels/dataset/m11_USGS_252653080273001/DATA.md": "f0f2d8877598831a2662feb38c1246c66d67f962974098905aeca8f94c7829fc",
+          "levels/dataset/m11_USGS_252653080273001/FINDINGS.md": "7fe68905b787e4de4b7ce5e1bdd5b7998d2b8727d4a958ad4a18b91c7a24eb57",
+          "levels/dataset/m11_USGS_252653080273001/edge_weights.csv": "ca5f64be10f64e3cda160ad18d7185543df3dddc27cf039bbef44f642569c41f",
+          "levels/dataset/m11_USGS_252653080273001/fcm_model.json": "5f955bc456f754b956fcbcc612a50e569cf4eec1268e2284923f41898b7cf247",
+          "levels/dataset/m11_USGS_252653080273001/heldout_metrics.csv": "c68cc5cca4faa9936eb14910cbe691d3a21e20c1b170d91dc1e75a935870bdec",
+          "levels/dataset/m11_USGS_252653080273001/heldout_predictions.csv": "2fede28f012c457b156e5903a2a50a69dee1bbd408b848be8d7b24fe6339eb15",
+          "levels/dataset/m11_USGS_252653080273001/illustrative_rollout.csv": "0839cc9b0e9795144890d58c13a09571275579d9fd0a302321232b1e68a5da61",
+          "levels/dataset/m11_USGS_252653080273001/visuals/baseline_comparison.png": "2ff611c212cee01a7f1e7b668a1400ab339eeebadd11987fe3ad723094792ff4",
+          "levels/dataset/m11_USGS_252653080273001/visuals/edge_weight_heatmap.png": "e55d99302d8bcc1a074b004d295cc539c46b142af137167a88b0997e988e905e",
+          "levels/dataset/m11_USGS_252653080273001/visuals/heldout_hindcast.svg": "72ffe7fae8a9d91699b0706fa70cd5ec2c966f30541f89866a452f38aa554c02",
+          "levels/dataset/m11_USGS_252653080273001/visuals/network.svg": "9aac5f8e54765555b6b09bfb62eb6dfaa8e1342d8b13aa33c542be31138cfcc8",
+          "levels/dataset/m11_USGS_252654080220201/DATA.md": "a4f477d4fa871b6a03e0d938386c5640c1b81e721a1325b85800e18da43b12ba",
+          "levels/dataset/m11_USGS_252654080220201/FINDINGS.md": "02afd663d35186cb944e2d870f1321f8186bf03d20f0cee90fcdf49f8b934d7d",
+          "levels/dataset/m11_USGS_252654080220201/edge_weights.csv": "f36c060df2b7cd60564cd012b88aea5ffd1af7a5a0c2a9a84c5ff2283c633928",
+          "levels/dataset/m11_USGS_252654080220201/fcm_model.json": "ba961395ab1f9530fd76ee0e00d936938d1d26c7f25d371d17fd0fd515392853",
+          "levels/dataset/m11_USGS_252654080220201/heldout_metrics.csv": "30ce8ab1d50c772bac0fb3c387d0f47376e10ac84fe3f33a49bd6f79e81849cc",
+          "levels/dataset/m11_USGS_252654080220201/heldout_predictions.csv": "c9ff069cb9df70a451ce8d252d84c8252e32f74e3f0576e2e4fd6feb7480bf5f",
+          "levels/dataset/m11_USGS_252654080220201/illustrative_rollout.csv": "66c6394c3d5a2ac00ad7c636f6d90b18b569210e6c1fdcdcb87ea7d7cffcab3d",
+          "levels/dataset/m11_USGS_252654080220201/visuals/baseline_comparison.png": "7d5e316d41442cd5d6bcd8803e201b9a78ffaac618f6a5ef72a242f1be224a25",
+          "levels/dataset/m11_USGS_252654080220201/visuals/edge_weight_heatmap.png": "696c1f210c09afdaed6e08d594744e6add1d2c85b55f0aa7e4ffba30f4badef3",
+          "levels/dataset/m11_USGS_252654080220201/visuals/heldout_hindcast.svg": "a5f675874c2d01a6138e11c54177b390287ae994a8e87130e2d120d3874c1071",
+          "levels/dataset/m11_USGS_252654080220201/visuals/network.svg": "0a923e98ff5821778ecf01cdb10b3ef334f8ce4beaed9940f5293e371af6929e",
+          "levels/dataset/m11_USGS_253256080205103/DATA.md": "a9c409ea34f376980f633badf02b63ffd636b777db2f0a6e1e842c29b3c3ae22",
+          "levels/dataset/m11_USGS_253256080205103/FINDINGS.md": "e3a43b6c172a237199e1d03116b85b0ff5bb2882f1fa71a2c551d495801e7a8f",
+          "levels/dataset/m11_USGS_253256080205103/edge_weights.csv": "f67f9a199631ab0fd23333d8da346262cd7d5e54bd255d59c4ccf65c87e1c501",
+          "levels/dataset/m11_USGS_253256080205103/fcm_model.json": "436d27cb327446f9e514d954419b47997df5ab600fb249ee044edf87ec096f22",
+          "levels/dataset/m11_USGS_253256080205103/heldout_metrics.csv": "c0946d65e224a1e674b353148d5b080d570e792c6f7989b67c8125756afdef43",
+          "levels/dataset/m11_USGS_253256080205103/heldout_predictions.csv": "178809b48a4dce6d9f293b6d1b4e9addbe6d135bf9231ded27f74d28e0791bc4",
+          "levels/dataset/m11_USGS_253256080205103/illustrative_rollout.csv": "7a6c37140f4aa03bfb8c7dc7ff1907aee1db24461b1050785584a8362cb04b7b",
+          "levels/dataset/m11_USGS_253256080205103/visuals/baseline_comparison.png": "f2305fc1f1156eed6997870389d03e51a0ab8ac864d7aa4193e31c3a4e234b73",
+          "levels/dataset/m11_USGS_253256080205103/visuals/edge_weight_heatmap.png": "3ed73ac1a5469bd4c099bed3b19e891a3a5e7f30caa6df80997d0698fe415c65",
+          "levels/dataset/m11_USGS_253256080205103/visuals/heldout_hindcast.svg": "82d5f70e1c07b51bfbd1272d79099a415429dc90000cb871b4e9415a7f9a8db4",
+          "levels/dataset/m11_USGS_253256080205103/visuals/network.svg": "c7cf8b6fc0f0290ef0eabb04af0afa483a6cfe4d64523ccc7e145f4520d602b5",
+          "levels/dataset/m11_USGS_253335080213501/DATA.md": "3864ccf95f4b3c8f03568a79eda2c1db6bd4dbdf008ff1cccf3ca54a917a1cc8",
+          "levels/dataset/m11_USGS_253335080213501/FINDINGS.md": "8dab918668f9f926961f8f11c237d45ca51ee39007d6d11684d208d0e8b4ae85",
+          "levels/dataset/m11_USGS_253335080213501/edge_weights.csv": "fdd2f845e0f77e93170dea18630b3a76bb6859caf8e572a993c2f4d6b5750f10",
+          "levels/dataset/m11_USGS_253335080213501/fcm_model.json": "724481e444097aa0dd867d6110b9ace20b9a350962d72dbaa69f46c703a19c99",
+          "levels/dataset/m11_USGS_253335080213501/heldout_metrics.csv": "34abeb9414a7b1d5e66ca71bb5d0a1f81bb335368f08a267981531322d773be9",
+          "levels/dataset/m11_USGS_253335080213501/heldout_predictions.csv": "50a4d4bdc99bf370f00425b046dae3c081567e59ef0ed1991f63226a8d76e178",
+          "levels/dataset/m11_USGS_253335080213501/illustrative_rollout.csv": "31470ea9a29dca867248cbac7397de3ba085d2be5772f5bb7c6c61054062cbe4",
+          "levels/dataset/m11_USGS_253335080213501/visuals/baseline_comparison.png": "c0dc2379d6540fea4e4a36ee9f535d1958e5d361164ae8d79025c8d5d25c261e",
+          "levels/dataset/m11_USGS_253335080213501/visuals/edge_weight_heatmap.png": "e0c5cb8449b3462a2ad7a16e946c6a140b99f38b436018df21d0a383ea88976c",
+          "levels/dataset/m11_USGS_253335080213501/visuals/heldout_hindcast.svg": "e2d4df1ef166bb672651a70ad2290d82a9c2711cb7126d24b7acd0bed71c324d",
+          "levels/dataset/m11_USGS_253335080213501/visuals/network.svg": "d6b8e95873fb3c870e614d8078ac5e5836d4358f3b5f9aa3cdbb4660f70c7c2a",
+          "levels/dataset/m11_USGS_254157080213800/DATA.md": "f902b75f784b58d3d471d9f9446b7c80ffa314355634049c78a7e3f0ce352959",
+          "levels/dataset/m11_USGS_254157080213800/FINDINGS.md": "af86f20d6b63efe35a93185ada569042a4422940184388714d8dc33b0f21b4f1",
+          "levels/dataset/m11_USGS_254157080213800/edge_weights.csv": "4c6baf19d86f2376b21b5c88b0fd79d6b244fb486c29e5863804946c44b1216c",
+          "levels/dataset/m11_USGS_254157080213800/fcm_model.json": "33ca66be7beba16ccdc03c29e38b4aa56ef0a596c0fbf65bcff74340c1ad41e4",
+          "levels/dataset/m11_USGS_254157080213800/heldout_metrics.csv": "08f6cfccfb82b156709868fbce8739c974d31b982a798ce81cf6683f4581f30f",
+          "levels/dataset/m11_USGS_254157080213800/heldout_predictions.csv": "55e5e3e2bfcebc0aaaad16671d0fa88fd8e22a806c1f01bcff1545da1aa0e4fe",
+          "levels/dataset/m11_USGS_254157080213800/illustrative_rollout.csv": "7f8b12b23e94873efc415b7b82673ed6871d87b2b9659fc09b3d54fb62e47b23",
+          "levels/dataset/m11_USGS_254157080213800/visuals/baseline_comparison.png": "0d28e3752c0e26cdef19bfeb8a6115a9908087eef3e5304a4cf8dd1429ac5b2b",
+          "levels/dataset/m11_USGS_254157080213800/visuals/edge_weight_heatmap.png": "5992f8c146877591919c5dc9454279e8282ec8094d65e3178ee1b4fe3faff91f",
+          "levels/dataset/m11_USGS_254157080213800/visuals/heldout_hindcast.svg": "14d59d81d0d0fc7e12a1be77c8a7ad2e1092afaf1026b1588238ee01ebbc31c0",
+          "levels/dataset/m11_USGS_254157080213800/visuals/network.svg": "af36d1858f6e695ce4f3db28064f73cf97a76612e557d20a260a7eec8aff6f83",
+          "levels/overall/DATA.md": "08b116e9b0ddc667bd527bd8ec5bdc1d1a901c4637a7c963b839b2bb6982b333",
+          "levels/overall/FINDINGS.md": "51b21d9b25f5fa7aaae6041f125d7431063e529cf788ba283e60338f187ef6ec",
+          "levels/overall/STATUS.md": "04ae086468c2f7dbac1962bde8da9a65e8575f9a196df0f4e19c1ffd7255b7d4",
+          "levels/overall/concept_coverage.csv": "c07f5b8de014bb595488e0c5cfbf08ab4b354af64414c8339b1c5ad30e2c2130",
+          "levels/overall/regional_expert_status.csv": "9aeabeea8d11ecdfc7c68fcffb70b086632ad44a3840f85561ad82db03759b82",
+          "levels/overall/visuals/concept_coverage.png": "f271f2110d9a13a9ac575d0d201c04cb9fe0b2a0bbbb12bddf90fcd5af5ff18b",
+          "levels/overall/visuals/training_status.png": "8e75d9ad01e7d5f008fdf33e7d27ccb4e84182596b7a5c6afd4e5686d03da35b",
+          "levels/subcategory/hydrology/surface_flow/DATA.md": "29a52788ed2f799f98b2978eac4f7e83ec54bcfad3959410878857e647534895",
+          "levels/subcategory/hydrology/surface_flow/FINDINGS.md": "b77d8db51afd5e4f0aea85cdc4aeec8bc88952c7f09ecbe334627ccc50f9e4e6",
+          "levels/subcategory/hydrology/surface_flow/INDEX.md": "7c68b003a650543de13c8fc081eff4b08064ae6bd6b9b1b642af2fedd54dc7d1",
+          "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/DATA.md": "f902b75f784b58d3d471d9f9446b7c80ffa314355634049c78a7e3f0ce352959",
+          "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/FINDINGS.md": "02a79a0c1f5a63208a11319595bdc8f4a3a7df214f5cab212957defbc69d9df8",
+          "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/edge_weights.csv": "296fb9d1251e1c8762ba7765511dbc6b07e0857ef435e7e8edfa19b553aac6ac",
+          "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/fcm_model.json": "d2319cb7c144ed0202a7b107be98c51002688c30b4f2ff50dea6bac44956013a",
+          "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/heldout_metrics.csv": "528d4b3c9b5f9eab415f1e50577d720814a85a7c235cfecbe6aa10dc38bea797",
+          "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/heldout_predictions.csv": "e5cd2e5eec3395504063afbc2b1a4f5a76cd7da60f4325f1d5f0f95742717d53",
+          "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/illustrative_rollout.csv": "0f43af43cdfacc157d1c2e676dacf42d7df76919a3f4e9695a3c96595ff2fcf4",
+          "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/matched_full_comparison.csv": "58c5154dd514d7147212b7addfee3e63b5c98f99ca11fd2d055e5f16b7128958",
+          "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/visuals/baseline_comparison.png": "afd2c1efa8e8121db1b5eb558ce1ace670c158a4aad60da57cb6203540e01ccd",
+          "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/visuals/edge_weight_heatmap.png": "35092c06ae21c7af2268f4d46f9a90e58290353ab0341e7c8eae05c63e9e43a0",
+          "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/visuals/heldout_hindcast.svg": "3be71a17a41b46d915b3dfb30b2d65539a854ac8b87df7859a3bcda45cf0c7d9",
+          "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/visuals/network.svg": "011d1ffbd357e08dd95f15bc201144a6f16b34dd73600a45b0f791185ebcec4e",
+          "levels/subcategory/hydrology/surface_flow/station_performance.csv": "3eb5f8ea47f18439b45adcf120682b0fcd8125773457802c56c7db545cba8878",
+          "levels/subcategory/hydrology/surface_flow/visuals/station_skill.png": "b62ab9b0fd9e8bb874dbc937a7b1eb5d547925623c37d29b3180281ac2d9de9b",
+          "levels/subcategory/water_quality/salinity_and_conductance/DATA.md": "4db83887083e62a9494615d06a9d3a859524541a515d53882ce7c872d0205f8f",
+          "levels/subcategory/water_quality/salinity_and_conductance/FINDINGS.md": "f902fa2dcddb25ccbeb3d8b219b2bc2d88a401a50f7f62f8f5d9d669367ae357",
+          "levels/subcategory/water_quality/salinity_and_conductance/INDEX.md": "36c34730b498ef6c1b417bfb6254625d06e26473b9c5b94ed46daffd8aa44a96",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/DATA.md": "f0f2d8877598831a2662feb38c1246c66d67f962974098905aeca8f94c7829fc",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/FINDINGS.md": "e8597e178be563409888b78427383801422e6685ac544a65f3fb9c0861dcf1fb",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/edge_weights.csv": "65a1c14d06f528c95417f3a60157068ebdcb427e6d90bcdd8d1c988fb2fce50a",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/fcm_model.json": "3d14a0a6b58b06a321877de875abcedec7da137b121f22b9fbe8ddc82eae501a",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/heldout_metrics.csv": "13514ac680b1720d3433263b1558275226bcb8c4315f4098b713630667a8f91e",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/heldout_predictions.csv": "57583ad064166c57aa7c9ce8f8a74b872741dcbe7170c732c14e565c634c93cb",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/illustrative_rollout.csv": "276c6d350f59440df0abd611912d139134875d6d73cc0fbe7b2f8e31832cbe8b",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/matched_full_comparison.csv": "efbd596e61cf10a64433e56f9cfe0d27ebfa4e2e56f5ce61f5ab2aa71bac9dd7",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/visuals/baseline_comparison.png": "f7a17b7140957cdba5d7176a8ae4a5500440f079398c2ea2a7ca437e9e9f5b63",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/visuals/edge_weight_heatmap.png": "4d6f16d3c8df00e9dd6bdee9d499d4d9e7a20c34f8f90505f75d5ad85eac57ac",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/visuals/heldout_hindcast.svg": "a00da8b5b44c3bcaee80a09484fe270e26966437d0429d54d80e2257a53b5ea9",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/visuals/network.svg": "558c31ac947d151e7fab15ff73addf6886a473e7cc21c5327d76bb9afd91d38d",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/DATA.md": "a4f477d4fa871b6a03e0d938386c5640c1b81e721a1325b85800e18da43b12ba",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/FINDINGS.md": "57fe19a1fdd18e07e97abb86f4281e8c729371fb877d468a506ccd0edb595fb4",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/edge_weights.csv": "3cac7ec811ad4c3404f127488676fbbfaef8d81d61e07c671165ac56cd05de63",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/fcm_model.json": "14a21b3e9da3ad1b170896a47d74ff92fc655bfc7f52d2e966bb2cae8434fb41",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/heldout_metrics.csv": "48b727166c6c22d9c83e8224fd6dc5d53f91b5c95029a88be4e7499d74d20e8c",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/heldout_predictions.csv": "2ad35b4e9cd6e0601786cc40370f1bf02bd14076838bdf1895b12a0a186903d7",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/illustrative_rollout.csv": "55d783f97541b036aa6c34f7740bb95dd35556b580f76cb31b057eba87cac8d5",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/matched_full_comparison.csv": "4186782d43803a84ab278344de984b86be322638a38652a4a314dc96f42b5079",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/visuals/baseline_comparison.png": "42774f70318d0e55a1f4491efe374d4f9ae66dec9566dbae2bf59cc4409fb3e9",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/visuals/edge_weight_heatmap.png": "72a6fa7e5960e93efc8fa54f3e8b697f7c6dd6e6ca7679b858f934908e2c96ac",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/visuals/heldout_hindcast.svg": "d43855bd4c159a8e92df22e3d517346350bf51f686990510a3b70e91a4a85e94",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/visuals/network.svg": "c9568c23ab9149dbe3c2d17da4fbc2eeb32d0be7f333b10742664ff7041b4bf2",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/DATA.md": "a9c409ea34f376980f633badf02b63ffd636b777db2f0a6e1e842c29b3c3ae22",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/FINDINGS.md": "1a89be66e1fd30a9e3f694493189fe9f283fd1fed02c9ab4077a59d5fb0f4086",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/edge_weights.csv": "3382e1edd561298deb4a4a9d04861e8b8cfb57c9388e91330e4db9905f12be13",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/fcm_model.json": "0a8ad63ba5ef3ea952ebb38b281f21886677f52104ef1d14d252b7bd2b55c49a",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/heldout_metrics.csv": "f04ba27019be56d018f6bbb5642c65d9fb8008d4469127f723cd08bea4b00b32",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/heldout_predictions.csv": "822a1ce89526e7fa8100538df7cad687ba9e8989524be9fe0ab3e4310b3fed0e",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/illustrative_rollout.csv": "3eef1b62059609ba8b9bace7552f0a06f235018d84f39ce54f01a494aff7cc3d",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/matched_full_comparison.csv": "e0539dd9e1ee0017b2e06397a26ceb0de888c0c064364e49e728fac5f361a523",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/visuals/baseline_comparison.png": "c2abdb9bd659c9f4f69d8b22277ace1113338718bb4249db95587c37953e30bd",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/visuals/edge_weight_heatmap.png": "b313a85c2bbefb8d802569b6982eae921f3b2acb85fd9ab4fb8d5b876b44ca25",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/visuals/heldout_hindcast.svg": "5114a9df9b6e4f27eb7b371637c458db44fc3f1ba9406dafbf8fc17247b1e2e2",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/visuals/network.svg": "9942926bc63c6a1e07e78539280ea19be5e1a386ea47002a3ee6b9deca5a2bdb",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/DATA.md": "3864ccf95f4b3c8f03568a79eda2c1db6bd4dbdf008ff1cccf3ca54a917a1cc8",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/FINDINGS.md": "a8f152bacf48dccba80a3c5ea3aae07d3d036c952e06923cf4347104e4692aa7",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/edge_weights.csv": "6c377b79c1fcdf8873a72ff2df97fd7dcf02502ba624d8ac4e13f2d4872e1a8f",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/fcm_model.json": "eb060fc31c5e665afdc4319d6ee2fc62d930956a77fafd5296c3e2185f85f675",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/heldout_metrics.csv": "8088586b14d4818e6dfdc6e452c904780b964b5ce5c878582f5f68642ec31731",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/heldout_predictions.csv": "f8a28172380bcba9a51f935504380106347beb103f4cb33ad45dec29fbb36111",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/illustrative_rollout.csv": "232f9e562d4d507aa8317e085a19df9845a57b3dd70054b663249b7f4db5d2b0",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/matched_full_comparison.csv": "c3ee912cb6b1e97d9c64814585b7efd286e93e8cc9f4bceba1546a6d813ef2c9",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/visuals/baseline_comparison.png": "85041a55547764982aabe45ae40d405e68fb6d46cc69bdf1c64b01ff6a005575",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/visuals/edge_weight_heatmap.png": "001101dc79b17421ffa68933975f373e734d2c6940fe6ade93c2ecaf13d4bb9f",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/visuals/heldout_hindcast.svg": "1b46c7cff29c5ef5b175c491514bed3e6eaf2751b2fc62917fe19d9f6c996aae",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/visuals/network.svg": "4ae983c26af4b8c6ead09b7489a80327f8cdf669cc8875fd42b1190a68a570e6",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254157080213800/DATA.md": "f902b75f784b58d3d471d9f9446b7c80ffa314355634049c78a7e3f0ce352959",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254157080213800/STATUS.md": "bc0bca6eb11e9c188e79632f4451015d6ceafcafb6a59ffe267513518323da79",
+          "levels/subcategory/water_quality/salinity_and_conductance/station_performance.csv": "7e52aabba36500bde9e1076d9175927f16181158a27c1365fba11b51d6c8d914",
+          "levels/subcategory/water_quality/salinity_and_conductance/visuals/station_skill.png": "37dba8025620ce8a1e733d3aeb30fef5cfd4747543e2bd3bc92cfc91b3907070",
+          "levels/subcategory/water_quality/thermal_conditions/DATA.md": "a3ca62809376c2e2eff72da9496efcbd4b59f45875c031554e16856eedb9588c",
+          "levels/subcategory/water_quality/thermal_conditions/FINDINGS.md": "b61940989712fd97fe9d0ecad60ee6e10c2e24063ed7eba87c2d674cf2a39e87",
+          "levels/subcategory/water_quality/thermal_conditions/INDEX.md": "f61e950bfdebaa85d57ba942649ee05fb11fd59c710576b31a24c08bcb0da5f9",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_252653080273001/DATA.md": "f0f2d8877598831a2662feb38c1246c66d67f962974098905aeca8f94c7829fc",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_252653080273001/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_252654080220201/DATA.md": "a4f477d4fa871b6a03e0d938386c5640c1b81e721a1325b85800e18da43b12ba",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_252654080220201/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_253256080205103/DATA.md": "a9c409ea34f376980f633badf02b63ffd636b777db2f0a6e1e842c29b3c3ae22",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_253256080205103/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_253335080213501/DATA.md": "3864ccf95f4b3c8f03568a79eda2c1db6bd4dbdf008ff1cccf3ca54a917a1cc8",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_253335080213501/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_254157080213800/DATA.md": "f902b75f784b58d3d471d9f9446b7c80ffa314355634049c78a7e3f0ce352959",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_254157080213800/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+          "levels/subcategory/water_quality/thermal_conditions/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+          "manifest.json": "1eff73b5670067d08290f3ac78cf4eff1c8d100046259143da26e416b29a71be",
+          "matched_specialist_comparisons.csv": "da010e6d9d27dfb26195412acf8d10c54f25f04d17149af02478eab4870f477c",
+          "model_registry.csv": "db2daaa8c46d784f34a57a049f9cda7012d1c1f9e66cbc3f2b04ef3aeef12d70"
+        }
+      },
+      "files": {
+        "INDEX.md": "d5c6f7e67f4779accda70a5ed9016f7599247bd6dcc4b02d335a0b7123649c6f",
+        "atlas.html": "9bf3c1c64e505890ff6a2ed5345d335a294f3ee8b53266ccf47bb8a2176da890",
+        "expert_registry.csv": "3f944265a07fdd58d4ef21f064b840ac42990f0d1f7de1d9fd4b686eede2197e",
+        "manifest.json": "717e747dcee99ae08f186199b2ad986b0fc8b70b57c55570b8c9a6d36e7eed9f",
+        "mixture_weights.csv": "9ba0d6f18194224d935d2fa5bac93e73ca101d72cfc5a54459499d437e199648",
+        "paired_policy_evidence.csv": "5569b7d00e0c0cae1783a94d22df8c1453384e59e7a10b36cb46987e73178eeb",
+        "region_category_coverage.csv": "2e8415fc57fd9ca61210704fcf2c71567c2b9ba2ac4b08c37ce5bb94427d0322",
+        "residual_edges.csv": "50cf6590214124f1abc75ffbc035cdc1f328931f2e0ea406fc40977556f2ecfa",
+        "route_metrics.csv": "326cc3686d8ca0ac57a0a8e332c13453a3c2f62dfcc8edda7d4e163da8cd2184",
+        "route_replay.csv": "b1ff80f9d68746ca423a7031b25a1a4d2322faf27d8a39950f6b71506e5c7f70",
+        "station_edges.csv": "4aaa5cc9aacb41f7cbf49ad23cf9b0729b1ff7b9fd3f0ea89f81b281e6011663"
+      },
+      "path": "stages/central_south_biscayne_atlas/attempt_01",
+      "status": "complete"
+    },
+    "central_south_biscayne_cohort": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_02290709_daily": {
+          "m11_USGS_02290709.csv": "46d6430a42c694fe10e99f2d1f1b52e96936efbe0d188504dc27435dbb735405",
+          "panel_readiness.csv": "def13b33f4eb722dd6eecc573934fca438c3351eff0c77d99433747d5d7b4e34",
+          "panels_manifest.json": "da033edc81e6d6de38bc1b179afe49939f18aa25f1228778535d7d511147c522"
+        },
+        "USGS_252653080273001_daily": {
+          "m11_USGS_252653080273001.csv": "8d4fdf59c2106d3ee853f6d9e28b5dc8c9ab9d57deb582c9f5948947488f2f84",
+          "panel_readiness.csv": "22ce287c6c3158d81c881524abdeca3455c2da5d30ff9104b3a4ea47fea49bcc",
+          "panels_manifest.json": "62e295e2f549e6efcca5a3f85b18b5f9872bdbb4a1419ac5ceb4ab814e2f1fb5"
+        },
+        "USGS_252654080220201_daily": {
+          "m11_USGS_252654080220201.csv": "2204d3bb9efac7ff4e4659804a066af82e2df0e3fc4358e88fb072957b671483",
+          "panel_readiness.csv": "1df1619cb10111271ef4ed631324e41e60d03d62abfacb62b52b0a65b963d957",
+          "panels_manifest.json": "4a6723554929fa4e35f4633052094a82c6d99801d5f741b51f26c55990cdd3fe"
+        },
+        "USGS_253256080205103_daily": {
+          "m11_USGS_253256080205103.csv": "f21df5ba2175f0d163c5f09df0645f9a64e3c069456454f1d295442a4a091e54",
+          "panel_readiness.csv": "15ce0c40b2b9794842f0467282aced9d8cdfaaeec15bd47e4d03b48b9cb88ae4",
+          "panels_manifest.json": "c56681d35b7532ce879438b24535c791d368e32cc3110159dab78ca58720c6c1"
+        },
+        "USGS_253335080213501_daily": {
+          "m11_USGS_253335080213501.csv": "9a1ce69a1659312db71bbed262102b92d4807796d21f4da56a5707cf1052fae4",
+          "panel_readiness.csv": "a3751639f623ed1267fd3a95b8ba69e35a653aaa65760d049775509fc43183da",
+          "panels_manifest.json": "61a0dace334c3e33160070d293109b81673a347871f275e0e64c876d6e52b4f8"
+        },
+        "USGS_254157080213800_daily": {
+          "m11_USGS_254157080213800.csv": "f5f69770e8c11fc4f73a8388a8f7d1e5724a692a128061cd43972346c42f0ff4",
+          "panel_readiness.csv": "466b08958a54f3b0474ee59ce9e12e5c8085b98ff57ce6ebf2c96f34030272d6",
+          "panels_manifest.json": "eaa276d7d3ce1c2ba63056c69231ceb2d01601d26ea0d31fcecc32136547e0ab"
+        }
+      },
+      "files": {
+        "INDEX.md": "a65a71ab67e5b212c47a8e4999f4c837eb99153105123b42da43ed4570ca7e54",
+        "manifest.json": "0691e333918318bc2d5e6f12a23a22b8518bc6770bec1b46a319c45b0cab91c6",
+        "pair_alignment.csv": "2a8fd077571792d55089be7e6d61b7f35b49c958b9f30f8468d9494cc95ed281",
+        "site_split_counts.csv": "1296142dd3020fbab5f4311d7957282cd7738c81db7b6840dc5d09c27cf14723",
+        "spatial_fold_plan.csv": "171588f279f2d1fc0fb9c2de5500ee6746ba1b6e5eb50ad6fa623247a4e16688",
+        "station_cohort.csv": "9ac48b3a062d0a0187571e0c0f68fe046cd96637aab9a334d9ca0aaa3f5159e6"
+      },
+      "path": "stages/central_south_biscayne_cohort/attempt_01",
+      "status": "complete"
+    },
+    "central_south_biscayne_layers": {
+      "attempt": 1,
+      "dependencies": {
+        "central_south_biscayne_cohort": {
+          "INDEX.md": "a65a71ab67e5b212c47a8e4999f4c837eb99153105123b42da43ed4570ca7e54",
+          "manifest.json": "0691e333918318bc2d5e6f12a23a22b8518bc6770bec1b46a319c45b0cab91c6",
+          "pair_alignment.csv": "2a8fd077571792d55089be7e6d61b7f35b49c958b9f30f8468d9494cc95ed281",
+          "site_split_counts.csv": "1296142dd3020fbab5f4311d7957282cd7738c81db7b6840dc5d09c27cf14723",
+          "spatial_fold_plan.csv": "171588f279f2d1fc0fb9c2de5500ee6746ba1b6e5eb50ad6fa623247a4e16688",
+          "station_cohort.csv": "9ac48b3a062d0a0187571e0c0f68fe046cd96637aab9a334d9ca0aaa3f5159e6"
+        }
+      },
+      "files": {
+        "INDEX.md": "6564f3be5c7d1b3329852ff80d37798b03053845ebd033f605700e2760924931",
+        "levels/category/ecology/DATA.md": "8b65d07ecbc7b0192b1d7c9beeb7bd57bcf8844e009191e628c3cfaf0112d375",
+        "levels/category/ecology/FINDINGS.md": "bc0b0d7527f851002ffa96b9c75b120af4be981df354968e96ba7d8f12e50c8b",
+        "levels/category/ecology/INDEX.md": "47c106a4de1a19a84c406664f6d493d02b0076b867994cd90c952cd891245372",
+        "levels/category/ecology/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+        "levels/category/hydrology/DATA.md": "20c662903a952734d145f3bce83eb2ca489474d2a46d666cd0cd33cf50c4b236",
+        "levels/category/hydrology/FINDINGS.md": "3abf7bc925a5173a0646acb6ebc89e3b7f7bec9d3ef9aa0d80254dc3f2fc6166",
+        "levels/category/hydrology/INDEX.md": "f782b97ce84fb7565f0624fc9a32dc7b38e46d1e9a0fb680a57ef352bd0c4eef",
+        "levels/category/hydrology/m11_USGS_254157080213800/DATA.md": "f902b75f784b58d3d471d9f9446b7c80ffa314355634049c78a7e3f0ce352959",
+        "levels/category/hydrology/m11_USGS_254157080213800/FINDINGS.md": "d148906aae20a819c72b773d7a1b0e7a3098bc6e4ec65ab041ac589e7ec8db72",
+        "levels/category/hydrology/m11_USGS_254157080213800/edge_weights.csv": "296fb9d1251e1c8762ba7765511dbc6b07e0857ef435e7e8edfa19b553aac6ac",
+        "levels/category/hydrology/m11_USGS_254157080213800/fcm_model.json": "d2319cb7c144ed0202a7b107be98c51002688c30b4f2ff50dea6bac44956013a",
+        "levels/category/hydrology/m11_USGS_254157080213800/heldout_metrics.csv": "528d4b3c9b5f9eab415f1e50577d720814a85a7c235cfecbe6aa10dc38bea797",
+        "levels/category/hydrology/m11_USGS_254157080213800/heldout_predictions.csv": "e5cd2e5eec3395504063afbc2b1a4f5a76cd7da60f4325f1d5f0f95742717d53",
+        "levels/category/hydrology/m11_USGS_254157080213800/illustrative_rollout.csv": "0f43af43cdfacc157d1c2e676dacf42d7df76919a3f4e9695a3c96595ff2fcf4",
+        "levels/category/hydrology/m11_USGS_254157080213800/matched_full_comparison.csv": "ab9916108ab1c9282e8160e95a59e0d3b4284024b8577913d031ce17f115d72a",
+        "levels/category/hydrology/m11_USGS_254157080213800/visuals/baseline_comparison.png": "afd2c1efa8e8121db1b5eb558ce1ace670c158a4aad60da57cb6203540e01ccd",
+        "levels/category/hydrology/m11_USGS_254157080213800/visuals/edge_weight_heatmap.png": "35092c06ae21c7af2268f4d46f9a90e58290353ab0341e7c8eae05c63e9e43a0",
+        "levels/category/hydrology/m11_USGS_254157080213800/visuals/heldout_hindcast.svg": "3be71a17a41b46d915b3dfb30b2d65539a854ac8b87df7859a3bcda45cf0c7d9",
+        "levels/category/hydrology/m11_USGS_254157080213800/visuals/network.svg": "62c9ff909321c70e01a9124e00acdfbab42b8b5896d5c387628012b8ae493de5",
+        "levels/category/hydrology/station_performance.csv": "3eb5f8ea47f18439b45adcf120682b0fcd8125773457802c56c7db545cba8878",
+        "levels/category/hydrology/visuals/station_skill.png": "b62ab9b0fd9e8bb874dbc937a7b1eb5d547925623c37d29b3180281ac2d9de9b",
+        "levels/category/oceanography/DATA.md": "9868dd4af552458e4a2132ab90f5c8042f32e03c0dac5de9e35b2fc784524900",
+        "levels/category/oceanography/FINDINGS.md": "b82caa285381791f72e607f4dffdc1b8e5828504e6ff64f7e55777de80cf5315",
+        "levels/category/oceanography/INDEX.md": "2a9148bfd3ef22646ee5f0de6596c8aa0b2d701221c68a6936fdd066fd051cd5",
+        "levels/category/oceanography/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+        "levels/category/socioeconomic/DATA.md": "ab16a1bf52ffd325da0c240b58dc258faf0bc41fcf2ac1ab763ef42370c9fcc6",
+        "levels/category/socioeconomic/FINDINGS.md": "a022f5c207ecdbfde95d807fa3c16a25c95603a19ba78e101b34971b46dc173c",
+        "levels/category/socioeconomic/INDEX.md": "2864cb2abcad356ecdc57d37b087902a7d34f89c91f8ad566435c84a48b258fe",
+        "levels/category/socioeconomic/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+        "levels/category/water_quality/DATA.md": "1afb6303c55b8dd829b1be7e1c84b65d06e670c30b22958521d38ebcc300e4c2",
+        "levels/category/water_quality/FINDINGS.md": "38ff88e7bff9c039fa61c24b9d91913eb3395449d9cef7bc7a746c407cdf079b",
+        "levels/category/water_quality/INDEX.md": "d0c3157d8f702b2623745630f56b5ebd2611f8dd5674e021a5dc720be7b6ded6",
+        "levels/category/water_quality/m11_USGS_252653080273001/DATA.md": "f0f2d8877598831a2662feb38c1246c66d67f962974098905aeca8f94c7829fc",
+        "levels/category/water_quality/m11_USGS_252653080273001/FINDINGS.md": "0e54dd8d41d73698719439b2fbf3a1de2f531d5e64f87dd0d396256584fb3ebc",
+        "levels/category/water_quality/m11_USGS_252653080273001/edge_weights.csv": "ca5f64be10f64e3cda160ad18d7185543df3dddc27cf039bbef44f642569c41f",
+        "levels/category/water_quality/m11_USGS_252653080273001/fcm_model.json": "5f955bc456f754b956fcbcc612a50e569cf4eec1268e2284923f41898b7cf247",
+        "levels/category/water_quality/m11_USGS_252653080273001/heldout_metrics.csv": "c68cc5cca4faa9936eb14910cbe691d3a21e20c1b170d91dc1e75a935870bdec",
+        "levels/category/water_quality/m11_USGS_252653080273001/heldout_predictions.csv": "2fede28f012c457b156e5903a2a50a69dee1bbd408b848be8d7b24fe6339eb15",
+        "levels/category/water_quality/m11_USGS_252653080273001/illustrative_rollout.csv": "0839cc9b0e9795144890d58c13a09571275579d9fd0a302321232b1e68a5da61",
+        "levels/category/water_quality/m11_USGS_252653080273001/matched_full_comparison.csv": "bcba5d15f5f2219cbe4af42e06980b180ebd36f5484cfff0906ad80113b01cf3",
+        "levels/category/water_quality/m11_USGS_252653080273001/visuals/baseline_comparison.png": "2ff611c212cee01a7f1e7b668a1400ab339eeebadd11987fe3ad723094792ff4",
+        "levels/category/water_quality/m11_USGS_252653080273001/visuals/edge_weight_heatmap.png": "e55d99302d8bcc1a074b004d295cc539c46b142af137167a88b0997e988e905e",
+        "levels/category/water_quality/m11_USGS_252653080273001/visuals/heldout_hindcast.svg": "72ffe7fae8a9d91699b0706fa70cd5ec2c966f30541f89866a452f38aa554c02",
+        "levels/category/water_quality/m11_USGS_252653080273001/visuals/network.svg": "38dd70497be6b4055c92868e763377431dcdd1dd40835f38afceeec802164827",
+        "levels/category/water_quality/m11_USGS_252654080220201/DATA.md": "a4f477d4fa871b6a03e0d938386c5640c1b81e721a1325b85800e18da43b12ba",
+        "levels/category/water_quality/m11_USGS_252654080220201/FINDINGS.md": "f8770fb0030a3772f15f0eb62f2b4be44b4391b2d3896056d209b3e876341c3c",
+        "levels/category/water_quality/m11_USGS_252654080220201/edge_weights.csv": "f36c060df2b7cd60564cd012b88aea5ffd1af7a5a0c2a9a84c5ff2283c633928",
+        "levels/category/water_quality/m11_USGS_252654080220201/fcm_model.json": "ba961395ab1f9530fd76ee0e00d936938d1d26c7f25d371d17fd0fd515392853",
+        "levels/category/water_quality/m11_USGS_252654080220201/heldout_metrics.csv": "30ce8ab1d50c772bac0fb3c387d0f47376e10ac84fe3f33a49bd6f79e81849cc",
+        "levels/category/water_quality/m11_USGS_252654080220201/heldout_predictions.csv": "c9ff069cb9df70a451ce8d252d84c8252e32f74e3f0576e2e4fd6feb7480bf5f",
+        "levels/category/water_quality/m11_USGS_252654080220201/illustrative_rollout.csv": "66c6394c3d5a2ac00ad7c636f6d90b18b569210e6c1fdcdcb87ea7d7cffcab3d",
+        "levels/category/water_quality/m11_USGS_252654080220201/matched_full_comparison.csv": "69486be2f212f24228f91d14d7ea7dca97b3ae66b238a634e4e354b0c624e2a6",
+        "levels/category/water_quality/m11_USGS_252654080220201/visuals/baseline_comparison.png": "7d5e316d41442cd5d6bcd8803e201b9a78ffaac618f6a5ef72a242f1be224a25",
+        "levels/category/water_quality/m11_USGS_252654080220201/visuals/edge_weight_heatmap.png": "696c1f210c09afdaed6e08d594744e6add1d2c85b55f0aa7e4ffba30f4badef3",
+        "levels/category/water_quality/m11_USGS_252654080220201/visuals/heldout_hindcast.svg": "a5f675874c2d01a6138e11c54177b390287ae994a8e87130e2d120d3874c1071",
+        "levels/category/water_quality/m11_USGS_252654080220201/visuals/network.svg": "26565dfbd64f851d821c19de285d654391f0a8a011bfdfb876b7f7c88a88634c",
+        "levels/category/water_quality/m11_USGS_253256080205103/DATA.md": "a9c409ea34f376980f633badf02b63ffd636b777db2f0a6e1e842c29b3c3ae22",
+        "levels/category/water_quality/m11_USGS_253256080205103/FINDINGS.md": "8140561f12f8ddbe5f436091a40d41ea064760a138ab34dfdd32fd12aae9c224",
+        "levels/category/water_quality/m11_USGS_253256080205103/edge_weights.csv": "f67f9a199631ab0fd23333d8da346262cd7d5e54bd255d59c4ccf65c87e1c501",
+        "levels/category/water_quality/m11_USGS_253256080205103/fcm_model.json": "436d27cb327446f9e514d954419b47997df5ab600fb249ee044edf87ec096f22",
+        "levels/category/water_quality/m11_USGS_253256080205103/heldout_metrics.csv": "c0946d65e224a1e674b353148d5b080d570e792c6f7989b67c8125756afdef43",
+        "levels/category/water_quality/m11_USGS_253256080205103/heldout_predictions.csv": "178809b48a4dce6d9f293b6d1b4e9addbe6d135bf9231ded27f74d28e0791bc4",
+        "levels/category/water_quality/m11_USGS_253256080205103/illustrative_rollout.csv": "7a6c37140f4aa03bfb8c7dc7ff1907aee1db24461b1050785584a8362cb04b7b",
+        "levels/category/water_quality/m11_USGS_253256080205103/matched_full_comparison.csv": "6be0f8b7e0ac325fb791d6e8b71eb1c63e71b15a507626ed3f1cb40893d87392",
+        "levels/category/water_quality/m11_USGS_253256080205103/visuals/baseline_comparison.png": "f2305fc1f1156eed6997870389d03e51a0ab8ac864d7aa4193e31c3a4e234b73",
+        "levels/category/water_quality/m11_USGS_253256080205103/visuals/edge_weight_heatmap.png": "3ed73ac1a5469bd4c099bed3b19e891a3a5e7f30caa6df80997d0698fe415c65",
+        "levels/category/water_quality/m11_USGS_253256080205103/visuals/heldout_hindcast.svg": "82d5f70e1c07b51bfbd1272d79099a415429dc90000cb871b4e9415a7f9a8db4",
+        "levels/category/water_quality/m11_USGS_253256080205103/visuals/network.svg": "d1004c63d3b15ee4309ef065074650277368f0bf1a1c88204a9c0f327b0fd954",
+        "levels/category/water_quality/m11_USGS_253335080213501/DATA.md": "3864ccf95f4b3c8f03568a79eda2c1db6bd4dbdf008ff1cccf3ca54a917a1cc8",
+        "levels/category/water_quality/m11_USGS_253335080213501/FINDINGS.md": "ff9f8ca4308356ef243c2f780bbed5894f42bfc9d13557a9e7c758a77ab2e858",
+        "levels/category/water_quality/m11_USGS_253335080213501/edge_weights.csv": "fdd2f845e0f77e93170dea18630b3a76bb6859caf8e572a993c2f4d6b5750f10",
+        "levels/category/water_quality/m11_USGS_253335080213501/fcm_model.json": "724481e444097aa0dd867d6110b9ace20b9a350962d72dbaa69f46c703a19c99",
+        "levels/category/water_quality/m11_USGS_253335080213501/heldout_metrics.csv": "34abeb9414a7b1d5e66ca71bb5d0a1f81bb335368f08a267981531322d773be9",
+        "levels/category/water_quality/m11_USGS_253335080213501/heldout_predictions.csv": "50a4d4bdc99bf370f00425b046dae3c081567e59ef0ed1991f63226a8d76e178",
+        "levels/category/water_quality/m11_USGS_253335080213501/illustrative_rollout.csv": "31470ea9a29dca867248cbac7397de3ba085d2be5772f5bb7c6c61054062cbe4",
+        "levels/category/water_quality/m11_USGS_253335080213501/matched_full_comparison.csv": "ef45e8b17efc28f2e18c1a500a8faee40373e6ca3863606913f49bde737c0d0b",
+        "levels/category/water_quality/m11_USGS_253335080213501/visuals/baseline_comparison.png": "c0dc2379d6540fea4e4a36ee9f535d1958e5d361164ae8d79025c8d5d25c261e",
+        "levels/category/water_quality/m11_USGS_253335080213501/visuals/edge_weight_heatmap.png": "e0c5cb8449b3462a2ad7a16e946c6a140b99f38b436018df21d0a383ea88976c",
+        "levels/category/water_quality/m11_USGS_253335080213501/visuals/heldout_hindcast.svg": "e2d4df1ef166bb672651a70ad2290d82a9c2711cb7126d24b7acd0bed71c324d",
+        "levels/category/water_quality/m11_USGS_253335080213501/visuals/network.svg": "eba1c03609fe85fea72707df4dce9e88204425a90d37f6a4add6e94916ad230c",
+        "levels/category/water_quality/m11_USGS_254157080213800/DATA.md": "f902b75f784b58d3d471d9f9446b7c80ffa314355634049c78a7e3f0ce352959",
+        "levels/category/water_quality/m11_USGS_254157080213800/FINDINGS.md": "61e44b7e584580f2e04615376776f85bf84ba1838ef1fc5c6464afc8d2df24c7",
+        "levels/category/water_quality/m11_USGS_254157080213800/edge_weights.csv": "8ff24e87732ef998891e7c652b726168fc105d8d8cc71a3892c0079dec12a71b",
+        "levels/category/water_quality/m11_USGS_254157080213800/fcm_model.json": "df2b197be5d27ae7ca7cca28b973822a8a53e9458afc6d9c673e65fa2a90c9e2",
+        "levels/category/water_quality/m11_USGS_254157080213800/heldout_metrics.csv": "8c107d3bd6e6a7ee567d473702d591551eee0924f357fa6c5642ea5c85238d22",
+        "levels/category/water_quality/m11_USGS_254157080213800/heldout_predictions.csv": "9b077d3f7247cfc0fb97a077e7eff2195a752ec4ceb53231158d4b6300d38857",
+        "levels/category/water_quality/m11_USGS_254157080213800/illustrative_rollout.csv": "ae09fe6219671088b5b823c2cafd6e2c1978aebb0b51b19d0c9b74f291bfa2dd",
+        "levels/category/water_quality/m11_USGS_254157080213800/matched_full_comparison.csv": "af7142cf3dfd3d3c6df1a5aa4085cf6f20fd9ebde5eeee0d5f4dc19ed5f44d04",
+        "levels/category/water_quality/m11_USGS_254157080213800/visuals/baseline_comparison.png": "ffa559d91b6f89aeddde530cbc549995487994940c26cd7c6fa194923d7d2776",
+        "levels/category/water_quality/m11_USGS_254157080213800/visuals/edge_weight_heatmap.png": "ce63b5c066460294182ade646db0cf956378fb8e00503d8377a37b62a1de15a1",
+        "levels/category/water_quality/m11_USGS_254157080213800/visuals/heldout_hindcast.svg": "9e82ae4c48c3360e65849b3a62541f9841c8705e82043c5239ec657d8ce7c4c7",
+        "levels/category/water_quality/m11_USGS_254157080213800/visuals/network.svg": "9be5e8b15324c9dfdec0a0876ff3b1872104339eeebc392e1b15be99fd129ca1",
+        "levels/category/water_quality/station_performance.csv": "ecf5eb9b1631064a61849b4ddd2a42bf24551a6e8e06b38ed96da91de6fd626c",
+        "levels/category/water_quality/visuals/station_skill.png": "d958e17a8048dad6fa39134e6858918d78650fb5f2cd292cd84caa2db5492d21",
+        "levels/dataset/INDEX.md": "e48b191c1ffde8435ba36ea741e07596ffb20aad4c39989b7f40858eddb2a4cf",
+        "levels/dataset/m11_USGS_02290709/DATA.md": "a7be8ff365d1aca3ad0a4a11dbda9ba2134f78e853bf6d72f6c3c38f52c676d4",
+        "levels/dataset/m11_USGS_02290709/STATUS.md": "0d14087dacc61b946b99b23f04352651eb558ecf6b1940af353ef85a565389cd",
+        "levels/dataset/m11_USGS_252653080273001/DATA.md": "f0f2d8877598831a2662feb38c1246c66d67f962974098905aeca8f94c7829fc",
+        "levels/dataset/m11_USGS_252653080273001/FINDINGS.md": "7fe68905b787e4de4b7ce5e1bdd5b7998d2b8727d4a958ad4a18b91c7a24eb57",
+        "levels/dataset/m11_USGS_252653080273001/edge_weights.csv": "ca5f64be10f64e3cda160ad18d7185543df3dddc27cf039bbef44f642569c41f",
+        "levels/dataset/m11_USGS_252653080273001/fcm_model.json": "5f955bc456f754b956fcbcc612a50e569cf4eec1268e2284923f41898b7cf247",
+        "levels/dataset/m11_USGS_252653080273001/heldout_metrics.csv": "c68cc5cca4faa9936eb14910cbe691d3a21e20c1b170d91dc1e75a935870bdec",
+        "levels/dataset/m11_USGS_252653080273001/heldout_predictions.csv": "2fede28f012c457b156e5903a2a50a69dee1bbd408b848be8d7b24fe6339eb15",
+        "levels/dataset/m11_USGS_252653080273001/illustrative_rollout.csv": "0839cc9b0e9795144890d58c13a09571275579d9fd0a302321232b1e68a5da61",
+        "levels/dataset/m11_USGS_252653080273001/visuals/baseline_comparison.png": "2ff611c212cee01a7f1e7b668a1400ab339eeebadd11987fe3ad723094792ff4",
+        "levels/dataset/m11_USGS_252653080273001/visuals/edge_weight_heatmap.png": "e55d99302d8bcc1a074b004d295cc539c46b142af137167a88b0997e988e905e",
+        "levels/dataset/m11_USGS_252653080273001/visuals/heldout_hindcast.svg": "72ffe7fae8a9d91699b0706fa70cd5ec2c966f30541f89866a452f38aa554c02",
+        "levels/dataset/m11_USGS_252653080273001/visuals/network.svg": "9aac5f8e54765555b6b09bfb62eb6dfaa8e1342d8b13aa33c542be31138cfcc8",
+        "levels/dataset/m11_USGS_252654080220201/DATA.md": "a4f477d4fa871b6a03e0d938386c5640c1b81e721a1325b85800e18da43b12ba",
+        "levels/dataset/m11_USGS_252654080220201/FINDINGS.md": "02afd663d35186cb944e2d870f1321f8186bf03d20f0cee90fcdf49f8b934d7d",
+        "levels/dataset/m11_USGS_252654080220201/edge_weights.csv": "f36c060df2b7cd60564cd012b88aea5ffd1af7a5a0c2a9a84c5ff2283c633928",
+        "levels/dataset/m11_USGS_252654080220201/fcm_model.json": "ba961395ab1f9530fd76ee0e00d936938d1d26c7f25d371d17fd0fd515392853",
+        "levels/dataset/m11_USGS_252654080220201/heldout_metrics.csv": "30ce8ab1d50c772bac0fb3c387d0f47376e10ac84fe3f33a49bd6f79e81849cc",
+        "levels/dataset/m11_USGS_252654080220201/heldout_predictions.csv": "c9ff069cb9df70a451ce8d252d84c8252e32f74e3f0576e2e4fd6feb7480bf5f",
+        "levels/dataset/m11_USGS_252654080220201/illustrative_rollout.csv": "66c6394c3d5a2ac00ad7c636f6d90b18b569210e6c1fdcdcb87ea7d7cffcab3d",
+        "levels/dataset/m11_USGS_252654080220201/visuals/baseline_comparison.png": "7d5e316d41442cd5d6bcd8803e201b9a78ffaac618f6a5ef72a242f1be224a25",
+        "levels/dataset/m11_USGS_252654080220201/visuals/edge_weight_heatmap.png": "696c1f210c09afdaed6e08d594744e6add1d2c85b55f0aa7e4ffba30f4badef3",
+        "levels/dataset/m11_USGS_252654080220201/visuals/heldout_hindcast.svg": "a5f675874c2d01a6138e11c54177b390287ae994a8e87130e2d120d3874c1071",
+        "levels/dataset/m11_USGS_252654080220201/visuals/network.svg": "0a923e98ff5821778ecf01cdb10b3ef334f8ce4beaed9940f5293e371af6929e",
+        "levels/dataset/m11_USGS_253256080205103/DATA.md": "a9c409ea34f376980f633badf02b63ffd636b777db2f0a6e1e842c29b3c3ae22",
+        "levels/dataset/m11_USGS_253256080205103/FINDINGS.md": "e3a43b6c172a237199e1d03116b85b0ff5bb2882f1fa71a2c551d495801e7a8f",
+        "levels/dataset/m11_USGS_253256080205103/edge_weights.csv": "f67f9a199631ab0fd23333d8da346262cd7d5e54bd255d59c4ccf65c87e1c501",
+        "levels/dataset/m11_USGS_253256080205103/fcm_model.json": "436d27cb327446f9e514d954419b47997df5ab600fb249ee044edf87ec096f22",
+        "levels/dataset/m11_USGS_253256080205103/heldout_metrics.csv": "c0946d65e224a1e674b353148d5b080d570e792c6f7989b67c8125756afdef43",
+        "levels/dataset/m11_USGS_253256080205103/heldout_predictions.csv": "178809b48a4dce6d9f293b6d1b4e9addbe6d135bf9231ded27f74d28e0791bc4",
+        "levels/dataset/m11_USGS_253256080205103/illustrative_rollout.csv": "7a6c37140f4aa03bfb8c7dc7ff1907aee1db24461b1050785584a8362cb04b7b",
+        "levels/dataset/m11_USGS_253256080205103/visuals/baseline_comparison.png": "f2305fc1f1156eed6997870389d03e51a0ab8ac864d7aa4193e31c3a4e234b73",
+        "levels/dataset/m11_USGS_253256080205103/visuals/edge_weight_heatmap.png": "3ed73ac1a5469bd4c099bed3b19e891a3a5e7f30caa6df80997d0698fe415c65",
+        "levels/dataset/m11_USGS_253256080205103/visuals/heldout_hindcast.svg": "82d5f70e1c07b51bfbd1272d79099a415429dc90000cb871b4e9415a7f9a8db4",
+        "levels/dataset/m11_USGS_253256080205103/visuals/network.svg": "c7cf8b6fc0f0290ef0eabb04af0afa483a6cfe4d64523ccc7e145f4520d602b5",
+        "levels/dataset/m11_USGS_253335080213501/DATA.md": "3864ccf95f4b3c8f03568a79eda2c1db6bd4dbdf008ff1cccf3ca54a917a1cc8",
+        "levels/dataset/m11_USGS_253335080213501/FINDINGS.md": "8dab918668f9f926961f8f11c237d45ca51ee39007d6d11684d208d0e8b4ae85",
+        "levels/dataset/m11_USGS_253335080213501/edge_weights.csv": "fdd2f845e0f77e93170dea18630b3a76bb6859caf8e572a993c2f4d6b5750f10",
+        "levels/dataset/m11_USGS_253335080213501/fcm_model.json": "724481e444097aa0dd867d6110b9ace20b9a350962d72dbaa69f46c703a19c99",
+        "levels/dataset/m11_USGS_253335080213501/heldout_metrics.csv": "34abeb9414a7b1d5e66ca71bb5d0a1f81bb335368f08a267981531322d773be9",
+        "levels/dataset/m11_USGS_253335080213501/heldout_predictions.csv": "50a4d4bdc99bf370f00425b046dae3c081567e59ef0ed1991f63226a8d76e178",
+        "levels/dataset/m11_USGS_253335080213501/illustrative_rollout.csv": "31470ea9a29dca867248cbac7397de3ba085d2be5772f5bb7c6c61054062cbe4",
+        "levels/dataset/m11_USGS_253335080213501/visuals/baseline_comparison.png": "c0dc2379d6540fea4e4a36ee9f535d1958e5d361164ae8d79025c8d5d25c261e",
+        "levels/dataset/m11_USGS_253335080213501/visuals/edge_weight_heatmap.png": "e0c5cb8449b3462a2ad7a16e946c6a140b99f38b436018df21d0a383ea88976c",
+        "levels/dataset/m11_USGS_253335080213501/visuals/heldout_hindcast.svg": "e2d4df1ef166bb672651a70ad2290d82a9c2711cb7126d24b7acd0bed71c324d",
+        "levels/dataset/m11_USGS_253335080213501/visuals/network.svg": "d6b8e95873fb3c870e614d8078ac5e5836d4358f3b5f9aa3cdbb4660f70c7c2a",
+        "levels/dataset/m11_USGS_254157080213800/DATA.md": "f902b75f784b58d3d471d9f9446b7c80ffa314355634049c78a7e3f0ce352959",
+        "levels/dataset/m11_USGS_254157080213800/FINDINGS.md": "af86f20d6b63efe35a93185ada569042a4422940184388714d8dc33b0f21b4f1",
+        "levels/dataset/m11_USGS_254157080213800/edge_weights.csv": "4c6baf19d86f2376b21b5c88b0fd79d6b244fb486c29e5863804946c44b1216c",
+        "levels/dataset/m11_USGS_254157080213800/fcm_model.json": "33ca66be7beba16ccdc03c29e38b4aa56ef0a596c0fbf65bcff74340c1ad41e4",
+        "levels/dataset/m11_USGS_254157080213800/heldout_metrics.csv": "08f6cfccfb82b156709868fbce8739c974d31b982a798ce81cf6683f4581f30f",
+        "levels/dataset/m11_USGS_254157080213800/heldout_predictions.csv": "55e5e3e2bfcebc0aaaad16671d0fa88fd8e22a806c1f01bcff1545da1aa0e4fe",
+        "levels/dataset/m11_USGS_254157080213800/illustrative_rollout.csv": "7f8b12b23e94873efc415b7b82673ed6871d87b2b9659fc09b3d54fb62e47b23",
+        "levels/dataset/m11_USGS_254157080213800/visuals/baseline_comparison.png": "0d28e3752c0e26cdef19bfeb8a6115a9908087eef3e5304a4cf8dd1429ac5b2b",
+        "levels/dataset/m11_USGS_254157080213800/visuals/edge_weight_heatmap.png": "5992f8c146877591919c5dc9454279e8282ec8094d65e3178ee1b4fe3faff91f",
+        "levels/dataset/m11_USGS_254157080213800/visuals/heldout_hindcast.svg": "14d59d81d0d0fc7e12a1be77c8a7ad2e1092afaf1026b1588238ee01ebbc31c0",
+        "levels/dataset/m11_USGS_254157080213800/visuals/network.svg": "af36d1858f6e695ce4f3db28064f73cf97a76612e557d20a260a7eec8aff6f83",
+        "levels/overall/DATA.md": "08b116e9b0ddc667bd527bd8ec5bdc1d1a901c4637a7c963b839b2bb6982b333",
+        "levels/overall/FINDINGS.md": "51b21d9b25f5fa7aaae6041f125d7431063e529cf788ba283e60338f187ef6ec",
+        "levels/overall/STATUS.md": "04ae086468c2f7dbac1962bde8da9a65e8575f9a196df0f4e19c1ffd7255b7d4",
+        "levels/overall/concept_coverage.csv": "c07f5b8de014bb595488e0c5cfbf08ab4b354af64414c8339b1c5ad30e2c2130",
+        "levels/overall/regional_expert_status.csv": "9aeabeea8d11ecdfc7c68fcffb70b086632ad44a3840f85561ad82db03759b82",
+        "levels/overall/visuals/concept_coverage.png": "f271f2110d9a13a9ac575d0d201c04cb9fe0b2a0bbbb12bddf90fcd5af5ff18b",
+        "levels/overall/visuals/training_status.png": "8e75d9ad01e7d5f008fdf33e7d27ccb4e84182596b7a5c6afd4e5686d03da35b",
+        "levels/subcategory/hydrology/surface_flow/DATA.md": "29a52788ed2f799f98b2978eac4f7e83ec54bcfad3959410878857e647534895",
+        "levels/subcategory/hydrology/surface_flow/FINDINGS.md": "b77d8db51afd5e4f0aea85cdc4aeec8bc88952c7f09ecbe334627ccc50f9e4e6",
+        "levels/subcategory/hydrology/surface_flow/INDEX.md": "7c68b003a650543de13c8fc081eff4b08064ae6bd6b9b1b642af2fedd54dc7d1",
+        "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/DATA.md": "f902b75f784b58d3d471d9f9446b7c80ffa314355634049c78a7e3f0ce352959",
+        "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/FINDINGS.md": "02a79a0c1f5a63208a11319595bdc8f4a3a7df214f5cab212957defbc69d9df8",
+        "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/edge_weights.csv": "296fb9d1251e1c8762ba7765511dbc6b07e0857ef435e7e8edfa19b553aac6ac",
+        "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/fcm_model.json": "d2319cb7c144ed0202a7b107be98c51002688c30b4f2ff50dea6bac44956013a",
+        "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/heldout_metrics.csv": "528d4b3c9b5f9eab415f1e50577d720814a85a7c235cfecbe6aa10dc38bea797",
+        "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/heldout_predictions.csv": "e5cd2e5eec3395504063afbc2b1a4f5a76cd7da60f4325f1d5f0f95742717d53",
+        "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/illustrative_rollout.csv": "0f43af43cdfacc157d1c2e676dacf42d7df76919a3f4e9695a3c96595ff2fcf4",
+        "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/matched_full_comparison.csv": "58c5154dd514d7147212b7addfee3e63b5c98f99ca11fd2d055e5f16b7128958",
+        "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/visuals/baseline_comparison.png": "afd2c1efa8e8121db1b5eb558ce1ace670c158a4aad60da57cb6203540e01ccd",
+        "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/visuals/edge_weight_heatmap.png": "35092c06ae21c7af2268f4d46f9a90e58290353ab0341e7c8eae05c63e9e43a0",
+        "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/visuals/heldout_hindcast.svg": "3be71a17a41b46d915b3dfb30b2d65539a854ac8b87df7859a3bcda45cf0c7d9",
+        "levels/subcategory/hydrology/surface_flow/m11_USGS_254157080213800/visuals/network.svg": "011d1ffbd357e08dd95f15bc201144a6f16b34dd73600a45b0f791185ebcec4e",
+        "levels/subcategory/hydrology/surface_flow/station_performance.csv": "3eb5f8ea47f18439b45adcf120682b0fcd8125773457802c56c7db545cba8878",
+        "levels/subcategory/hydrology/surface_flow/visuals/station_skill.png": "b62ab9b0fd9e8bb874dbc937a7b1eb5d547925623c37d29b3180281ac2d9de9b",
+        "levels/subcategory/water_quality/salinity_and_conductance/DATA.md": "4db83887083e62a9494615d06a9d3a859524541a515d53882ce7c872d0205f8f",
+        "levels/subcategory/water_quality/salinity_and_conductance/FINDINGS.md": "f902fa2dcddb25ccbeb3d8b219b2bc2d88a401a50f7f62f8f5d9d669367ae357",
+        "levels/subcategory/water_quality/salinity_and_conductance/INDEX.md": "36c34730b498ef6c1b417bfb6254625d06e26473b9c5b94ed46daffd8aa44a96",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/DATA.md": "f0f2d8877598831a2662feb38c1246c66d67f962974098905aeca8f94c7829fc",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/FINDINGS.md": "e8597e178be563409888b78427383801422e6685ac544a65f3fb9c0861dcf1fb",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/edge_weights.csv": "65a1c14d06f528c95417f3a60157068ebdcb427e6d90bcdd8d1c988fb2fce50a",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/fcm_model.json": "3d14a0a6b58b06a321877de875abcedec7da137b121f22b9fbe8ddc82eae501a",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/heldout_metrics.csv": "13514ac680b1720d3433263b1558275226bcb8c4315f4098b713630667a8f91e",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/heldout_predictions.csv": "57583ad064166c57aa7c9ce8f8a74b872741dcbe7170c732c14e565c634c93cb",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/illustrative_rollout.csv": "276c6d350f59440df0abd611912d139134875d6d73cc0fbe7b2f8e31832cbe8b",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/matched_full_comparison.csv": "efbd596e61cf10a64433e56f9cfe0d27ebfa4e2e56f5ce61f5ab2aa71bac9dd7",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/visuals/baseline_comparison.png": "f7a17b7140957cdba5d7176a8ae4a5500440f079398c2ea2a7ca437e9e9f5b63",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/visuals/edge_weight_heatmap.png": "4d6f16d3c8df00e9dd6bdee9d499d4d9e7a20c34f8f90505f75d5ad85eac57ac",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/visuals/heldout_hindcast.svg": "a00da8b5b44c3bcaee80a09484fe270e26966437d0429d54d80e2257a53b5ea9",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252653080273001/visuals/network.svg": "558c31ac947d151e7fab15ff73addf6886a473e7cc21c5327d76bb9afd91d38d",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/DATA.md": "a4f477d4fa871b6a03e0d938386c5640c1b81e721a1325b85800e18da43b12ba",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/FINDINGS.md": "57fe19a1fdd18e07e97abb86f4281e8c729371fb877d468a506ccd0edb595fb4",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/edge_weights.csv": "3cac7ec811ad4c3404f127488676fbbfaef8d81d61e07c671165ac56cd05de63",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/fcm_model.json": "14a21b3e9da3ad1b170896a47d74ff92fc655bfc7f52d2e966bb2cae8434fb41",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/heldout_metrics.csv": "48b727166c6c22d9c83e8224fd6dc5d53f91b5c95029a88be4e7499d74d20e8c",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/heldout_predictions.csv": "2ad35b4e9cd6e0601786cc40370f1bf02bd14076838bdf1895b12a0a186903d7",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/illustrative_rollout.csv": "55d783f97541b036aa6c34f7740bb95dd35556b580f76cb31b057eba87cac8d5",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/matched_full_comparison.csv": "4186782d43803a84ab278344de984b86be322638a38652a4a314dc96f42b5079",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/visuals/baseline_comparison.png": "42774f70318d0e55a1f4491efe374d4f9ae66dec9566dbae2bf59cc4409fb3e9",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/visuals/edge_weight_heatmap.png": "72a6fa7e5960e93efc8fa54f3e8b697f7c6dd6e6ca7679b858f934908e2c96ac",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/visuals/heldout_hindcast.svg": "d43855bd4c159a8e92df22e3d517346350bf51f686990510a3b70e91a4a85e94",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_252654080220201/visuals/network.svg": "c9568c23ab9149dbe3c2d17da4fbc2eeb32d0be7f333b10742664ff7041b4bf2",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/DATA.md": "a9c409ea34f376980f633badf02b63ffd636b777db2f0a6e1e842c29b3c3ae22",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/FINDINGS.md": "1a89be66e1fd30a9e3f694493189fe9f283fd1fed02c9ab4077a59d5fb0f4086",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/edge_weights.csv": "3382e1edd561298deb4a4a9d04861e8b8cfb57c9388e91330e4db9905f12be13",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/fcm_model.json": "0a8ad63ba5ef3ea952ebb38b281f21886677f52104ef1d14d252b7bd2b55c49a",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/heldout_metrics.csv": "f04ba27019be56d018f6bbb5642c65d9fb8008d4469127f723cd08bea4b00b32",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/heldout_predictions.csv": "822a1ce89526e7fa8100538df7cad687ba9e8989524be9fe0ab3e4310b3fed0e",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/illustrative_rollout.csv": "3eef1b62059609ba8b9bace7552f0a06f235018d84f39ce54f01a494aff7cc3d",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/matched_full_comparison.csv": "e0539dd9e1ee0017b2e06397a26ceb0de888c0c064364e49e728fac5f361a523",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/visuals/baseline_comparison.png": "c2abdb9bd659c9f4f69d8b22277ace1113338718bb4249db95587c37953e30bd",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/visuals/edge_weight_heatmap.png": "b313a85c2bbefb8d802569b6982eae921f3b2acb85fd9ab4fb8d5b876b44ca25",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/visuals/heldout_hindcast.svg": "5114a9df9b6e4f27eb7b371637c458db44fc3f1ba9406dafbf8fc17247b1e2e2",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253256080205103/visuals/network.svg": "9942926bc63c6a1e07e78539280ea19be5e1a386ea47002a3ee6b9deca5a2bdb",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/DATA.md": "3864ccf95f4b3c8f03568a79eda2c1db6bd4dbdf008ff1cccf3ca54a917a1cc8",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/FINDINGS.md": "a8f152bacf48dccba80a3c5ea3aae07d3d036c952e06923cf4347104e4692aa7",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/edge_weights.csv": "6c377b79c1fcdf8873a72ff2df97fd7dcf02502ba624d8ac4e13f2d4872e1a8f",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/fcm_model.json": "eb060fc31c5e665afdc4319d6ee2fc62d930956a77fafd5296c3e2185f85f675",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/heldout_metrics.csv": "8088586b14d4818e6dfdc6e452c904780b964b5ce5c878582f5f68642ec31731",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/heldout_predictions.csv": "f8a28172380bcba9a51f935504380106347beb103f4cb33ad45dec29fbb36111",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/illustrative_rollout.csv": "232f9e562d4d507aa8317e085a19df9845a57b3dd70054b663249b7f4db5d2b0",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/matched_full_comparison.csv": "c3ee912cb6b1e97d9c64814585b7efd286e93e8cc9f4bceba1546a6d813ef2c9",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/visuals/baseline_comparison.png": "85041a55547764982aabe45ae40d405e68fb6d46cc69bdf1c64b01ff6a005575",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/visuals/edge_weight_heatmap.png": "001101dc79b17421ffa68933975f373e734d2c6940fe6ade93c2ecaf13d4bb9f",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/visuals/heldout_hindcast.svg": "1b46c7cff29c5ef5b175c491514bed3e6eaf2751b2fc62917fe19d9f6c996aae",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_253335080213501/visuals/network.svg": "4ae983c26af4b8c6ead09b7489a80327f8cdf669cc8875fd42b1190a68a570e6",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254157080213800/DATA.md": "f902b75f784b58d3d471d9f9446b7c80ffa314355634049c78a7e3f0ce352959",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254157080213800/STATUS.md": "bc0bca6eb11e9c188e79632f4451015d6ceafcafb6a59ffe267513518323da79",
+        "levels/subcategory/water_quality/salinity_and_conductance/station_performance.csv": "7e52aabba36500bde9e1076d9175927f16181158a27c1365fba11b51d6c8d914",
+        "levels/subcategory/water_quality/salinity_and_conductance/visuals/station_skill.png": "37dba8025620ce8a1e733d3aeb30fef5cfd4747543e2bd3bc92cfc91b3907070",
+        "levels/subcategory/water_quality/thermal_conditions/DATA.md": "a3ca62809376c2e2eff72da9496efcbd4b59f45875c031554e16856eedb9588c",
+        "levels/subcategory/water_quality/thermal_conditions/FINDINGS.md": "b61940989712fd97fe9d0ecad60ee6e10c2e24063ed7eba87c2d674cf2a39e87",
+        "levels/subcategory/water_quality/thermal_conditions/INDEX.md": "f61e950bfdebaa85d57ba942649ee05fb11fd59c710576b31a24c08bcb0da5f9",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_252653080273001/DATA.md": "f0f2d8877598831a2662feb38c1246c66d67f962974098905aeca8f94c7829fc",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_252653080273001/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_252654080220201/DATA.md": "a4f477d4fa871b6a03e0d938386c5640c1b81e721a1325b85800e18da43b12ba",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_252654080220201/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_253256080205103/DATA.md": "a9c409ea34f376980f633badf02b63ffd636b777db2f0a6e1e842c29b3c3ae22",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_253256080205103/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_253335080213501/DATA.md": "3864ccf95f4b3c8f03568a79eda2c1db6bd4dbdf008ff1cccf3ca54a917a1cc8",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_253335080213501/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_254157080213800/DATA.md": "f902b75f784b58d3d471d9f9446b7c80ffa314355634049c78a7e3f0ce352959",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_254157080213800/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+        "levels/subcategory/water_quality/thermal_conditions/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+        "manifest.json": "1eff73b5670067d08290f3ac78cf4eff1c8d100046259143da26e416b29a71be",
+        "matched_specialist_comparisons.csv": "da010e6d9d27dfb26195412acf8d10c54f25f04d17149af02478eab4870f477c",
+        "model_registry.csv": "db2daaa8c46d784f34a57a049f9cda7012d1c1f9e66cbc3f2b04ef3aeef12d70"
+      },
+      "path": "stages/central_south_biscayne_layers/attempt_01",
+      "status": "complete"
+    },
+    "integration": {
+      "attempt": 1,
+      "dependencies": {
+        "central_south_biscayne_atlas": {
+          "INDEX.md": "d5c6f7e67f4779accda70a5ed9016f7599247bd6dcc4b02d335a0b7123649c6f",
+          "atlas.html": "9bf3c1c64e505890ff6a2ed5345d335a294f3ee8b53266ccf47bb8a2176da890",
+          "expert_registry.csv": "3f944265a07fdd58d4ef21f064b840ac42990f0d1f7de1d9fd4b686eede2197e",
+          "manifest.json": "717e747dcee99ae08f186199b2ad986b0fc8b70b57c55570b8c9a6d36e7eed9f",
+          "mixture_weights.csv": "9ba0d6f18194224d935d2fa5bac93e73ca101d72cfc5a54459499d437e199648",
+          "paired_policy_evidence.csv": "5569b7d00e0c0cae1783a94d22df8c1453384e59e7a10b36cb46987e73178eeb",
+          "region_category_coverage.csv": "2e8415fc57fd9ca61210704fcf2c71567c2b9ba2ac4b08c37ce5bb94427d0322",
+          "residual_edges.csv": "50cf6590214124f1abc75ffbc035cdc1f328931f2e0ea406fc40977556f2ecfa",
+          "route_metrics.csv": "326cc3686d8ca0ac57a0a8e332c13453a3c2f62dfcc8edda7d4e163da8cd2184",
+          "route_replay.csv": "b1ff80f9d68746ca423a7031b25a1a4d2322faf27d8a39950f6b71506e5c7f70",
+          "station_edges.csv": "4aaa5cc9aacb41f7cbf49ad23cf9b0729b1ff7b9fd3f0ea89f81b281e6011663"
+        },
+        "north_biscayne_atlas": {
+          "INDEX.md": "ef97202b5a26bc831a169697620716ea4af1df6fa6c1007ec724f67f8191ade4",
+          "atlas.html": "2885a1e0d6d93bf9f46351286ba5b61fb8ce0da7561928f08764b470c812306c",
+          "expert_registry.csv": "ba35cc8d3fbd77fd7e067d538cf310c5b97b5f09539f945da6f1e051d839e3f9",
+          "manifest.json": "570325c3eb1afe62f4e3408b53dab0da4439f65c9f94b48b6c458a5c521e01d6",
+          "mixture_weights.csv": "9ba0d6f18194224d935d2fa5bac93e73ca101d72cfc5a54459499d437e199648",
+          "paired_policy_evidence.csv": "5569b7d00e0c0cae1783a94d22df8c1453384e59e7a10b36cb46987e73178eeb",
+          "region_category_coverage.csv": "a5deb432e078175325e45780dfd078a74ed2a737cbe638cc4069800b9751ccb7",
+          "residual_edges.csv": "50cf6590214124f1abc75ffbc035cdc1f328931f2e0ea406fc40977556f2ecfa",
+          "route_metrics.csv": "5b48441ebadf804b76143c779c1db16582d4f7e038eb938e645b5427509bcf50",
+          "route_replay.csv": "32cb9b5585d3309c4f74b9152f67c3a248304b7b51100f43b04eead8cef0ca0c",
+          "station_edges.csv": "f9306e9c5cd9baf9987a4bba488cac70149790172c56599c6e4ec16db0e3d6f5"
+        }
+      },
+      "files": {
+        "atlas.html": "aa825adfdee049c1aaf2e5fe0bb9e2a0269eceb9a27354f52f59774aa2c46f24",
+        "expert_registry.csv": "b5397bc8ec412411811558a201b8d31b45e708b956cdeff6c711e2c321141b54",
+        "manifest.json": "6e2861053e775a286de944fa1ee6dbd587589f4a9db96e9dd070bfc9af855e93",
+        "region_category_coverage.csv": "e37b7d92456a8ab4654cf1f96a5f31af771319291184da53ff9fb9342732a614",
+        "regional_policy_metrics.csv": "6fcd23260c3343a4fb870bbfc2725a1712924edb7e56c03b72f157b0bd8f3822"
+      },
+      "path": "stages/integration/attempt_01",
+      "status": "complete"
+    },
+    "inventory": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "parameter_periods.csv": "5c0eea5df2e7dabadbc76ef42ab945fc5c8936af3331032a721cc373cb374e96",
+        "stations.csv": "d8026fd6def49de808d34ddcd14e4cf788479e66b7ace8c784930011db677255"
+      },
+      "path": "stages/inventory/attempt_01",
+      "status": "complete"
+    },
+    "north_biscayne_atlas": {
+      "attempt": 1,
+      "dependencies": {
+        "north_biscayne_layers": {
+          "INDEX.md": "98608d40472b4f9aec618e520406029643648377d68e3297216a4d4b038c1de4",
+          "levels/category/ecology/DATA.md": "8b65d07ecbc7b0192b1d7c9beeb7bd57bcf8844e009191e628c3cfaf0112d375",
+          "levels/category/ecology/FINDINGS.md": "bc0b0d7527f851002ffa96b9c75b120af4be981df354968e96ba7d8f12e50c8b",
+          "levels/category/ecology/INDEX.md": "47c106a4de1a19a84c406664f6d493d02b0076b867994cd90c952cd891245372",
+          "levels/category/ecology/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+          "levels/category/hydrology/DATA.md": "1d98c9aef4413dc1f7e0ae729d489eb657475e27267dd033b1617d16ca158622",
+          "levels/category/hydrology/FINDINGS.md": "2a35d3758ebc6f4e66aad37f6d7e21c68c8a051cdfc05c99511840a37b3dc5b8",
+          "levels/category/hydrology/INDEX.md": "ec89d81b4ac2c1343e4a8f4e8e3d4f9321d79a365003890a2553ad9d2875b24c",
+          "levels/category/hydrology/m11_USGS_02286328/DATA.md": "2f320d857e0ee14395e69381bb5dcad232eec05e84796445b888fd57ec030f3f",
+          "levels/category/hydrology/m11_USGS_02286328/STATUS.md": "39940dc40372fa283b9491b6f620e5a47828a19b41caf3e52e2b62dda7b3e249",
+          "levels/category/hydrology/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+          "levels/category/oceanography/DATA.md": "9868dd4af552458e4a2132ab90f5c8042f32e03c0dac5de9e35b2fc784524900",
+          "levels/category/oceanography/FINDINGS.md": "b82caa285381791f72e607f4dffdc1b8e5828504e6ff64f7e55777de80cf5315",
+          "levels/category/oceanography/INDEX.md": "2a9148bfd3ef22646ee5f0de6596c8aa0b2d701221c68a6936fdd066fd051cd5",
+          "levels/category/oceanography/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+          "levels/category/socioeconomic/DATA.md": "ab16a1bf52ffd325da0c240b58dc258faf0bc41fcf2ac1ab763ef42370c9fcc6",
+          "levels/category/socioeconomic/FINDINGS.md": "a022f5c207ecdbfde95d807fa3c16a25c95603a19ba78e101b34971b46dc173c",
+          "levels/category/socioeconomic/INDEX.md": "2864cb2abcad356ecdc57d37b087902a7d34f89c91f8ad566435c84a48b258fe",
+          "levels/category/socioeconomic/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+          "levels/category/water_quality/DATA.md": "15d47a7ed867f1540a354b0779f92b6fe65b6007b9f5d3cbb8303afaa9fb2600",
+          "levels/category/water_quality/FINDINGS.md": "6ee205aea7a545c995d233b78721b1f3fab660c3cb29d47f531e8221f99bb2af",
+          "levels/category/water_quality/INDEX.md": "173aa045e5ee91f4ec780a0f70f25e16142268a042b44a0f88f003f318b57aa0",
+          "levels/category/water_quality/m11_USGS_02286328/DATA.md": "2f320d857e0ee14395e69381bb5dcad232eec05e84796445b888fd57ec030f3f",
+          "levels/category/water_quality/m11_USGS_02286328/FINDINGS.md": "1742f70322f279b03781bcac71eda597a932d8942b71d9a73f5cc81309e167c0",
+          "levels/category/water_quality/m11_USGS_02286328/edge_weights.csv": "8bcb23a33823f9ab1c0276baedf08c5cf9b56da212df166b5aa6bee9e2f22373",
+          "levels/category/water_quality/m11_USGS_02286328/fcm_model.json": "aae6cb14f02b14ae572acf8d87a3bcadd732bf96b45ddd9900e49544bddb2690",
+          "levels/category/water_quality/m11_USGS_02286328/heldout_metrics.csv": "c2b46e0b1f13e93187a18612bd39b242e9c435388f05a7abf479abaf3ab3d1de",
+          "levels/category/water_quality/m11_USGS_02286328/heldout_predictions.csv": "845e910ca7d32e964082edad7485096b5496c6adcadc6aff8af890efc6b76994",
+          "levels/category/water_quality/m11_USGS_02286328/illustrative_rollout.csv": "495ab6e6ac0f335d242e81fdb375e59ccfb1ae71c24fbad06e9f3c6d40a5a3c6",
+          "levels/category/water_quality/m11_USGS_02286328/matched_full_comparison.csv": "99e0912c3cf3b0b4e28b74052c08aebffdde0716861530797356231655d3a3f2",
+          "levels/category/water_quality/m11_USGS_02286328/visuals/baseline_comparison.png": "847dbc547e54351652ce3a43d5d90b8a52f846152720bb86c422734b52bad899",
+          "levels/category/water_quality/m11_USGS_02286328/visuals/edge_weight_heatmap.png": "b61d0bd5804ceff5190b2fb3b76d910fcd027ca0aa2127ca0170abe5f7914085",
+          "levels/category/water_quality/m11_USGS_02286328/visuals/heldout_hindcast.svg": "37fa79a64649ecb9edc545101b7c03404a0caf7a0d8e4ee567929ee1a83bbfff",
+          "levels/category/water_quality/m11_USGS_02286328/visuals/network.svg": "13bd8c9fccced3cbad732f4ec48be29579294a7eed30ea47ee662961a0d1cc67",
+          "levels/category/water_quality/m11_USGS_254838080155301/DATA.md": "54971b633dc86b31e4b80995c167a6d16b4ae428f5b86228de65eca0a3385422",
+          "levels/category/water_quality/m11_USGS_254838080155301/FINDINGS.md": "a6dc8c105ef3fa96ac1e256e11712eb7ce61fe0259c19bca84ac8f195ea79673",
+          "levels/category/water_quality/m11_USGS_254838080155301/edge_weights.csv": "d2056b676b4dbf33a37b5a297f70f5b7fcfea38b8244f3f3537d4295f986d39c",
+          "levels/category/water_quality/m11_USGS_254838080155301/fcm_model.json": "49f898bc2a1fa27cee9efc71e8d797654a8e8d1e36383351bd88b6cab5b42dcb",
+          "levels/category/water_quality/m11_USGS_254838080155301/heldout_metrics.csv": "aa5bebb37114ce92f2732ff4d663d52fd8de4c71b514ea7327c5dd512f5b7b06",
+          "levels/category/water_quality/m11_USGS_254838080155301/heldout_predictions.csv": "e6163c608ea5533f05f8f21833ba0880c2dfa8542291e6a84a6dffe402ac3ada",
+          "levels/category/water_quality/m11_USGS_254838080155301/illustrative_rollout.csv": "85bc42cd1e4429c4ccb057beb462abfe37c186bc4012ab923abb0947d56bfd0b",
+          "levels/category/water_quality/m11_USGS_254838080155301/matched_full_comparison.csv": "9c04859113c512276b8dca670017b01037a3fc142106f409a98b3fc585fb89be",
+          "levels/category/water_quality/m11_USGS_254838080155301/visuals/baseline_comparison.png": "a4a2324539a5318abb54cda6878bfd1d128a2c25b43a8bea645e571a64cde8ff",
+          "levels/category/water_quality/m11_USGS_254838080155301/visuals/edge_weight_heatmap.png": "b81751b43979b95b02e7fd95fe072084c0d49394b84a6d496068221e75b21940",
+          "levels/category/water_quality/m11_USGS_254838080155301/visuals/heldout_hindcast.svg": "d6d93880514fbbbe8e9406e2e6b4aec7f320435ba46979aff33753cd7cc52f01",
+          "levels/category/water_quality/m11_USGS_254838080155301/visuals/network.svg": "a54ef1f2f8defc5fad47a9e4ee6a517174e4214d996c0a13be933c0e277b0018",
+          "levels/category/water_quality/m11_USGS_255242080110901/DATA.md": "17b1d14c0013ef88f14820b1024e2e331842874cb7b2689c02bed770af0e5d84",
+          "levels/category/water_quality/m11_USGS_255242080110901/FINDINGS.md": "02057c591a860824f073fc94238a527d8ef015aa50b82491700e0b9c045242e4",
+          "levels/category/water_quality/m11_USGS_255242080110901/edge_weights.csv": "f6fc63ae44413a06a1c82e2f4eb283abd005f234ec39eaa475fd5b1822ddd23b",
+          "levels/category/water_quality/m11_USGS_255242080110901/fcm_model.json": "4950ee1d73c7c1d4c9dd2fa20b719ba271d902f059c2037ff24c467c3c01eee0",
+          "levels/category/water_quality/m11_USGS_255242080110901/heldout_metrics.csv": "d9037a670e138f0b3fa562c309c153546604a6b853e63aa6971cbbdec33151ef",
+          "levels/category/water_quality/m11_USGS_255242080110901/heldout_predictions.csv": "4b63b6d2ab16d1dde598e88cb844f70d89e789a382fe2a7db786284640e031fa",
+          "levels/category/water_quality/m11_USGS_255242080110901/illustrative_rollout.csv": "27c0a00f7557230c02fdf38f7ac28bd23d1da2ea7dcb93e5a1c2630bb2c6028a",
+          "levels/category/water_quality/m11_USGS_255242080110901/matched_full_comparison.csv": "090376b6386d4f4d838967acb459ab69e28eb7cc147e92a1226bcc4d0cd69f25",
+          "levels/category/water_quality/m11_USGS_255242080110901/visuals/baseline_comparison.png": "0db539f4754149894a66017f7844f98128fab9d4a0c6a6ec963a87b0ced95ef1",
+          "levels/category/water_quality/m11_USGS_255242080110901/visuals/edge_weight_heatmap.png": "56541b1bc9597f164c7871193113a68ec175ef3ff309927d20dc16b121351abf",
+          "levels/category/water_quality/m11_USGS_255242080110901/visuals/heldout_hindcast.svg": "0d6a41c03a64e780462b6f2927156bf89b9182bd7d14f1cb14239c030d917cfe",
+          "levels/category/water_quality/m11_USGS_255242080110901/visuals/network.svg": "7f8d70bebf40f79682bc0a3047b6a37eea680bc7dee94d4d02027a1a531abe21",
+          "levels/category/water_quality/m11_USGS_255358080114102/DATA.md": "3d1faf678bdc01bb8f3176ed8861117efb2e4c93bd09fe339dd5c03ca15c07f2",
+          "levels/category/water_quality/m11_USGS_255358080114102/FINDINGS.md": "da10e5c1464f6a70830fb976a80cd8f8355a4a1f2d2da4ad66b38f9b1f59b6d0",
+          "levels/category/water_quality/m11_USGS_255358080114102/edge_weights.csv": "42a646dc26a833860f280577827c02b6cc1afe0eb5f0663ae3112064830d0a4f",
+          "levels/category/water_quality/m11_USGS_255358080114102/fcm_model.json": "7e5e05bb5f467a431bc6fee85545471f1911b049fafa1f345ed41684abd863f3",
+          "levels/category/water_quality/m11_USGS_255358080114102/heldout_metrics.csv": "9b2eb1a130d8ebb493f0f5fd2f31d49b15d94fcfbe8f892a77d614f3011d143d",
+          "levels/category/water_quality/m11_USGS_255358080114102/heldout_predictions.csv": "05a1a69a9badecf3146ba80ca6b368c9e38358883d6dbadef192017b15f23007",
+          "levels/category/water_quality/m11_USGS_255358080114102/illustrative_rollout.csv": "091fa3f434135bdacd4070019c02d39513b5e49cc035e44bafd78cce1dc616c2",
+          "levels/category/water_quality/m11_USGS_255358080114102/matched_full_comparison.csv": "bd391a181194d6849cb409c5ca393a4928b6d0cd3437b133cbc16d2868f9b281",
+          "levels/category/water_quality/m11_USGS_255358080114102/visuals/baseline_comparison.png": "522f80a512000ffb0bd7b56e9435592aa9773681614402e73d9cae01c7ca4f92",
+          "levels/category/water_quality/m11_USGS_255358080114102/visuals/edge_weight_heatmap.png": "b42a871b60e75162905e42c4ce9f9323604731d37b8fe681d8406bd18af906e4",
+          "levels/category/water_quality/m11_USGS_255358080114102/visuals/heldout_hindcast.svg": "520fdec13cca453f4fb8d14a0a2f7a398c50672558e68cde316cd7d4279d6545",
+          "levels/category/water_quality/m11_USGS_255358080114102/visuals/network.svg": "d2c40d73e82ede5702a1f142a86b54a6f8df5b2e9aa1cbb92db56696d4470a7e",
+          "levels/category/water_quality/station_performance.csv": "5b4957955c527e15344cea783921c3da2a92a7be55d9c3fd29d3bb836d5a01ff",
+          "levels/category/water_quality/visuals/station_skill.png": "6983d889c32f4550e2519b99fc1830131ba2bf1c0ceee2ede80e68cef77a12bd",
+          "levels/dataset/INDEX.md": "4731cd3bd3994f9921e889a07dfb47f88999995fd1973a9f7304d31631beb5f5",
+          "levels/dataset/m11_USGS_02286328/DATA.md": "2f320d857e0ee14395e69381bb5dcad232eec05e84796445b888fd57ec030f3f",
+          "levels/dataset/m11_USGS_02286328/FINDINGS.md": "74fa5ff11ae5a847a018aab6492dbaf7b277561248b26fa842f41a602aa0060f",
+          "levels/dataset/m11_USGS_02286328/edge_weights.csv": "4886e36671e01a65f361be7daca4151fa8dbe811425fa8a2686da2d4e1592818",
+          "levels/dataset/m11_USGS_02286328/fcm_model.json": "0566a5294bfe2936750d35bd6a1cfc3a96858d168c4937a891edc11e07093784",
+          "levels/dataset/m11_USGS_02286328/heldout_metrics.csv": "266297bfb06c289daf7af6a92001e00f389c3542227936697b823187f16a9efa",
+          "levels/dataset/m11_USGS_02286328/heldout_predictions.csv": "4610ce1d2a9160de232579d12659565bd8a55dbd81108f0cf7db82bf5e537bc8",
+          "levels/dataset/m11_USGS_02286328/illustrative_rollout.csv": "b9a50b5764946793d7e86ce8c55390cfd7cf74444611a0673afccf797b68985f",
+          "levels/dataset/m11_USGS_02286328/visuals/baseline_comparison.png": "147c50ee856cbe9a9db4ec4d2432551ddbb7dd38b9e70d23a7872f0d4a765a9c",
+          "levels/dataset/m11_USGS_02286328/visuals/edge_weight_heatmap.png": "7019af60ee0f377c81d13de3a3a251aaf12520a9436d617566b2ac53a7bd3f10",
+          "levels/dataset/m11_USGS_02286328/visuals/heldout_hindcast.svg": "8d5d361277e5b6ce50cf4759cf0d4d8eb6bca1e77808e4362c6f0bd871a16443",
+          "levels/dataset/m11_USGS_02286328/visuals/network.svg": "d0e679980037f77647e47e5e84e2ea26d9bf34a252663e4a87ed9893eeba5e33",
+          "levels/dataset/m11_USGS_254838080155301/DATA.md": "54971b633dc86b31e4b80995c167a6d16b4ae428f5b86228de65eca0a3385422",
+          "levels/dataset/m11_USGS_254838080155301/FINDINGS.md": "ef130c65d2d1f86455488d714a7756adafc1c578b393f3043b929f46eeee1166",
+          "levels/dataset/m11_USGS_254838080155301/edge_weights.csv": "d2056b676b4dbf33a37b5a297f70f5b7fcfea38b8244f3f3537d4295f986d39c",
+          "levels/dataset/m11_USGS_254838080155301/fcm_model.json": "49f898bc2a1fa27cee9efc71e8d797654a8e8d1e36383351bd88b6cab5b42dcb",
+          "levels/dataset/m11_USGS_254838080155301/heldout_metrics.csv": "aa5bebb37114ce92f2732ff4d663d52fd8de4c71b514ea7327c5dd512f5b7b06",
+          "levels/dataset/m11_USGS_254838080155301/heldout_predictions.csv": "e6163c608ea5533f05f8f21833ba0880c2dfa8542291e6a84a6dffe402ac3ada",
+          "levels/dataset/m11_USGS_254838080155301/illustrative_rollout.csv": "85bc42cd1e4429c4ccb057beb462abfe37c186bc4012ab923abb0947d56bfd0b",
+          "levels/dataset/m11_USGS_254838080155301/visuals/baseline_comparison.png": "a4a2324539a5318abb54cda6878bfd1d128a2c25b43a8bea645e571a64cde8ff",
+          "levels/dataset/m11_USGS_254838080155301/visuals/edge_weight_heatmap.png": "b81751b43979b95b02e7fd95fe072084c0d49394b84a6d496068221e75b21940",
+          "levels/dataset/m11_USGS_254838080155301/visuals/heldout_hindcast.svg": "d6d93880514fbbbe8e9406e2e6b4aec7f320435ba46979aff33753cd7cc52f01",
+          "levels/dataset/m11_USGS_254838080155301/visuals/network.svg": "36af77aecaa4a89c8dc1e907a92bcff5dea8a285e32a432e8c2898b0a5ed98b8",
+          "levels/dataset/m11_USGS_254929080170101/DATA.md": "5304cf03cf4b4e105855e988be047ce42e6a65cc18bc406fc90699adbdaad986",
+          "levels/dataset/m11_USGS_254929080170101/STATUS.md": "0d14087dacc61b946b99b23f04352651eb558ecf6b1940af353ef85a565389cd",
+          "levels/dataset/m11_USGS_255242080110901/DATA.md": "17b1d14c0013ef88f14820b1024e2e331842874cb7b2689c02bed770af0e5d84",
+          "levels/dataset/m11_USGS_255242080110901/FINDINGS.md": "8cdd32ffb5608c532a50e774b0ec745c40590688b53a4b1fb4e28983ed1c8a84",
+          "levels/dataset/m11_USGS_255242080110901/edge_weights.csv": "f6fc63ae44413a06a1c82e2f4eb283abd005f234ec39eaa475fd5b1822ddd23b",
+          "levels/dataset/m11_USGS_255242080110901/fcm_model.json": "4950ee1d73c7c1d4c9dd2fa20b719ba271d902f059c2037ff24c467c3c01eee0",
+          "levels/dataset/m11_USGS_255242080110901/heldout_metrics.csv": "d9037a670e138f0b3fa562c309c153546604a6b853e63aa6971cbbdec33151ef",
+          "levels/dataset/m11_USGS_255242080110901/heldout_predictions.csv": "4b63b6d2ab16d1dde598e88cb844f70d89e789a382fe2a7db786284640e031fa",
+          "levels/dataset/m11_USGS_255242080110901/illustrative_rollout.csv": "27c0a00f7557230c02fdf38f7ac28bd23d1da2ea7dcb93e5a1c2630bb2c6028a",
+          "levels/dataset/m11_USGS_255242080110901/visuals/baseline_comparison.png": "0db539f4754149894a66017f7844f98128fab9d4a0c6a6ec963a87b0ced95ef1",
+          "levels/dataset/m11_USGS_255242080110901/visuals/edge_weight_heatmap.png": "56541b1bc9597f164c7871193113a68ec175ef3ff309927d20dc16b121351abf",
+          "levels/dataset/m11_USGS_255242080110901/visuals/heldout_hindcast.svg": "0d6a41c03a64e780462b6f2927156bf89b9182bd7d14f1cb14239c030d917cfe",
+          "levels/dataset/m11_USGS_255242080110901/visuals/network.svg": "4d66692734ec33543e8034d8034e42d4f4a21f7678fae75989297320abe9e253",
+          "levels/dataset/m11_USGS_255358080114102/DATA.md": "3d1faf678bdc01bb8f3176ed8861117efb2e4c93bd09fe339dd5c03ca15c07f2",
+          "levels/dataset/m11_USGS_255358080114102/FINDINGS.md": "cd49d759f6013ccd1d66c1b7ce72388c6637e10659dd88a35f92b35e33b8b4b5",
+          "levels/dataset/m11_USGS_255358080114102/edge_weights.csv": "42a646dc26a833860f280577827c02b6cc1afe0eb5f0663ae3112064830d0a4f",
+          "levels/dataset/m11_USGS_255358080114102/fcm_model.json": "7e5e05bb5f467a431bc6fee85545471f1911b049fafa1f345ed41684abd863f3",
+          "levels/dataset/m11_USGS_255358080114102/heldout_metrics.csv": "9b2eb1a130d8ebb493f0f5fd2f31d49b15d94fcfbe8f892a77d614f3011d143d",
+          "levels/dataset/m11_USGS_255358080114102/heldout_predictions.csv": "05a1a69a9badecf3146ba80ca6b368c9e38358883d6dbadef192017b15f23007",
+          "levels/dataset/m11_USGS_255358080114102/illustrative_rollout.csv": "091fa3f434135bdacd4070019c02d39513b5e49cc035e44bafd78cce1dc616c2",
+          "levels/dataset/m11_USGS_255358080114102/visuals/baseline_comparison.png": "522f80a512000ffb0bd7b56e9435592aa9773681614402e73d9cae01c7ca4f92",
+          "levels/dataset/m11_USGS_255358080114102/visuals/edge_weight_heatmap.png": "b42a871b60e75162905e42c4ce9f9323604731d37b8fe681d8406bd18af906e4",
+          "levels/dataset/m11_USGS_255358080114102/visuals/heldout_hindcast.svg": "520fdec13cca453f4fb8d14a0a2f7a398c50672558e68cde316cd7d4279d6545",
+          "levels/dataset/m11_USGS_255358080114102/visuals/network.svg": "6bc95c534444f6c91ce8139752f9c9127d1bdf48236a34787f3bbd350532e7e5",
+          "levels/overall/DATA.md": "d7064480fe2e8f294417aa641f29d01e2c25281798e2fac146373d1ca4fd3ddd",
+          "levels/overall/FINDINGS.md": "51b21d9b25f5fa7aaae6041f125d7431063e529cf788ba283e60338f187ef6ec",
+          "levels/overall/STATUS.md": "04ae086468c2f7dbac1962bde8da9a65e8575f9a196df0f4e19c1ffd7255b7d4",
+          "levels/overall/concept_coverage.csv": "a3c6d4b8d16db2d35898eb15799329fc179093146b085566ae1a3c18d66b1fa5",
+          "levels/overall/regional_expert_status.csv": "f51c901113a18bb684a1271fa37d5ee6b6074594d9a61a70ebd468c51ce87ec8",
+          "levels/overall/visuals/concept_coverage.png": "b2502a841482dda22d31c020ae333ef6a7f7bb68c71699e4e00c0746501b6e9f",
+          "levels/overall/visuals/training_status.png": "b97d3e3df36326ca4c2d01c484253a314dd70c15fa565dfba9461d4a3ee21782",
+          "levels/subcategory/hydrology/surface_flow/DATA.md": "42f2abff896ca79fb8a93340a5705401e7153bce2483469651438be25bf78142",
+          "levels/subcategory/hydrology/surface_flow/FINDINGS.md": "8f0282c962a3bae7cd6824849e5d2e423689825e5e641d042c330171db3c6737",
+          "levels/subcategory/hydrology/surface_flow/INDEX.md": "6134e2638ee86debecda7e5f3ec00104392efea3f0fd94026ed4aeec42872d23",
+          "levels/subcategory/hydrology/surface_flow/m11_USGS_02286328/DATA.md": "2f320d857e0ee14395e69381bb5dcad232eec05e84796445b888fd57ec030f3f",
+          "levels/subcategory/hydrology/surface_flow/m11_USGS_02286328/STATUS.md": "7d446da0227e0990b01cefa6d35f940bd4d856868021904eab33327246884a20",
+          "levels/subcategory/hydrology/surface_flow/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+          "levels/subcategory/water_quality/salinity_and_conductance/DATA.md": "f229079f7e0998ee814fc3e044fe727e95c144b097779e1d5fb904b76f78e218",
+          "levels/subcategory/water_quality/salinity_and_conductance/FINDINGS.md": "f902fa2dcddb25ccbeb3d8b219b2bc2d88a401a50f7f62f8f5d9d669367ae357",
+          "levels/subcategory/water_quality/salinity_and_conductance/INDEX.md": "e61407a973ebac83e3382b77b04487a7881a905aeb9d7475b55801228d5a685b",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/DATA.md": "2f320d857e0ee14395e69381bb5dcad232eec05e84796445b888fd57ec030f3f",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/FINDINGS.md": "78e3875e71555b49aaa50950ad4350980a3ffde65222505d9b172126285d3a33",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/edge_weights.csv": "5fcbefbaa22f01862c594be330ff6285d60ac7dc68d01ef5dd77f6f088d1bbe4",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/fcm_model.json": "4883627ca229592105e7fce881e9c2427f993f679a9210ae0ff39517c38b5a03",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/heldout_metrics.csv": "609e4d7dbb931bc6698de5c08e86c8df1aedceb99bf434c6aec6ece0b84dfa5a",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/heldout_predictions.csv": "6dff65ed775c8aa02ddd465e838406012b22230b067754e3c9dee06b4114a2bb",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/illustrative_rollout.csv": "c0a0ebe082707360bbf45082ae947dcf6608e777a0acaee412b2f50208e7b35e",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/matched_full_comparison.csv": "6003cbd4c8e2f79cb1db14d97fc0ee391d9f3ccd776baac0ce7a1c2c5357d7b2",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/visuals/baseline_comparison.png": "f5f9052bbaad92aa9e6e73df92e182532a63d7f7b6b560b4ed3cdc7eb8c902e0",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/visuals/edge_weight_heatmap.png": "ef249dfe75e35708f976563aba6d4c9cbfdf82568b819ca26c5e1aed06004233",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/visuals/heldout_hindcast.svg": "b222bd6be92607637b6ffbe48d91bfcd026859a44a89519448c391cc480ca573",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/visuals/network.svg": "3026b32108677dec18acf8cb6581bd56741c961c73762b9b85fb40862de350a2",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/DATA.md": "54971b633dc86b31e4b80995c167a6d16b4ae428f5b86228de65eca0a3385422",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/FINDINGS.md": "f2fe6448dd1808ad989c9ff5caa15078b0c1bd51d10d5f83cc5a8483c7355c4f",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/edge_weights.csv": "340c016de1cae341009b6ef131454d95cda5f163ef589386f9f86c683e25c9f3",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/fcm_model.json": "3d091a93cf6985d678af0d9c78b0b247cd6e1cf9ac8fad2d01c9258a4d42f4d9",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/heldout_metrics.csv": "2764889a1d0b6cae1183a97ba80e99dd5765104e316114280fda9c8d4880d214",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/heldout_predictions.csv": "57a2bbf8d4e12cf9d9fdfb695417c8a82f9988981d8f06397c934acb816bd882",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/illustrative_rollout.csv": "47c5962acd9ad5f5f06d1b7a2703a913621814c039c937591a4a7a60303ed790",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/matched_full_comparison.csv": "4e192f3b8a66e5a8a7b3e78ff06dc2379be60826aa71eecf593df0b13250a734",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/visuals/baseline_comparison.png": "4fbcd65ede5b871151fbdd7f9f88631c3e1b91b85919d5a116044fc91146f8f8",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/visuals/edge_weight_heatmap.png": "0069a840b4ebf3cfb0b13d053c9fd2415802f137fcd2f18b9efb91225593c714",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/visuals/heldout_hindcast.svg": "c24d3b87a374152a40744ca54363f43c4eaef5a2fe6c5d69432a50e4c4cbd63a",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/visuals/network.svg": "1293deafa1f200bdf8f209807abd635cb76745efffe76b2c166ade3a303c162f",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/DATA.md": "17b1d14c0013ef88f14820b1024e2e331842874cb7b2689c02bed770af0e5d84",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/FINDINGS.md": "38d6a3a2f5ff0757d94d6e1a83e50e808c925b84a2ab67eae9b7c295d0926a55",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/edge_weights.csv": "576ad22ad425120a45465d1744e46273bbb38229ee79f504dbd5e0c5a24fadf1",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/fcm_model.json": "b8bd84b387ff20da15e60fd331e135feeb03b90eba04b8b0a0eef464605e0f5f",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/heldout_metrics.csv": "a5c6ad44edc9ee1ce7e498c88d903d1fab540eb9f07a062957292c9e8227b877",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/heldout_predictions.csv": "bf97c0a9a586768593696e508b26b5624a866f326ebdd7163521fa5e42c6e154",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/illustrative_rollout.csv": "e53c37c9a482e8c3b213ea6ec1b88891f49f38cc428e73c7d1ccfa81ea43db92",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/matched_full_comparison.csv": "b0696050a8f87120f19b983a765a5ad3a0d795fe71474476a403ea84ab915321",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/visuals/baseline_comparison.png": "8576b0fe74919d8d3a192bfe62d32e1c8fe6aaacbfd67d5125dd97254df859e1",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/visuals/edge_weight_heatmap.png": "9572ce637fe0af681155af9951232b6e7ac6c6090a7407597574908940b13357",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/visuals/heldout_hindcast.svg": "d64bc351c51fcaeab6dde9b52fbe9fb37b6b49f30528a94677582f0ce6956d75",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/visuals/network.svg": "fe05e05016dc3c8c9df2766fe8a564baadb458acca944f284e95a5f8975e86c5",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/DATA.md": "3d1faf678bdc01bb8f3176ed8861117efb2e4c93bd09fe339dd5c03ca15c07f2",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/FINDINGS.md": "90558ad65c94dc8ed9928d2f7660862f82fe1929f77042cabdbf9318be168b81",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/edge_weights.csv": "e6a2b9283d57d0866ffb1e957fd6b1f26b4c764dd95af0d9f91f7492f5b33eb1",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/fcm_model.json": "ad5b1609219bb88b34db124c6c3f7c3225b56aec90c0e7769c4844508475cf69",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/heldout_metrics.csv": "c7f99a773633328bffbebd09ee0b9b91803f13baa480b5d582203b0c66ff93b0",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/heldout_predictions.csv": "8492eff5a3d87828afca3ab95603cff6deca13fb25e741a95474f8fce2f81937",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/illustrative_rollout.csv": "6a26017cfd619d7debf2950165ce86926598f30b2c666b21eb163263d69cbdcc",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/matched_full_comparison.csv": "7457992b758584e0089600fa4f5d7f0a4a94a73326fa2c2df5dcb37063cd08dc",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/visuals/baseline_comparison.png": "d2954725b80990d4d9806f3d6d08c62f25b4bb198a7396f952b523fad07157ef",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/visuals/edge_weight_heatmap.png": "e57592806020a5887a34e2d02cc60ff56f7fe2d6fa50b39488e11af916b868b8",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/visuals/heldout_hindcast.svg": "e52cd9ca54f1eca85f7a1a4828ca4c2315b912f5dc96ed617d6744c4479378fd",
+          "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/visuals/network.svg": "3c7815911ad03d70f037818f97b1cf0cd96227ce6118bb93b8cb5b13d7959464",
+          "levels/subcategory/water_quality/salinity_and_conductance/station_performance.csv": "22aa6cc2a092063ce1c830258998cbe646d21449a8192d7d48882fa8fb777b9e",
+          "levels/subcategory/water_quality/salinity_and_conductance/visuals/station_skill.png": "5f399ff21db55369d1dd32af3ec395e0655f6c73caa5a2487e07ffe8e1f13aba",
+          "levels/subcategory/water_quality/thermal_conditions/DATA.md": "693d81a0601e2691e4fc0a34c961dddddf21747ebe6a9c7a962d989e058e733b",
+          "levels/subcategory/water_quality/thermal_conditions/FINDINGS.md": "b61940989712fd97fe9d0ecad60ee6e10c2e24063ed7eba87c2d674cf2a39e87",
+          "levels/subcategory/water_quality/thermal_conditions/INDEX.md": "0885ad9079d6da45e52232589edff5884f2b8057c42c62bc03bd536b505380a5",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_02286328/DATA.md": "2f320d857e0ee14395e69381bb5dcad232eec05e84796445b888fd57ec030f3f",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_02286328/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_254838080155301/DATA.md": "54971b633dc86b31e4b80995c167a6d16b4ae428f5b86228de65eca0a3385422",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_254838080155301/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_255242080110901/DATA.md": "17b1d14c0013ef88f14820b1024e2e331842874cb7b2689c02bed770af0e5d84",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_255242080110901/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_255358080114102/DATA.md": "3d1faf678bdc01bb8f3176ed8861117efb2e4c93bd09fe339dd5c03ca15c07f2",
+          "levels/subcategory/water_quality/thermal_conditions/m11_USGS_255358080114102/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+          "levels/subcategory/water_quality/thermal_conditions/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+          "manifest.json": "16ff26a7cbd1a3b23dafcde32ca9f9400d9bd42a619dcc679c03dc8e135f8f6a",
+          "matched_specialist_comparisons.csv": "d5dbcda7e1d43dfb4c308de8b0e320fc65d635ff4b7a8efa5c51e2abff3478e4",
+          "model_registry.csv": "6e984a22b8a36ca3480e422c72f1258f1f40d79064a94969649a340f364c3a26"
+        }
+      },
+      "files": {
+        "INDEX.md": "ef97202b5a26bc831a169697620716ea4af1df6fa6c1007ec724f67f8191ade4",
+        "atlas.html": "2885a1e0d6d93bf9f46351286ba5b61fb8ce0da7561928f08764b470c812306c",
+        "expert_registry.csv": "ba35cc8d3fbd77fd7e067d538cf310c5b97b5f09539f945da6f1e051d839e3f9",
+        "manifest.json": "570325c3eb1afe62f4e3408b53dab0da4439f65c9f94b48b6c458a5c521e01d6",
+        "mixture_weights.csv": "9ba0d6f18194224d935d2fa5bac93e73ca101d72cfc5a54459499d437e199648",
+        "paired_policy_evidence.csv": "5569b7d00e0c0cae1783a94d22df8c1453384e59e7a10b36cb46987e73178eeb",
+        "region_category_coverage.csv": "a5deb432e078175325e45780dfd078a74ed2a737cbe638cc4069800b9751ccb7",
+        "residual_edges.csv": "50cf6590214124f1abc75ffbc035cdc1f328931f2e0ea406fc40977556f2ecfa",
+        "route_metrics.csv": "5b48441ebadf804b76143c779c1db16582d4f7e038eb938e645b5427509bcf50",
+        "route_replay.csv": "32cb9b5585d3309c4f74b9152f67c3a248304b7b51100f43b04eead8cef0ca0c",
+        "station_edges.csv": "f9306e9c5cd9baf9987a4bba488cac70149790172c56599c6e4ec16db0e3d6f5"
+      },
+      "path": "stages/north_biscayne_atlas/attempt_01",
+      "status": "complete"
+    },
+    "north_biscayne_cohort": {
+      "attempt": 1,
+      "dependencies": {
+        "USGS_02286328_daily": {
+          "m11_USGS_02286328.csv": "74821d6142cb6e64385cd611854640556efd075533199108b7b9b53172f19e5f",
+          "panel_readiness.csv": "4b0cf1abf70d811a4441e40f5a873e6523101755aa955792e48b58c03a1b98fa",
+          "panels_manifest.json": "11e3177aaf924f5b6049dcd8ed6c2bcdf057fe30463304d652df069da99de899"
+        },
+        "USGS_254838080155301_daily": {
+          "m11_USGS_254838080155301.csv": "f5d73b7a158569d7912a805d5cc1f69f3ca89a367b9a5bd943cc10a3aaf86d8a",
+          "panel_readiness.csv": "c318a4820d0466fe43d9e6b961dedf7d96aa2fb05f05f2b062e683efaf344d4d",
+          "panels_manifest.json": "8e1b3d74eec1836b347066b70ee7f6e0bebb94c9f7f18d489af5982a31e7e2d9"
+        },
+        "USGS_254929080170101_daily": {
+          "m11_USGS_254929080170101.csv": "38b941e59a2aa5b267ff458cba59f5979f39835508f82d2904105a315aa8275c",
+          "panel_readiness.csv": "edf4140d62b93f733fbc294c181692a78f49d02aa94101125e2c8276a28e40ba",
+          "panels_manifest.json": "f0f71b73185c8fa5f7ac4cdabf7b70a50cb938c9b322b7b68e9ba74eb12b9201"
+        },
+        "USGS_255242080110901_daily": {
+          "m11_USGS_255242080110901.csv": "6e542e3ad66ffbf279647fec715f56c18827dd82a47b0cb5a6a67fa32ea827d4",
+          "panel_readiness.csv": "3e7a63a6f38b2217543586d389f13e208ae5fec49145cf61c6895c0a42a253c5",
+          "panels_manifest.json": "3b13085621760721237a455b9fe7a474b41f0f17d0cc0da08173741a1b302c48"
+        },
+        "USGS_255358080114102_daily": {
+          "m11_USGS_255358080114102.csv": "ece556955445ef05586bbbbc605b69fe06b2955a7260db45089a2738d87c1099",
+          "panel_readiness.csv": "36ed97083ecfa90025069b2530024655a160c21af82abdff2437456608aff3d4",
+          "panels_manifest.json": "86918764b742aa208ba6dd8e1a26ab3d0e75caa45229163f0258b390bd1e496e"
+        }
+      },
+      "files": {
+        "INDEX.md": "b1d9297b5e5ddeb3c9e05849598d22e5060bc2c7c4e4c9f3be0e6625a88effa9",
+        "manifest.json": "578e4c2baa8969352adf21f9cd7ccce66c6ded0c6bcc39de86102d5dda734590",
+        "pair_alignment.csv": "a7b8b75c7f3c7ed98221468c1d72ec548c048e3e42ed1a3dc94ab1292946402e",
+        "site_split_counts.csv": "1296142dd3020fbab5f4311d7957282cd7738c81db7b6840dc5d09c27cf14723",
+        "spatial_fold_plan.csv": "171588f279f2d1fc0fb9c2de5500ee6746ba1b6e5eb50ad6fa623247a4e16688",
+        "station_cohort.csv": "612bb71e726aaf46b5f7a8a5d3e8e9b123dc53dc4a2d4b4278928df6b527eafa"
+      },
+      "path": "stages/north_biscayne_cohort/attempt_01",
+      "status": "complete"
+    },
+    "north_biscayne_layers": {
+      "attempt": 1,
+      "dependencies": {
+        "north_biscayne_cohort": {
+          "INDEX.md": "b1d9297b5e5ddeb3c9e05849598d22e5060bc2c7c4e4c9f3be0e6625a88effa9",
+          "manifest.json": "578e4c2baa8969352adf21f9cd7ccce66c6ded0c6bcc39de86102d5dda734590",
+          "pair_alignment.csv": "a7b8b75c7f3c7ed98221468c1d72ec548c048e3e42ed1a3dc94ab1292946402e",
+          "site_split_counts.csv": "1296142dd3020fbab5f4311d7957282cd7738c81db7b6840dc5d09c27cf14723",
+          "spatial_fold_plan.csv": "171588f279f2d1fc0fb9c2de5500ee6746ba1b6e5eb50ad6fa623247a4e16688",
+          "station_cohort.csv": "612bb71e726aaf46b5f7a8a5d3e8e9b123dc53dc4a2d4b4278928df6b527eafa"
+        }
+      },
+      "files": {
+        "INDEX.md": "98608d40472b4f9aec618e520406029643648377d68e3297216a4d4b038c1de4",
+        "levels/category/ecology/DATA.md": "8b65d07ecbc7b0192b1d7c9beeb7bd57bcf8844e009191e628c3cfaf0112d375",
+        "levels/category/ecology/FINDINGS.md": "bc0b0d7527f851002ffa96b9c75b120af4be981df354968e96ba7d8f12e50c8b",
+        "levels/category/ecology/INDEX.md": "47c106a4de1a19a84c406664f6d493d02b0076b867994cd90c952cd891245372",
+        "levels/category/ecology/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+        "levels/category/hydrology/DATA.md": "1d98c9aef4413dc1f7e0ae729d489eb657475e27267dd033b1617d16ca158622",
+        "levels/category/hydrology/FINDINGS.md": "2a35d3758ebc6f4e66aad37f6d7e21c68c8a051cdfc05c99511840a37b3dc5b8",
+        "levels/category/hydrology/INDEX.md": "ec89d81b4ac2c1343e4a8f4e8e3d4f9321d79a365003890a2553ad9d2875b24c",
+        "levels/category/hydrology/m11_USGS_02286328/DATA.md": "2f320d857e0ee14395e69381bb5dcad232eec05e84796445b888fd57ec030f3f",
+        "levels/category/hydrology/m11_USGS_02286328/STATUS.md": "39940dc40372fa283b9491b6f620e5a47828a19b41caf3e52e2b62dda7b3e249",
+        "levels/category/hydrology/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+        "levels/category/oceanography/DATA.md": "9868dd4af552458e4a2132ab90f5c8042f32e03c0dac5de9e35b2fc784524900",
+        "levels/category/oceanography/FINDINGS.md": "b82caa285381791f72e607f4dffdc1b8e5828504e6ff64f7e55777de80cf5315",
+        "levels/category/oceanography/INDEX.md": "2a9148bfd3ef22646ee5f0de6596c8aa0b2d701221c68a6936fdd066fd051cd5",
+        "levels/category/oceanography/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+        "levels/category/socioeconomic/DATA.md": "ab16a1bf52ffd325da0c240b58dc258faf0bc41fcf2ac1ab763ef42370c9fcc6",
+        "levels/category/socioeconomic/FINDINGS.md": "a022f5c207ecdbfde95d807fa3c16a25c95603a19ba78e101b34971b46dc173c",
+        "levels/category/socioeconomic/INDEX.md": "2864cb2abcad356ecdc57d37b087902a7d34f89c91f8ad566435c84a48b258fe",
+        "levels/category/socioeconomic/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+        "levels/category/water_quality/DATA.md": "15d47a7ed867f1540a354b0779f92b6fe65b6007b9f5d3cbb8303afaa9fb2600",
+        "levels/category/water_quality/FINDINGS.md": "6ee205aea7a545c995d233b78721b1f3fab660c3cb29d47f531e8221f99bb2af",
+        "levels/category/water_quality/INDEX.md": "173aa045e5ee91f4ec780a0f70f25e16142268a042b44a0f88f003f318b57aa0",
+        "levels/category/water_quality/m11_USGS_02286328/DATA.md": "2f320d857e0ee14395e69381bb5dcad232eec05e84796445b888fd57ec030f3f",
+        "levels/category/water_quality/m11_USGS_02286328/FINDINGS.md": "1742f70322f279b03781bcac71eda597a932d8942b71d9a73f5cc81309e167c0",
+        "levels/category/water_quality/m11_USGS_02286328/edge_weights.csv": "8bcb23a33823f9ab1c0276baedf08c5cf9b56da212df166b5aa6bee9e2f22373",
+        "levels/category/water_quality/m11_USGS_02286328/fcm_model.json": "aae6cb14f02b14ae572acf8d87a3bcadd732bf96b45ddd9900e49544bddb2690",
+        "levels/category/water_quality/m11_USGS_02286328/heldout_metrics.csv": "c2b46e0b1f13e93187a18612bd39b242e9c435388f05a7abf479abaf3ab3d1de",
+        "levels/category/water_quality/m11_USGS_02286328/heldout_predictions.csv": "845e910ca7d32e964082edad7485096b5496c6adcadc6aff8af890efc6b76994",
+        "levels/category/water_quality/m11_USGS_02286328/illustrative_rollout.csv": "495ab6e6ac0f335d242e81fdb375e59ccfb1ae71c24fbad06e9f3c6d40a5a3c6",
+        "levels/category/water_quality/m11_USGS_02286328/matched_full_comparison.csv": "99e0912c3cf3b0b4e28b74052c08aebffdde0716861530797356231655d3a3f2",
+        "levels/category/water_quality/m11_USGS_02286328/visuals/baseline_comparison.png": "847dbc547e54351652ce3a43d5d90b8a52f846152720bb86c422734b52bad899",
+        "levels/category/water_quality/m11_USGS_02286328/visuals/edge_weight_heatmap.png": "b61d0bd5804ceff5190b2fb3b76d910fcd027ca0aa2127ca0170abe5f7914085",
+        "levels/category/water_quality/m11_USGS_02286328/visuals/heldout_hindcast.svg": "37fa79a64649ecb9edc545101b7c03404a0caf7a0d8e4ee567929ee1a83bbfff",
+        "levels/category/water_quality/m11_USGS_02286328/visuals/network.svg": "13bd8c9fccced3cbad732f4ec48be29579294a7eed30ea47ee662961a0d1cc67",
+        "levels/category/water_quality/m11_USGS_254838080155301/DATA.md": "54971b633dc86b31e4b80995c167a6d16b4ae428f5b86228de65eca0a3385422",
+        "levels/category/water_quality/m11_USGS_254838080155301/FINDINGS.md": "a6dc8c105ef3fa96ac1e256e11712eb7ce61fe0259c19bca84ac8f195ea79673",
+        "levels/category/water_quality/m11_USGS_254838080155301/edge_weights.csv": "d2056b676b4dbf33a37b5a297f70f5b7fcfea38b8244f3f3537d4295f986d39c",
+        "levels/category/water_quality/m11_USGS_254838080155301/fcm_model.json": "49f898bc2a1fa27cee9efc71e8d797654a8e8d1e36383351bd88b6cab5b42dcb",
+        "levels/category/water_quality/m11_USGS_254838080155301/heldout_metrics.csv": "aa5bebb37114ce92f2732ff4d663d52fd8de4c71b514ea7327c5dd512f5b7b06",
+        "levels/category/water_quality/m11_USGS_254838080155301/heldout_predictions.csv": "e6163c608ea5533f05f8f21833ba0880c2dfa8542291e6a84a6dffe402ac3ada",
+        "levels/category/water_quality/m11_USGS_254838080155301/illustrative_rollout.csv": "85bc42cd1e4429c4ccb057beb462abfe37c186bc4012ab923abb0947d56bfd0b",
+        "levels/category/water_quality/m11_USGS_254838080155301/matched_full_comparison.csv": "9c04859113c512276b8dca670017b01037a3fc142106f409a98b3fc585fb89be",
+        "levels/category/water_quality/m11_USGS_254838080155301/visuals/baseline_comparison.png": "a4a2324539a5318abb54cda6878bfd1d128a2c25b43a8bea645e571a64cde8ff",
+        "levels/category/water_quality/m11_USGS_254838080155301/visuals/edge_weight_heatmap.png": "b81751b43979b95b02e7fd95fe072084c0d49394b84a6d496068221e75b21940",
+        "levels/category/water_quality/m11_USGS_254838080155301/visuals/heldout_hindcast.svg": "d6d93880514fbbbe8e9406e2e6b4aec7f320435ba46979aff33753cd7cc52f01",
+        "levels/category/water_quality/m11_USGS_254838080155301/visuals/network.svg": "a54ef1f2f8defc5fad47a9e4ee6a517174e4214d996c0a13be933c0e277b0018",
+        "levels/category/water_quality/m11_USGS_255242080110901/DATA.md": "17b1d14c0013ef88f14820b1024e2e331842874cb7b2689c02bed770af0e5d84",
+        "levels/category/water_quality/m11_USGS_255242080110901/FINDINGS.md": "02057c591a860824f073fc94238a527d8ef015aa50b82491700e0b9c045242e4",
+        "levels/category/water_quality/m11_USGS_255242080110901/edge_weights.csv": "f6fc63ae44413a06a1c82e2f4eb283abd005f234ec39eaa475fd5b1822ddd23b",
+        "levels/category/water_quality/m11_USGS_255242080110901/fcm_model.json": "4950ee1d73c7c1d4c9dd2fa20b719ba271d902f059c2037ff24c467c3c01eee0",
+        "levels/category/water_quality/m11_USGS_255242080110901/heldout_metrics.csv": "d9037a670e138f0b3fa562c309c153546604a6b853e63aa6971cbbdec33151ef",
+        "levels/category/water_quality/m11_USGS_255242080110901/heldout_predictions.csv": "4b63b6d2ab16d1dde598e88cb844f70d89e789a382fe2a7db786284640e031fa",
+        "levels/category/water_quality/m11_USGS_255242080110901/illustrative_rollout.csv": "27c0a00f7557230c02fdf38f7ac28bd23d1da2ea7dcb93e5a1c2630bb2c6028a",
+        "levels/category/water_quality/m11_USGS_255242080110901/matched_full_comparison.csv": "090376b6386d4f4d838967acb459ab69e28eb7cc147e92a1226bcc4d0cd69f25",
+        "levels/category/water_quality/m11_USGS_255242080110901/visuals/baseline_comparison.png": "0db539f4754149894a66017f7844f98128fab9d4a0c6a6ec963a87b0ced95ef1",
+        "levels/category/water_quality/m11_USGS_255242080110901/visuals/edge_weight_heatmap.png": "56541b1bc9597f164c7871193113a68ec175ef3ff309927d20dc16b121351abf",
+        "levels/category/water_quality/m11_USGS_255242080110901/visuals/heldout_hindcast.svg": "0d6a41c03a64e780462b6f2927156bf89b9182bd7d14f1cb14239c030d917cfe",
+        "levels/category/water_quality/m11_USGS_255242080110901/visuals/network.svg": "7f8d70bebf40f79682bc0a3047b6a37eea680bc7dee94d4d02027a1a531abe21",
+        "levels/category/water_quality/m11_USGS_255358080114102/DATA.md": "3d1faf678bdc01bb8f3176ed8861117efb2e4c93bd09fe339dd5c03ca15c07f2",
+        "levels/category/water_quality/m11_USGS_255358080114102/FINDINGS.md": "da10e5c1464f6a70830fb976a80cd8f8355a4a1f2d2da4ad66b38f9b1f59b6d0",
+        "levels/category/water_quality/m11_USGS_255358080114102/edge_weights.csv": "42a646dc26a833860f280577827c02b6cc1afe0eb5f0663ae3112064830d0a4f",
+        "levels/category/water_quality/m11_USGS_255358080114102/fcm_model.json": "7e5e05bb5f467a431bc6fee85545471f1911b049fafa1f345ed41684abd863f3",
+        "levels/category/water_quality/m11_USGS_255358080114102/heldout_metrics.csv": "9b2eb1a130d8ebb493f0f5fd2f31d49b15d94fcfbe8f892a77d614f3011d143d",
+        "levels/category/water_quality/m11_USGS_255358080114102/heldout_predictions.csv": "05a1a69a9badecf3146ba80ca6b368c9e38358883d6dbadef192017b15f23007",
+        "levels/category/water_quality/m11_USGS_255358080114102/illustrative_rollout.csv": "091fa3f434135bdacd4070019c02d39513b5e49cc035e44bafd78cce1dc616c2",
+        "levels/category/water_quality/m11_USGS_255358080114102/matched_full_comparison.csv": "bd391a181194d6849cb409c5ca393a4928b6d0cd3437b133cbc16d2868f9b281",
+        "levels/category/water_quality/m11_USGS_255358080114102/visuals/baseline_comparison.png": "522f80a512000ffb0bd7b56e9435592aa9773681614402e73d9cae01c7ca4f92",
+        "levels/category/water_quality/m11_USGS_255358080114102/visuals/edge_weight_heatmap.png": "b42a871b60e75162905e42c4ce9f9323604731d37b8fe681d8406bd18af906e4",
+        "levels/category/water_quality/m11_USGS_255358080114102/visuals/heldout_hindcast.svg": "520fdec13cca453f4fb8d14a0a2f7a398c50672558e68cde316cd7d4279d6545",
+        "levels/category/water_quality/m11_USGS_255358080114102/visuals/network.svg": "d2c40d73e82ede5702a1f142a86b54a6f8df5b2e9aa1cbb92db56696d4470a7e",
+        "levels/category/water_quality/station_performance.csv": "5b4957955c527e15344cea783921c3da2a92a7be55d9c3fd29d3bb836d5a01ff",
+        "levels/category/water_quality/visuals/station_skill.png": "6983d889c32f4550e2519b99fc1830131ba2bf1c0ceee2ede80e68cef77a12bd",
+        "levels/dataset/INDEX.md": "4731cd3bd3994f9921e889a07dfb47f88999995fd1973a9f7304d31631beb5f5",
+        "levels/dataset/m11_USGS_02286328/DATA.md": "2f320d857e0ee14395e69381bb5dcad232eec05e84796445b888fd57ec030f3f",
+        "levels/dataset/m11_USGS_02286328/FINDINGS.md": "74fa5ff11ae5a847a018aab6492dbaf7b277561248b26fa842f41a602aa0060f",
+        "levels/dataset/m11_USGS_02286328/edge_weights.csv": "4886e36671e01a65f361be7daca4151fa8dbe811425fa8a2686da2d4e1592818",
+        "levels/dataset/m11_USGS_02286328/fcm_model.json": "0566a5294bfe2936750d35bd6a1cfc3a96858d168c4937a891edc11e07093784",
+        "levels/dataset/m11_USGS_02286328/heldout_metrics.csv": "266297bfb06c289daf7af6a92001e00f389c3542227936697b823187f16a9efa",
+        "levels/dataset/m11_USGS_02286328/heldout_predictions.csv": "4610ce1d2a9160de232579d12659565bd8a55dbd81108f0cf7db82bf5e537bc8",
+        "levels/dataset/m11_USGS_02286328/illustrative_rollout.csv": "b9a50b5764946793d7e86ce8c55390cfd7cf74444611a0673afccf797b68985f",
+        "levels/dataset/m11_USGS_02286328/visuals/baseline_comparison.png": "147c50ee856cbe9a9db4ec4d2432551ddbb7dd38b9e70d23a7872f0d4a765a9c",
+        "levels/dataset/m11_USGS_02286328/visuals/edge_weight_heatmap.png": "7019af60ee0f377c81d13de3a3a251aaf12520a9436d617566b2ac53a7bd3f10",
+        "levels/dataset/m11_USGS_02286328/visuals/heldout_hindcast.svg": "8d5d361277e5b6ce50cf4759cf0d4d8eb6bca1e77808e4362c6f0bd871a16443",
+        "levels/dataset/m11_USGS_02286328/visuals/network.svg": "d0e679980037f77647e47e5e84e2ea26d9bf34a252663e4a87ed9893eeba5e33",
+        "levels/dataset/m11_USGS_254838080155301/DATA.md": "54971b633dc86b31e4b80995c167a6d16b4ae428f5b86228de65eca0a3385422",
+        "levels/dataset/m11_USGS_254838080155301/FINDINGS.md": "ef130c65d2d1f86455488d714a7756adafc1c578b393f3043b929f46eeee1166",
+        "levels/dataset/m11_USGS_254838080155301/edge_weights.csv": "d2056b676b4dbf33a37b5a297f70f5b7fcfea38b8244f3f3537d4295f986d39c",
+        "levels/dataset/m11_USGS_254838080155301/fcm_model.json": "49f898bc2a1fa27cee9efc71e8d797654a8e8d1e36383351bd88b6cab5b42dcb",
+        "levels/dataset/m11_USGS_254838080155301/heldout_metrics.csv": "aa5bebb37114ce92f2732ff4d663d52fd8de4c71b514ea7327c5dd512f5b7b06",
+        "levels/dataset/m11_USGS_254838080155301/heldout_predictions.csv": "e6163c608ea5533f05f8f21833ba0880c2dfa8542291e6a84a6dffe402ac3ada",
+        "levels/dataset/m11_USGS_254838080155301/illustrative_rollout.csv": "85bc42cd1e4429c4ccb057beb462abfe37c186bc4012ab923abb0947d56bfd0b",
+        "levels/dataset/m11_USGS_254838080155301/visuals/baseline_comparison.png": "a4a2324539a5318abb54cda6878bfd1d128a2c25b43a8bea645e571a64cde8ff",
+        "levels/dataset/m11_USGS_254838080155301/visuals/edge_weight_heatmap.png": "b81751b43979b95b02e7fd95fe072084c0d49394b84a6d496068221e75b21940",
+        "levels/dataset/m11_USGS_254838080155301/visuals/heldout_hindcast.svg": "d6d93880514fbbbe8e9406e2e6b4aec7f320435ba46979aff33753cd7cc52f01",
+        "levels/dataset/m11_USGS_254838080155301/visuals/network.svg": "36af77aecaa4a89c8dc1e907a92bcff5dea8a285e32a432e8c2898b0a5ed98b8",
+        "levels/dataset/m11_USGS_254929080170101/DATA.md": "5304cf03cf4b4e105855e988be047ce42e6a65cc18bc406fc90699adbdaad986",
+        "levels/dataset/m11_USGS_254929080170101/STATUS.md": "0d14087dacc61b946b99b23f04352651eb558ecf6b1940af353ef85a565389cd",
+        "levels/dataset/m11_USGS_255242080110901/DATA.md": "17b1d14c0013ef88f14820b1024e2e331842874cb7b2689c02bed770af0e5d84",
+        "levels/dataset/m11_USGS_255242080110901/FINDINGS.md": "8cdd32ffb5608c532a50e774b0ec745c40590688b53a4b1fb4e28983ed1c8a84",
+        "levels/dataset/m11_USGS_255242080110901/edge_weights.csv": "f6fc63ae44413a06a1c82e2f4eb283abd005f234ec39eaa475fd5b1822ddd23b",
+        "levels/dataset/m11_USGS_255242080110901/fcm_model.json": "4950ee1d73c7c1d4c9dd2fa20b719ba271d902f059c2037ff24c467c3c01eee0",
+        "levels/dataset/m11_USGS_255242080110901/heldout_metrics.csv": "d9037a670e138f0b3fa562c309c153546604a6b853e63aa6971cbbdec33151ef",
+        "levels/dataset/m11_USGS_255242080110901/heldout_predictions.csv": "4b63b6d2ab16d1dde598e88cb844f70d89e789a382fe2a7db786284640e031fa",
+        "levels/dataset/m11_USGS_255242080110901/illustrative_rollout.csv": "27c0a00f7557230c02fdf38f7ac28bd23d1da2ea7dcb93e5a1c2630bb2c6028a",
+        "levels/dataset/m11_USGS_255242080110901/visuals/baseline_comparison.png": "0db539f4754149894a66017f7844f98128fab9d4a0c6a6ec963a87b0ced95ef1",
+        "levels/dataset/m11_USGS_255242080110901/visuals/edge_weight_heatmap.png": "56541b1bc9597f164c7871193113a68ec175ef3ff309927d20dc16b121351abf",
+        "levels/dataset/m11_USGS_255242080110901/visuals/heldout_hindcast.svg": "0d6a41c03a64e780462b6f2927156bf89b9182bd7d14f1cb14239c030d917cfe",
+        "levels/dataset/m11_USGS_255242080110901/visuals/network.svg": "4d66692734ec33543e8034d8034e42d4f4a21f7678fae75989297320abe9e253",
+        "levels/dataset/m11_USGS_255358080114102/DATA.md": "3d1faf678bdc01bb8f3176ed8861117efb2e4c93bd09fe339dd5c03ca15c07f2",
+        "levels/dataset/m11_USGS_255358080114102/FINDINGS.md": "cd49d759f6013ccd1d66c1b7ce72388c6637e10659dd88a35f92b35e33b8b4b5",
+        "levels/dataset/m11_USGS_255358080114102/edge_weights.csv": "42a646dc26a833860f280577827c02b6cc1afe0eb5f0663ae3112064830d0a4f",
+        "levels/dataset/m11_USGS_255358080114102/fcm_model.json": "7e5e05bb5f467a431bc6fee85545471f1911b049fafa1f345ed41684abd863f3",
+        "levels/dataset/m11_USGS_255358080114102/heldout_metrics.csv": "9b2eb1a130d8ebb493f0f5fd2f31d49b15d94fcfbe8f892a77d614f3011d143d",
+        "levels/dataset/m11_USGS_255358080114102/heldout_predictions.csv": "05a1a69a9badecf3146ba80ca6b368c9e38358883d6dbadef192017b15f23007",
+        "levels/dataset/m11_USGS_255358080114102/illustrative_rollout.csv": "091fa3f434135bdacd4070019c02d39513b5e49cc035e44bafd78cce1dc616c2",
+        "levels/dataset/m11_USGS_255358080114102/visuals/baseline_comparison.png": "522f80a512000ffb0bd7b56e9435592aa9773681614402e73d9cae01c7ca4f92",
+        "levels/dataset/m11_USGS_255358080114102/visuals/edge_weight_heatmap.png": "b42a871b60e75162905e42c4ce9f9323604731d37b8fe681d8406bd18af906e4",
+        "levels/dataset/m11_USGS_255358080114102/visuals/heldout_hindcast.svg": "520fdec13cca453f4fb8d14a0a2f7a398c50672558e68cde316cd7d4279d6545",
+        "levels/dataset/m11_USGS_255358080114102/visuals/network.svg": "6bc95c534444f6c91ce8139752f9c9127d1bdf48236a34787f3bbd350532e7e5",
+        "levels/overall/DATA.md": "d7064480fe2e8f294417aa641f29d01e2c25281798e2fac146373d1ca4fd3ddd",
+        "levels/overall/FINDINGS.md": "51b21d9b25f5fa7aaae6041f125d7431063e529cf788ba283e60338f187ef6ec",
+        "levels/overall/STATUS.md": "04ae086468c2f7dbac1962bde8da9a65e8575f9a196df0f4e19c1ffd7255b7d4",
+        "levels/overall/concept_coverage.csv": "a3c6d4b8d16db2d35898eb15799329fc179093146b085566ae1a3c18d66b1fa5",
+        "levels/overall/regional_expert_status.csv": "f51c901113a18bb684a1271fa37d5ee6b6074594d9a61a70ebd468c51ce87ec8",
+        "levels/overall/visuals/concept_coverage.png": "b2502a841482dda22d31c020ae333ef6a7f7bb68c71699e4e00c0746501b6e9f",
+        "levels/overall/visuals/training_status.png": "b97d3e3df36326ca4c2d01c484253a314dd70c15fa565dfba9461d4a3ee21782",
+        "levels/subcategory/hydrology/surface_flow/DATA.md": "42f2abff896ca79fb8a93340a5705401e7153bce2483469651438be25bf78142",
+        "levels/subcategory/hydrology/surface_flow/FINDINGS.md": "8f0282c962a3bae7cd6824849e5d2e423689825e5e641d042c330171db3c6737",
+        "levels/subcategory/hydrology/surface_flow/INDEX.md": "6134e2638ee86debecda7e5f3ec00104392efea3f0fd94026ed4aeec42872d23",
+        "levels/subcategory/hydrology/surface_flow/m11_USGS_02286328/DATA.md": "2f320d857e0ee14395e69381bb5dcad232eec05e84796445b888fd57ec030f3f",
+        "levels/subcategory/hydrology/surface_flow/m11_USGS_02286328/STATUS.md": "7d446da0227e0990b01cefa6d35f940bd4d856868021904eab33327246884a20",
+        "levels/subcategory/hydrology/surface_flow/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+        "levels/subcategory/water_quality/salinity_and_conductance/DATA.md": "f229079f7e0998ee814fc3e044fe727e95c144b097779e1d5fb904b76f78e218",
+        "levels/subcategory/water_quality/salinity_and_conductance/FINDINGS.md": "f902fa2dcddb25ccbeb3d8b219b2bc2d88a401a50f7f62f8f5d9d669367ae357",
+        "levels/subcategory/water_quality/salinity_and_conductance/INDEX.md": "e61407a973ebac83e3382b77b04487a7881a905aeb9d7475b55801228d5a685b",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/DATA.md": "2f320d857e0ee14395e69381bb5dcad232eec05e84796445b888fd57ec030f3f",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/FINDINGS.md": "78e3875e71555b49aaa50950ad4350980a3ffde65222505d9b172126285d3a33",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/edge_weights.csv": "5fcbefbaa22f01862c594be330ff6285d60ac7dc68d01ef5dd77f6f088d1bbe4",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/fcm_model.json": "4883627ca229592105e7fce881e9c2427f993f679a9210ae0ff39517c38b5a03",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/heldout_metrics.csv": "609e4d7dbb931bc6698de5c08e86c8df1aedceb99bf434c6aec6ece0b84dfa5a",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/heldout_predictions.csv": "6dff65ed775c8aa02ddd465e838406012b22230b067754e3c9dee06b4114a2bb",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/illustrative_rollout.csv": "c0a0ebe082707360bbf45082ae947dcf6608e777a0acaee412b2f50208e7b35e",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/matched_full_comparison.csv": "6003cbd4c8e2f79cb1db14d97fc0ee391d9f3ccd776baac0ce7a1c2c5357d7b2",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/visuals/baseline_comparison.png": "f5f9052bbaad92aa9e6e73df92e182532a63d7f7b6b560b4ed3cdc7eb8c902e0",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/visuals/edge_weight_heatmap.png": "ef249dfe75e35708f976563aba6d4c9cbfdf82568b819ca26c5e1aed06004233",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/visuals/heldout_hindcast.svg": "b222bd6be92607637b6ffbe48d91bfcd026859a44a89519448c391cc480ca573",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_02286328/visuals/network.svg": "3026b32108677dec18acf8cb6581bd56741c961c73762b9b85fb40862de350a2",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/DATA.md": "54971b633dc86b31e4b80995c167a6d16b4ae428f5b86228de65eca0a3385422",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/FINDINGS.md": "f2fe6448dd1808ad989c9ff5caa15078b0c1bd51d10d5f83cc5a8483c7355c4f",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/edge_weights.csv": "340c016de1cae341009b6ef131454d95cda5f163ef589386f9f86c683e25c9f3",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/fcm_model.json": "3d091a93cf6985d678af0d9c78b0b247cd6e1cf9ac8fad2d01c9258a4d42f4d9",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/heldout_metrics.csv": "2764889a1d0b6cae1183a97ba80e99dd5765104e316114280fda9c8d4880d214",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/heldout_predictions.csv": "57a2bbf8d4e12cf9d9fdfb695417c8a82f9988981d8f06397c934acb816bd882",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/illustrative_rollout.csv": "47c5962acd9ad5f5f06d1b7a2703a913621814c039c937591a4a7a60303ed790",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/matched_full_comparison.csv": "4e192f3b8a66e5a8a7b3e78ff06dc2379be60826aa71eecf593df0b13250a734",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/visuals/baseline_comparison.png": "4fbcd65ede5b871151fbdd7f9f88631c3e1b91b85919d5a116044fc91146f8f8",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/visuals/edge_weight_heatmap.png": "0069a840b4ebf3cfb0b13d053c9fd2415802f137fcd2f18b9efb91225593c714",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/visuals/heldout_hindcast.svg": "c24d3b87a374152a40744ca54363f43c4eaef5a2fe6c5d69432a50e4c4cbd63a",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_254838080155301/visuals/network.svg": "1293deafa1f200bdf8f209807abd635cb76745efffe76b2c166ade3a303c162f",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/DATA.md": "17b1d14c0013ef88f14820b1024e2e331842874cb7b2689c02bed770af0e5d84",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/FINDINGS.md": "38d6a3a2f5ff0757d94d6e1a83e50e808c925b84a2ab67eae9b7c295d0926a55",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/edge_weights.csv": "576ad22ad425120a45465d1744e46273bbb38229ee79f504dbd5e0c5a24fadf1",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/fcm_model.json": "b8bd84b387ff20da15e60fd331e135feeb03b90eba04b8b0a0eef464605e0f5f",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/heldout_metrics.csv": "a5c6ad44edc9ee1ce7e498c88d903d1fab540eb9f07a062957292c9e8227b877",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/heldout_predictions.csv": "bf97c0a9a586768593696e508b26b5624a866f326ebdd7163521fa5e42c6e154",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/illustrative_rollout.csv": "e53c37c9a482e8c3b213ea6ec1b88891f49f38cc428e73c7d1ccfa81ea43db92",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/matched_full_comparison.csv": "b0696050a8f87120f19b983a765a5ad3a0d795fe71474476a403ea84ab915321",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/visuals/baseline_comparison.png": "8576b0fe74919d8d3a192bfe62d32e1c8fe6aaacbfd67d5125dd97254df859e1",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/visuals/edge_weight_heatmap.png": "9572ce637fe0af681155af9951232b6e7ac6c6090a7407597574908940b13357",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/visuals/heldout_hindcast.svg": "d64bc351c51fcaeab6dde9b52fbe9fb37b6b49f30528a94677582f0ce6956d75",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255242080110901/visuals/network.svg": "fe05e05016dc3c8c9df2766fe8a564baadb458acca944f284e95a5f8975e86c5",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/DATA.md": "3d1faf678bdc01bb8f3176ed8861117efb2e4c93bd09fe339dd5c03ca15c07f2",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/FINDINGS.md": "90558ad65c94dc8ed9928d2f7660862f82fe1929f77042cabdbf9318be168b81",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/edge_weights.csv": "e6a2b9283d57d0866ffb1e957fd6b1f26b4c764dd95af0d9f91f7492f5b33eb1",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/fcm_model.json": "ad5b1609219bb88b34db124c6c3f7c3225b56aec90c0e7769c4844508475cf69",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/heldout_metrics.csv": "c7f99a773633328bffbebd09ee0b9b91803f13baa480b5d582203b0c66ff93b0",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/heldout_predictions.csv": "8492eff5a3d87828afca3ab95603cff6deca13fb25e741a95474f8fce2f81937",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/illustrative_rollout.csv": "6a26017cfd619d7debf2950165ce86926598f30b2c666b21eb163263d69cbdcc",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/matched_full_comparison.csv": "7457992b758584e0089600fa4f5d7f0a4a94a73326fa2c2df5dcb37063cd08dc",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/visuals/baseline_comparison.png": "d2954725b80990d4d9806f3d6d08c62f25b4bb198a7396f952b523fad07157ef",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/visuals/edge_weight_heatmap.png": "e57592806020a5887a34e2d02cc60ff56f7fe2d6fa50b39488e11af916b868b8",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/visuals/heldout_hindcast.svg": "e52cd9ca54f1eca85f7a1a4828ca4c2315b912f5dc96ed617d6744c4479378fd",
+        "levels/subcategory/water_quality/salinity_and_conductance/m11_USGS_255358080114102/visuals/network.svg": "3c7815911ad03d70f037818f97b1cf0cd96227ce6118bb93b8cb5b13d7959464",
+        "levels/subcategory/water_quality/salinity_and_conductance/station_performance.csv": "22aa6cc2a092063ce1c830258998cbe646d21449a8192d7d48882fa8fb777b9e",
+        "levels/subcategory/water_quality/salinity_and_conductance/visuals/station_skill.png": "5f399ff21db55369d1dd32af3ec395e0655f6c73caa5a2487e07ffe8e1f13aba",
+        "levels/subcategory/water_quality/thermal_conditions/DATA.md": "693d81a0601e2691e4fc0a34c961dddddf21747ebe6a9c7a962d989e058e733b",
+        "levels/subcategory/water_quality/thermal_conditions/FINDINGS.md": "b61940989712fd97fe9d0ecad60ee6e10c2e24063ed7eba87c2d674cf2a39e87",
+        "levels/subcategory/water_quality/thermal_conditions/INDEX.md": "0885ad9079d6da45e52232589edff5884f2b8057c42c62bc03bd536b505380a5",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_02286328/DATA.md": "2f320d857e0ee14395e69381bb5dcad232eec05e84796445b888fd57ec030f3f",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_02286328/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_254838080155301/DATA.md": "54971b633dc86b31e4b80995c167a6d16b4ae428f5b86228de65eca0a3385422",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_254838080155301/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_255242080110901/DATA.md": "17b1d14c0013ef88f14820b1024e2e331842874cb7b2689c02bed770af0e5d84",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_255242080110901/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_255358080114102/DATA.md": "3d1faf678bdc01bb8f3176ed8861117efb2e4c93bd09fe339dd5c03ca15c07f2",
+        "levels/subcategory/water_quality/thermal_conditions/m11_USGS_255358080114102/STATUS.md": "ac7de4438492848a984a76312c0575e7a6c2d091b5da34cee43ab96d3acf111f",
+        "levels/subcategory/water_quality/thermal_conditions/station_performance.csv": "21ed8ca1c0dfb7076fd71b5e0056c0aa7ac4bba037879cc5df3c1f24327f8ed5",
+        "manifest.json": "16ff26a7cbd1a3b23dafcde32ca9f9400d9bd42a619dcc679c03dc8e135f8f6a",
+        "matched_specialist_comparisons.csv": "d5dbcda7e1d43dfb4c308de8b0e320fc65d635ff4b7a8efa5c51e2abff3478e4",
+        "model_registry.csv": "6e984a22b8a36ca3480e422c72f1258f1f40d79064a94969649a340f364c3a26"
+      },
+      "path": "stages/north_biscayne_layers/attempt_01",
+      "status": "complete"
+    },
+    "plan": {
+      "attempt": 1,
+      "dependencies": {
+        "inventory": {
+          "parameter_periods.csv": "5c0eea5df2e7dabadbc76ef42ab945fc5c8936af3331032a721cc373cb374e96",
+          "stations.csv": "d8026fd6def49de808d34ddcd14e4cf788479e66b7ace8c784930011db677255"
+        }
+      },
+      "files": {
+        "history_plan.csv": "75757c5b3573a740ed2b5f7f932a0bacbd849f57cada289e9f83a3047e2112a1",
+        "manifest.json": "8c2bc465a1a2053618943627c5d8d9092ddcccd8d8aeae80e0801f3c82fb48d9",
+        "shortlist.csv": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+      },
+      "path": "stages/plan/attempt_01",
+      "status": "complete"
+    }
+  }
+}

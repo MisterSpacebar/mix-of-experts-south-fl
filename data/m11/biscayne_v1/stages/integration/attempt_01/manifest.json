@@ -1,0 +1,192 @@
+{
+  "bundles": {
+    "central_south_biscayne": {
+      "atlas": "data\\m11\\biscayne_v1\\stages\\central_south_biscayne_atlas\\attempt_01",
+      "bundle": {
+        "base": "data\\m11\\biscayne_v1\\stages\\central_south_biscayne_cohort\\attempt_01",
+        "cohort": "data\\m11\\biscayne_v1\\stages\\central_south_biscayne_cohort\\attempt_01",
+        "cohort_config": {
+          "coordinates": "data\\m11\\biscayne_v1\\stages\\plan\\attempt_01\\shortlist.csv",
+          "min_sites": 4,
+          "snapshots": [
+            [
+              "data\\m11\\biscayne_v1\\stages\\USGS_02290709_daily\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_02290709_history\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_02290709_identity\\attempt_01"
+            ],
+            [
+              "data\\m11\\biscayne_v1\\stages\\USGS_252653080273001_daily\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_252653080273001_history\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_252653080273001_identity\\attempt_01"
+            ],
+            [
+              "data\\m11\\biscayne_v1\\stages\\USGS_252654080220201_daily\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_252654080220201_history\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_252654080220201_identity\\attempt_01"
+            ],
+            [
+              "data\\m11\\biscayne_v1\\stages\\USGS_253256080205103_daily\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_253256080205103_history\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_253256080205103_identity\\attempt_01"
+            ],
+            [
+              "data\\m11\\biscayne_v1\\stages\\USGS_253335080213501_daily\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_253335080213501_history\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_253335080213501_identity\\attempt_01"
+            ],
+            [
+              "data\\m11\\biscayne_v1\\stages\\USGS_254157080213800_daily\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_254157080213800_history\\attempt_04",
+              "data\\m11\\biscayne_v1\\stages\\USGS_254157080213800_identity\\attempt_01"
+            ]
+          ]
+        },
+        "combined": "data\\m11\\biscayne_v1\\stages\\central_south_biscayne_cohort\\attempt_01",
+        "forcing": "data\\m11\\biscayne_v1\\stages\\central_south_biscayne_cohort\\attempt_01",
+        "forcing_config": {
+          "end": "2026-10-31",
+          "start": "2025-11-01",
+          "tide_id": "8723214",
+          "weather_id": "USW00012839"
+        },
+        "layers": "data\\m11\\biscayne_v1\\stages\\central_south_biscayne_layers\\attempt_01",
+        "local_only": true
+      }
+    },
+    "north_biscayne": {
+      "atlas": "data\\m11\\biscayne_v1\\stages\\north_biscayne_atlas\\attempt_01",
+      "bundle": {
+        "base": "data\\m11\\biscayne_v1\\stages\\north_biscayne_cohort\\attempt_01",
+        "cohort": "data\\m11\\biscayne_v1\\stages\\north_biscayne_cohort\\attempt_01",
+        "cohort_config": {
+          "coordinates": "data\\m11\\biscayne_v1\\stages\\plan\\attempt_01\\shortlist.csv",
+          "min_sites": 4,
+          "snapshots": [
+            [
+              "data\\m11\\biscayne_v1\\stages\\USGS_02286328_daily\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_02286328_history\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_02286328_identity\\attempt_01"
+            ],
+            [
+              "data\\m11\\biscayne_v1\\stages\\USGS_254838080155301_daily\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_254838080155301_history\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_254838080155301_identity\\attempt_01"
+            ],
+            [
+              "data\\m11\\biscayne_v1\\stages\\USGS_254929080170101_daily\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_254929080170101_history\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_254929080170101_identity\\attempt_01"
+            ],
+            [
+              "data\\m11\\biscayne_v1\\stages\\USGS_255242080110901_daily\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_255242080110901_history\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_255242080110901_identity\\attempt_01"
+            ],
+            [
+              "data\\m11\\biscayne_v1\\stages\\USGS_255358080114102_daily\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_255358080114102_history\\attempt_01",
+              "data\\m11\\biscayne_v1\\stages\\USGS_255358080114102_identity\\attempt_01"
+            ]
+          ]
+        },
+        "combined": "data\\m11\\biscayne_v1\\stages\\north_biscayne_cohort\\attempt_01",
+        "forcing": "data\\m11\\biscayne_v1\\stages\\north_biscayne_cohort\\attempt_01",
+        "forcing_config": {
+          "end": "2026-10-31",
+          "start": "2025-11-01",
+          "tide_id": "8723214",
+          "weather_id": "USW00012839"
+        },
+        "layers": "data\\m11\\biscayne_v1\\stages\\north_biscayne_layers\\attempt_01",
+        "local_only": true
+      }
+    }
+  },
+  "cross_region_gate_trained": false,
+  "findings": [
+    {
+      "path": "data\\m11\\biscayne_v1\\stages\\USGS_02286328_daily\\attempt_01",
+      "region": "north_biscayne",
+      "site_id": "USGS-02286328",
+      "status": "observed_snapshot"
+    },
+    {
+      "path": "data\\m11\\biscayne_v1\\stages\\USGS_02290709_daily\\attempt_01",
+      "region": "central_south_biscayne",
+      "site_id": "USGS-02290709",
+      "status": "observed_snapshot"
+    },
+    {
+      "path": "data\\m11\\biscayne_v1\\stages\\USGS_252653080273001_daily\\attempt_01",
+      "region": "central_south_biscayne",
+      "site_id": "USGS-252653080273001",
+      "status": "observed_snapshot"
+    },
+    {
+      "path": "data\\m11\\biscayne_v1\\stages\\USGS_252654080220201_daily\\attempt_01",
+      "region": "central_south_biscayne",
+      "site_id": "USGS-252654080220201",
+      "status": "observed_snapshot"
+    },
+    {
+      "path": "data\\m11\\biscayne_v1\\stages\\USGS_253256080205103_daily\\attempt_01",
+      "region": "central_south_biscayne",
+      "site_id": "USGS-253256080205103",
+      "status": "observed_snapshot"
+    },
+    {
+      "path": "data\\m11\\biscayne_v1\\stages\\USGS_253335080213501_daily\\attempt_01",
+      "region": "central_south_biscayne",
+      "site_id": "USGS-253335080213501",
+      "status": "observed_snapshot"
+    },
+    {
+      "path": "data\\m11\\biscayne_v1\\stages\\USGS_254157080213800_daily\\attempt_01",
+      "region": "central_south_biscayne",
+      "site_id": "USGS-254157080213800",
+      "status": "observed_snapshot"
+    },
+    {
+      "path": "data\\m11\\biscayne_v1\\stages\\USGS_254838080155301_daily\\attempt_01",
+      "region": "north_biscayne",
+      "site_id": "USGS-254838080155301",
+      "status": "observed_snapshot"
+    },
+    {
+      "path": "data\\m11\\biscayne_v1\\stages\\USGS_254929080170101_daily\\attempt_01",
+      "region": "north_biscayne",
+      "site_id": "USGS-254929080170101",
+      "status": "observed_snapshot"
+    },
+    {
+      "path": "data\\m11\\biscayne_v1\\stages\\USGS_255242080110901_daily\\attempt_01",
+      "region": "north_biscayne",
+      "site_id": "USGS-255242080110901",
+      "status": "observed_snapshot"
+    },
+    {
+      "path": "data\\m11\\biscayne_v1\\stages\\USGS_255358080114102_daily\\attempt_01",
+      "region": "north_biscayne",
+      "site_id": "USGS-255358080114102",
+      "status": "observed_snapshot"
+    },
+    {
+      "n_observed_sites": 5,
+      "n_regional_eligible": 0,
+      "reason": "metadata_or_temporal_screen_failed",
+      "region": "north_biscayne",
+      "status": "local_only"
+    },
+    {
+      "n_observed_sites": 6,
+      "n_regional_eligible": 0,
+      "reason": "metadata_or_temporal_screen_failed",
+      "region": "central_south_biscayne",
+      "status": "local_only"
+    }
+  ],
+  "n_bundles": 3,
+  "n_registry_entries": 148,
+  "overall_fcm_trained": false,
+  "west_manifest_sha256": "20b1264dd60fb33364781fce212cecbfa1e186f45b93960c00aefb2f79e07423"
+}

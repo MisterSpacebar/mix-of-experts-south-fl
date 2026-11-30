@@ -1,0 +1,60 @@
+{
+  "concepts": [
+    "salinity",
+    "water_temperature",
+    "specific_conductance"
+  ],
+  "n_pairs": 364,
+  "train_pairs": 218,
+  "validation_pairs": 72,
+  "test_pairs": 74,
+  "train_start": "2025-11-02",
+  "train_end": "2026-06-07",
+  "validation_start": "2026-06-08",
+  "validation_end": "2026-08-18",
+  "test_start": "2026-08-19",
+  "test_end": "2026-10-31",
+  "normalization_mean": [
+    0.33678148575738587,
+    24.540521215727512,
+    737.9438820010757
+  ],
+  "normalization_scale": [
+    0.14814151791050317,
+    2.9030896757511666,
+    274.1781801655856
+  ],
+  "ridge_alpha": 1.0,
+  "self_ar_alphas": [
+    0.1,
+    0.1,
+    0.1
+  ],
+  "intercepts": [
+    -0.0030964688549187797,
+    0.0022746776743857323,
+    -0.0017898219399800554
+  ],
+  "matrix_source_to_target": [
+    [
+      0.5528831018797018,
+      0.003068328364098899,
+      0.04537461413926702
+    ],
+    [
+      0.019282348230031183,
+      0.9863123508656857,
+      0.021105834727015563
+    ],
+    [
+      0.3781589726725543,
+      -0.013507592274223825,
+      0.8830898713354643
+    ]
+  ],
+  "method": "train-standardized ridge, signed clipped FCM weights, bounded linear-threshold activation, chronological holdout",
+  "forecast_type": "one-day-ahead prediction conditioned on observed previous-day state",
+  "limitations": "predictive associations not causal effects; daily mean and one site only; test result not an operational risk estimate",
+  "scope_model_status": "independently_fitted_within_one_station",
+  "regional_category_expert": false
+}

@@ -1,0 +1,3 @@
+concept,n_test_pairs,fcm_mae,fcm_rmse,self_ar_mae,persistence_mae,train_climatology_mae,fcm_vs_persistence_mae_delta,fcm_vs_self_ar_mae_delta,test_target_mean,unit_note
+salinity,73,0.005516,0.013694,0.004991,0.00411,0.050911,0.001406,0.000525,0.256621,ppt
+specific_conductance,73,16.503375,26.796161,16.221209,15.903726,56.904211,0.599649,0.282166,558.102287,uS/cm

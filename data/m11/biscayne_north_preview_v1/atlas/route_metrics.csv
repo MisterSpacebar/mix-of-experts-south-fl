@@ -1,0 +1,10 @@
+site_id,concept,policy,scope,expert_id,n,mae,persistence_mae,n_forcing_fallback,evidence
+USGS-02286328,gage_height,expert,unforced,station:USGS-02286328:dataset::,74,0.12537920953910553,,0,original_station_holdout
+USGS-02286328,salinity,expert,unforced,station:USGS-02286328:category:water_quality:,74,0.32235360970109245,,0,original_station_holdout
+USGS-02286328,salinity,expert,unforced,station:USGS-02286328:dataset::,74,0.3242403745414446,,0,original_station_holdout
+USGS-02286328,salinity,expert,unforced,station:USGS-02286328:subcategory:water_quality:salinity_and_conductance,74,0.32115447425232574,,0,original_station_holdout
+USGS-02286328,specific_conductance,expert,unforced,station:USGS-02286328:category:water_quality:,74,582.3436120433669,,0,original_station_holdout
+USGS-02286328,specific_conductance,expert,unforced,station:USGS-02286328:dataset::,74,586.2066115474288,,0,original_station_holdout
+USGS-02286328,specific_conductance,expert,unforced,station:USGS-02286328:subcategory:water_quality:salinity_and_conductance,74,579.4246271022835,,0,original_station_holdout
+USGS-02286328,water_temperature,expert,unforced,station:USGS-02286328:category:water_quality:,74,0.24333136405593125,,0,original_station_holdout
+USGS-02286328,water_temperature,expert,unforced,station:USGS-02286328:dataset::,74,0.2543623964802735,,0,original_station_holdout

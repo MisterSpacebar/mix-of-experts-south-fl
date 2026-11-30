@@ -1,0 +1,12 @@
+{
+  "generated_at_utc": "2026-11-27T06:11:12.905296+00:00",
+  "history_manifest_source": "data\\m11\\biscayne_v1\\stages\\USGS_252654080220201_history\\attempt_01\\history_manifest.json",
+  "observations_sha256": "3656577c20c6cfc6f11020a25050add36422c4fa8ab66f92273282a507679f6f",
+  "min_samples_per_source_day": 8,
+  "min_utc_day_span_hours": 8,
+  "approved_only": false,
+  "n_panels": 1,
+  "n_candidate_panels": 1,
+  "incomplete_panels": [],
+  "note": "Daily arithmetic means from available within-day instants only, not instrument uptime-adjusted or gap-filled. A panel candidate still requires chronological validation."
+}
