@@ -3,6 +3,7 @@ import copy
 import json
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 from datetime import date,timedelta
 from southfl.environment_regimes import environment,scope,experiment,fit,predict,partitions
@@ -70,6 +71,37 @@ class RegimeTests(unittest.TestCase):
                     get_bytes("https://api.waterdata.usgs.gov/example")
             self.assertEqual(json.loads(p.read_text())["X-RateLimit-Remaining"],5)
             self.assertNotIn("secret",p.read_text())
+
+    def test_rate_monitor_observes_real_request_path_and_optional_headers(self):
+        class Response:
+            url="https://api.waterdata.usgs.gov/example"
+            status=200
+            def __enter__(self): return self
+            def __exit__(self,*args): return None
+            def read(self,size): return b"ok"
+        class Opener:
+            def __init__(self):
+                self.calls=0
+            def open(self,request,timeout):
+                self.calls+=1
+                response=Response()
+                if self.calls==2:
+                    response.headers={"X-RateLimit-Remaining":"5","X-RateLimit-Limit":"1000"}
+                return response
+        with tempfile.TemporaryDirectory() as tmp:
+            p=Path(tmp)/"rate.jsonl"
+            opener=Opener()
+            with patch("urllib.request.build_opener",return_value=opener):
+                with monitor_usgs(p,reserve=5):
+                    self.assertEqual(get_bytes(Response.url),b"ok")
+                    self.assertEqual(get_bytes(Response.url),b"ok")
+                    with self.assertRaisesRegex(AcquisitionError,"reserve reached"):
+                        get_bytes(Response.url)
+                self.assertEqual(opener.calls,2)
+            records=[json.loads(line) for line in p.read_text().splitlines()]
+            self.assertEqual(len(records),2)
+            self.assertNotIn("X-RateLimit-Remaining",records[0])
+            self.assertEqual(records[1]["X-RateLimit-Remaining"],5)
 
     def test_real_offline_biscayne(self):
         root=Path("data/m11/biscayne_v1")

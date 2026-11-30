@@ -107,7 +107,10 @@ def get_bytes(url,max_bytes=MAX_BYTES):
             raise AcquisitionError('USGS rate limit reserve reached; resume after allowance resets')
         try:
             with opener.open(req,timeout=60) as response:
-                if usgs: _record_rate(response.headers,response.status)
+                # Preserve the ordinary response interface when quota monitoring is off.
+                if state is not None:
+                    _record_rate(getattr(response,"headers",None) or {},
+                                 getattr(response,"status",None))
                 target=urllib.parse.urlparse(response.url)
                 if target.scheme!="https":
                     raise AcquisitionError("redirect to non-HTTPS URL blocked")
@@ -118,7 +121,7 @@ def get_bytes(url,max_bytes=MAX_BYTES):
                     raise AcquisitionError(f"response exceeds {max_bytes} bytes; shorten request")
                 return data
         except urllib.error.HTTPError as exc:
-            if usgs: _record_rate(exc.headers,exc.code)
+            if state is not None: _record_rate(exc.headers or {},exc.code)
             if usgs and exc.code==429:
                 if attempt>=2:
                     raise AcquisitionError("USGS HTTP 429 rate limit after bounded retries; "
