@@ -177,6 +177,9 @@ class Archive:
             result=parse(data)
         else:
             if self.offline: raise ValueError("required raw archive missing: "+key)
+            if self.fetch is get_bytes:
+                from time import sleep
+                sleep(.25)
             data=self.fetch(url)
             result=parse(data)
             p.mkdir(parents=True,exist_ok=True)

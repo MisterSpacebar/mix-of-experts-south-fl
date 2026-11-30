@@ -17,6 +17,8 @@ def evaluate_bay(records):
             audit.append(dict(site_id=site,depth_m=depth,status="insufficient_split_coverage")); continue
         if any(pstdev(x[j] for _,x,y in s["train"])<=1e-10 for j in range(2)):
             audit.append(dict(site_id=site,depth_m=depth,status="constant_training_predictor")); continue
+        if any(max(abs(y[j]-x[j]) for _,x,y in s["train"])<=1e-10 for j in range(2)):
+            audit.append(dict(site_id=site,depth_m=depth,status="constant_training_change")); continue
         groups[depth][site]=s
     fitted={}; predictions=[]
     for depth,splits in sorted(groups.items()):

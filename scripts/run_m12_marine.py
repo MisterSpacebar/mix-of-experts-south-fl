@@ -185,6 +185,10 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
                 cov.append(dict(site_id=site,region=s["region"],environment=s["environment"],concept=c,category=cat,
                                 subcategory=sub,status=m["status"],regional_pooling=False))
         regional,regional_predictions,regional_audit=evaluate_bay(bay)
+        for row in inventory:
+            if row["site_id"] in regional: row["pooling"]="same_program_reported_depth_research_fold"
+        for row in cov:
+            if row["site_id"] in regional: row["regional_pooling"]=True
         save(p/"bay_fold_models.json",regional)
         export(p/"bay_cohort_audit.csv",regional_audit,["site_id","depth_m","status","shared_test_dates"])
         export(p/"bay_predictions.csv",regional_predictions)
@@ -237,7 +241,7 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
     p=st.run("integration",integrate,dependencies=deps)
     report=json_at(p/"manifest.json")
     lines=["# M12 — NOAA coastal and marine archive expansion","",f"{report['n_evaluated']} evaluated NOAA sites of {report['n_candidates']} candidates; {report['n_registry_entries']} registry entries.",
-           f"{report['n_predictions']} prediction rows; {report['n_metrics']} metrics; {report[\'n_regional_fits\']} USGS regional holdout folds; {report['n_usgs_observed_sites']} USGS observed sites.",
+           f"{report['n_predictions']} NOAA station prediction rows; {report['n_metrics']} station metrics; {report['n_nps_regional_folds']} NPS and {report['n_usgs_regional_folds']} USGS regional holdout folds; {report['n_usgs_observed_sites']} USGS observed sites.",
            "2025 NOAA physical stations and separate 2024 NPS bay archive. Not coral-health forecasts; exact depth reference/site equivalence not verified.",
            "",f"[Evidence atlas]({(p/'atlas.html').relative_to(out).as_posix()})","",
            "Full original NPS export, FDEP/SFWMD and direct ecological sources remain cataloged leads."]
