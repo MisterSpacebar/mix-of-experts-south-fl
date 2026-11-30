@@ -18,7 +18,7 @@ from southfl.temporal_integrity import window_coverage
 
 
 def run(plan_path,out,execute=False,max_tasks=32,max_requests=200,
-        delay_seconds=1.0,require_identity=False):
+        delay_seconds=1.0,require_identity=False,window_cache=None):
     plan_path,out=Path(plan_path),Path(out)
     tasks=read_csv(plan_path)
     if not 0<=delay_seconds<=30:
@@ -58,6 +58,11 @@ def run(plan_path,out,execute=False,max_tasks=32,max_requests=200,
     if out.exists() and any(out.iterdir()):
         raise ValueError("output directory not empty")
     out.mkdir(parents=True,exist_ok=True)
+    if window_cache is not None:
+        if not require_identity: raise ValueError('window cache requires certified plan')
+        from southfl.window_cache import WindowCache
+        cache=WindowCache(window_cache,hashlib.sha256(plan_path.read_bytes()).hexdigest())
+    else: cache=None
     all_rows,results=[],[]
     stop_due_to_limit=False
     for idx,t in enumerate(tasks,1):
@@ -74,7 +79,7 @@ def run(plan_path,out,execute=False,max_tasks=32,max_requests=200,
         print(f"[{idx}/{len(tasks)}] {t['site_id']} {t['concept']} "
               f"({t['series_id']})",flush=True)
         try:
-            records,urls,other,dups=fetch_series(t,request_pause_s=delay_seconds)
+            records,urls,other,dups=(cache.fetch if cache else fetch_series)(t,request_pause_s=delay_seconds)
             all_rows.extend(records)
             results.append(dict(panel_id=t["panel_id"],site_id=t["site_id"],
                                 concept=t["concept"],series_id=t["series_id"],
@@ -112,6 +117,9 @@ def run(plan_path,out,execute=False,max_tasks=32,max_requests=200,
         "note":"Selected source time_series_id only. Empty complete requests are "
                "distinct from API errors. No interpolation or training claim.",
     }
+    if cache is not None:
+        report["window_cache_hits"]=cache.hits
+        report["window_cache_misses"]=cache.misses
     (out/"history_manifest.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
     print(f"{report['n_observations']} rows, {report['n_failed_tasks']} failed tasks; "
           f"{len(failure_panels)} incomplete panels")
@@ -126,12 +134,13 @@ def main():
     p.add_argument("--max-tasks",type=int,default=32)
     p.add_argument("--max-requests",type=int,default=200)
     p.add_argument("--delay-seconds",type=float,default=1.0)
+    p.add_argument("--window-cache",type=Path,help="External certified request-window cache")
     p.add_argument("--allow-unverified-plan",action="store_true",
                    help="advanced override; bypasses preflight protection")
     a=p.parse_args()
     report=run(a.plan,a.out,a.execute,a.max_tasks,a.max_requests,
                delay_seconds=a.delay_seconds,
-               require_identity=a.execute and not a.allow_unverified_plan)
+               require_identity=a.execute and not a.allow_unverified_plan,window_cache=a.window_cache)
     if report.get("n_failed_tasks",0):
         raise SystemExit(2)
 
