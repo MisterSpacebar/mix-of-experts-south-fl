@@ -1,0 +1,9 @@
+site_id,training_level_pearson,interpretation
+USGS-02286328,0.9884155527692459,association only; conductance may contribute to reported salinity
+USGS-252653080273001,0.9761032742021805,association only; conductance may contribute to reported salinity
+USGS-252654080220201,0.9466106073661527,association only; conductance may contribute to reported salinity
+USGS-253256080205103,0.9704496571232278,association only; conductance may contribute to reported salinity
+USGS-253335080213501,0.8310102795681912,association only; conductance may contribute to reported salinity
+USGS-254838080155301,0.6848939885070813,association only; conductance may contribute to reported salinity
+USGS-255242080110901,0.9995002829642146,association only; conductance may contribute to reported salinity
+USGS-255358080114102,0.9917649204856027,association only; conductance may contribute to reported salinity

@@ -1,0 +1,46 @@
+{
+  "largest_files": [
+    {
+      "bytes": 70589397,
+      "path": "stages/USGS_254157080213800_history/attempt_04/observations.csv"
+    },
+    {
+      "bytes": 68658624,
+      "path": "stages/USGS_02286328_history/attempt_01/observations.csv"
+    },
+    {
+      "bytes": 67905729,
+      "path": "stages/USGS_02290709_history/attempt_01/observations.csv"
+    },
+    {
+      "bytes": 66097005,
+      "path": "stages/inventory/attempt_01/parameter_periods.csv"
+    },
+    {
+      "bytes": 53569457,
+      "path": "stages/USGS_252653080273001_history/attempt_01/observations.csv"
+    },
+    {
+      "bytes": 53165939,
+      "path": "stages/USGS_254929080170101_history/attempt_01/observations.csv"
+    },
+    {
+      "bytes": 53111632,
+      "path": "stages/USGS_253335080213501_history/attempt_01/observations.csv"
+    },
+    {
+      "bytes": 53028628,
+      "path": "stages/USGS_253256080205103_history/attempt_01/observations.csv"
+    },
+    {
+      "bytes": 52982314,
+      "path": "stages/USGS_254157080213800_history/attempt_01/observations.csv"
+    },
+    {
+      "bytes": 52498269,
+      "path": "stages/USGS_255358080114102_history/attempt_01/observations.csv"
+    }
+  ],
+  "raw_observation_bytes": 677491160,
+  "total_bytes": 773142854
+}

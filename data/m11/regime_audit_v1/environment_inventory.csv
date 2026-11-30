@@ -1,0 +1,12 @@
+site_id,region,site_name,environment,environment_evidence,salinity_position,temperature_position,placement_compatible,pool_key,exact_depth_verified,days,pairs,official_near_bottom_compatible,status,reason,original_replayed,persistence_only_targets
+USGS-02286328,north_biscayne,"C-8 CANAL AT NE 135 ST AT NORTH MIAMI, FL",canal,name_hint,top,top,True,,False,365,364,False,evaluated,,True,
+USGS-02290709,central_south_biscayne,10B BLACK CREEK CANAL AT OLD CUTLER RD NR GOULDS,canal,name_hint,top,top,True,,False,358,356,False,evaluated,,False,salinity
+USGS-252653080273001,central_south_biscayne,"FLORIDA CITY CANAL NR FIRE STATION IN HOMESTEAD,FL",canal,name_hint,unspecified,unspecified,False,,False,365,364,False,evaluated,,True,
+USGS-252654080220201,central_south_biscayne,"FLORIDA CITY CANAL NR SW 117TH AVE IN HOMESTEAD,FL",canal,name_hint,unspecified,unspecified,False,,False,365,364,False,evaluated,,True,
+USGS-253256080205103,central_south_biscayne,"BLACK CREEK CANAL UPSTREAM OF S-21 AT MIAMI, FL",canal,name_hint,unspecified,unspecified,False,,False,364,362,False,evaluated,,True,
+USGS-253335080213501,central_south_biscayne,G -3967,groundwater,name_hint,unspecified,unspecified,False,,False,363,361,False,evaluated,,True,
+USGS-254157080213800,central_south_biscayne,"SNAPPER CREEK NO.5 ABV WATER PIPE NR S. MIAMI, FL",canal,name_hint,lower,lower,True,,False,365,364,False,evaluated,,True,
+USGS-254838080155301,north_biscayne,"MIAMI CANAL UPSTREAM OF S-26 AT MIAMI, FL",canal,name_hint,unspecified,unspecified,False,,False,355,352,False,evaluated,,True,
+USGS-254929080170101,north_biscayne,"MIAMI CANAL UPSTREAM OF S-26 AT MIAMI SPRINGS, FL",canal,name_hint,unspecified,unspecified,False,,False,365,364,False,evaluated,,False,salinity
+USGS-255242080110901,north_biscayne,"C-8 CANAL UPSTREAM OF S-28 AT NORTH MIAMI, FL",canal,name_hint,unspecified,unspecified,False,,False,365,364,False,evaluated,,True,
+USGS-255358080114102,north_biscayne,G  -3601I,groundwater,name_hint,unspecified,unspecified,False,,False,362,361,False,evaluated,,True,

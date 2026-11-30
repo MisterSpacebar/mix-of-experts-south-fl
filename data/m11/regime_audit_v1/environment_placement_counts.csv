@@ -1,0 +1,8 @@
+region,environment,salinity_position,temperature_position,n_sites,sites,status
+central_south_biscayne,canal,lower,lower,1,USGS-254157080213800,descriptive_only
+central_south_biscayne,canal,top,top,1,USGS-02290709,descriptive_only
+central_south_biscayne,canal,unspecified,unspecified,3,USGS-252653080273001;USGS-252654080220201;USGS-253256080205103,descriptive_only
+central_south_biscayne,groundwater,unspecified,unspecified,1,USGS-253335080213501,descriptive_only
+north_biscayne,canal,top,top,1,USGS-02286328,descriptive_only
+north_biscayne,canal,unspecified,unspecified,3,USGS-254838080155301;USGS-254929080170101;USGS-255242080110901,descriptive_only
+north_biscayne,groundwater,unspecified,unspecified,1,USGS-255358080114102,descriptive_only
