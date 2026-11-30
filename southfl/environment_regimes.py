@@ -35,7 +35,7 @@ def scope(row,positions):
     a,b=(placement(positions.get(c,"")) for c in ("salinity","water_temperature"))
     return dict(environment=env,environment_evidence=evidence,salinity_position=a,
                 temperature_position=b,placement_compatible=a==b and a!="unspecified",
-                pool_key=env+":"+a if evidence=="source_type" and a==b and a!="unspecified" else "",
+                pool_key=env+":"+a if evidence=="source_type" and a==b and a in ("top","lower","near bottom","bottom","near surface","surface") else "",
                 exact_depth_verified=False)
 
 def correlation(a,b):

@@ -338,6 +338,14 @@ See [M11 runbook](docs/M11_BISCAYNE_PIPELINE.md). One resumable acquisition and 
 python scripts/run_m11_biscayne.py --execute --resume --out data/m11/biscayne_v1
 ```
 
+## M11.5–6 — offline regime audit and acquisition hardening
+
+See [runbook](docs/M11_REGIMES_AND_ACQUISITION.md). No new acquisition required.
+
+```powershell
+python scripts/run_m11_regime_audit.py --verify-raw --out data/m11/regime_audit_v1
+```
+
 ## Documentation
 
 - [18-dataset source catalog](catalog/datasets.json)

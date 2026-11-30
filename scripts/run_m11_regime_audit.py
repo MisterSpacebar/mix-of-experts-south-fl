@@ -44,7 +44,7 @@ def run(root,out,verify_raw=False):
     if not inv or not plan: raise ValueError("completed inventory and plan required")
     inventory={r["site_id"]:r for r in read_csv(inv/"stations.csv") if r["dataset_id"]=="usgs_water"}
     shortlist={r["site_id"]:r for r in read_csv(plan/"shortlist.csv")}
-    sites=[]; preds=[]; fits={}; redundancy=[]; lineage={}; cohorts=defaultdict(list)
+    sites=[]; preds=[]; fits={}; redundancy=[]; lineage={}; cohorts=defaultdict(list); hints=defaultdict(list)
     for key in sorted(state["stages"]):
         if not key.endswith("_daily"): continue
         base=key.removesuffix("_daily")
@@ -63,6 +63,7 @@ def run(root,out,verify_raw=False):
         # unit/statistic and chronology are independently required.
         if meta["pool_key"]:
             cohorts[region,meta["pool_key"]].append(site)
+        hints[region,meta["environment"],meta["salinity_position"],meta["temperature_position"]].append(site)
         layer=completed(root,state,region+"_layers",verify_raw)
         original=None; original_rows=[]
         if layer:
@@ -78,7 +79,7 @@ def run(root,out,verify_raw=False):
         if original:
             expected={(x["date"],x["concept"]):x for x in original_rows}
             replay=[x for x in pr if x["model"]=="original_fcm"]
-            if len(replay)!=len(expected) or any(not isclose(x["prediction"],float(expected[x["date"],x["concept"]]["fcm"]),abs_tol=1e-8,rel_tol=1e-10) for x in replay):
+            if len(replay)!=len(expected) or any(not isclose(x["prediction"],float(expected[x["date"],x["concept"]]["fcm"]),abs_tol=1e-8,rel_tol=1e-10) or not isclose(x["actual"],float(expected[x["date"],x["concept"]]["actual"]),abs_tol=1e-8,rel_tol=1e-10) for x in replay):
                 raise ValueError("original FCM replay mismatch")
             for x in replay:
                 ref=expected[x["date"],x["concept"]]
@@ -128,6 +129,7 @@ def run(root,out,verify_raw=False):
                      status="requires_full_readiness_audit" if len(v)>=4 else "insufficient_sites")
                 for (r,k),v in sorted(cohorts.items())]
     export("cohort_candidates.csv",candidates,["region","scope","n_sites","status"])
+    export("environment_placement_counts.csv",[dict(region=r,environment=e,salinity_position=a,temperature_position=b,n_sites=len(v),sites=";".join(v),status="descriptive_only") for (r,e,a,b),v in sorted(hints.items())],["region","environment","n_sites"])
     save(out/"models.json",fits)
     # Compact storage inventory; no destructive migration of frozen inputs.
     sizes=[(f.stat().st_size,f.relative_to(root).as_posix()) for f in root.rglob("*") if f.is_file()]

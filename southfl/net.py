@@ -49,7 +49,7 @@ def _record_rate(headers,status):
             record[key]=value
     state["remaining"]=record.get("X-RateLimit-Remaining",state["remaining"])
     p=Path(state["path"]); p.parent.mkdir(parents=True,exist_ok=True)
-    with p.open("a",encoding="utf-8") as f: f.write(json.dumps(record)+"\\n")
+    with p.open("a",encoding="utf-8") as f: f.write(json.dumps(record)+"\n")
 
 MAX_BYTES=18_000_000
 USGS_API_HOST="api.waterdata.usgs.gov"
