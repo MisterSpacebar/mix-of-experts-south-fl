@@ -28,7 +28,7 @@ def official_location(raw,site):
     f=features[0]; p=f["properties"]
     if str(f.get("id") or p.get("monitoring_location_id"))!=site: raise ValueError("USGS location identity mismatch")
     coords=f["geometry"]["coordinates"]
-    kind=p.get("site_type_code") or p.get("monitoring_location_type") or p.get("site_type") or ""
+    kind=p.get("site_type_code") or p.get("monitoring_location_type") or p.get("site_type") or p.get("site_type_description") or ""
     if isinstance(kind,dict): kind=kind.get("code") or kind.get("name") or ""
     return dict(site_id=site,site_name=p.get("monitoring_location_name",site),latitude=float(coords[1]),
                 longitude=float(coords[0]),location_type=str(kind))
@@ -88,6 +88,9 @@ def execute(prepared,raw,excluded,offline=False):
             raise ValueError("offline USGS branch requires completed external checkpoint")
         from .regional_pipeline import Stages
         Stages(root,state["config"],True).verify_all()
+        expected=[sha(prepared/"stations.csv"),sha(prepared/"parameter_periods.csv")]
+        if [x["sha256"] for x in state["config"]["inventory"]]!=expected:
+            raise ValueError("external USGS inventory differs from frozen selection")
     else:
         run_regional(root,config,True,(prepared/"stations.csv",prepared/"parameter_periods.csv"),
                      raw/"usgs_window_cache")
@@ -105,7 +108,7 @@ def compact(out,root,final):
         if v["status"]!="complete" or not key.endswith(("_cohort","_layers","_regional","_mixture","_atlas","_daily")): continue
         src=root/v["path"]; dst=out/key
         shutil.copytree(src,dst)
-    shutil.copytree(final,out/"integration")
+    shutil.copytree(final,out/"integration",ignore=shutil.ignore_patterns("atlas.html"))
     save(out/"external_lineage.json",dict(external_root=str(root),checkpoint_sha256=sha(root/"checkpoint.json"),
                 integration_manifest_sha256=sha(final/"manifest.json"),raw_bytes_not_copied=True))
     return True

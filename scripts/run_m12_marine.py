@@ -6,6 +6,7 @@ import sys
 from collections import defaultdict
 from html import escape
 from pathlib import Path
+from datetime import date,timedelta
 from statistics import mean
 from math import sqrt
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
@@ -88,7 +89,8 @@ def previous_registry():
             reg.append(dict(expert_id="m11:"+site+":"+k,bundle="m11_residual",site_id=site,region=i["region"],
                             environment=i["environment"],environment_evidence=i["environment_evidence"],
                             kind="residual_component",level="station",concepts=json.dumps(v["concepts"]),
-                            status="retrospective_exploratory",source=str(AUDIT/"models.json"),source_selector=json.dumps([site,k]),deployable="False"))
+                            status="retrospective_exploratory",source=str(AUDIT/"models.json"),source_selector=json.dumps([site,k]),
+                            alias_of=("m11:"+site+":residual_bounded" if k=="residual_no_conductance" and models[k]==models["residual_bounded"] else ""),deployable="False"))
         reg.append(dict(expert_id="m11:"+site+":residual_blend",bundle="m11_residual",site_id=site,region=i["region"],
                         kind="mixture",level="station",concepts=json.dumps(models["residual_bounded"]["concepts"]),
                         status="retrospective_exploratory",source=str(AUDIT/"models.json"),source_selector=json.dumps([site,"residual_bounded"]),deployable="False"))
@@ -164,7 +166,8 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
             for k,v in models.get("residual",{}).items():
                 registry.append(dict(expert_id="m12:"+site+":"+k,bundle="m12_marine",site_id=site,region=s["region"],
                      environment=s["environment"],kind="residual_component",level="station",concepts=json.dumps(v["concepts"]),
-                     status="retrospective_station_fit",source=str(r/"models.json"),source_selector=json.dumps(["residual",k]),deployable="False"))
+                     status="retrospective_station_fit",source=str(r/"models.json"),source_selector=json.dumps(["residual",k]),
+                     alias_of=("m12:"+site+":residual_bounded" if k=="residual_no_conductance" and v==models["residual"]["residual_bounded"] else ""),deployable="False"))
             if models:
                 for k,kind,selector in (("persistence","persistence",[]),("residual_blend","mixture",["residual","residual_bounded"])):
                     registry.append(dict(expert_id="m12:"+site+":"+k,bundle="m12_marine",site_id=site,region=s["region"],
@@ -179,14 +182,14 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
                 if c in ("air_temperature","air_pressure"): cat,sub="oceanography","meteorological_forcing"
                 cov.append(dict(site_id=site,region=s["region"],environment=s["environment"],concept=c,category=cat,
                                 subcategory=sub,status=m["status"],regional_pooling=False))
-        usgs_folds=0; usgs_registry=0
+        usgs_folds=0; usgs_registry=0; usgs_sites=0
         if usgs_compact:
             for x in read_csv(usgs_compact/"integration"/"expert_registry.csv"):
                 if x["bundle"]=="m10_west": continue
                 x.update(bundle="m12_usgs_"+x["bundle"],environment="estuary",environment_evidence="source_type")
                 registry.append(x); usgs_registry+=1
             for a in usgs_compact.glob("*_atlas/manifest.json"):
-                usgs_folds+=json_at(a)["n_regional_holdout_folds"]
+                am=json_at(a); usgs_folds+=am["n_regional_holdout_folds"]; usgs_sites+=am["n_observed_stations"]
         if len({x["expert_id"] for x in registry})!=len(registry): raise ValueError("duplicate expert IDs")
         metrics,paired=score(preds)
         export(p/"expert_registry.csv",registry); export(p/"station_inventory.csv",inventory)
@@ -203,13 +206,13 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
               "<h2>Native-unit matched performance</h2>",table(["Site","Concept","Unit","Model","MAE","Persistence MAE"],[[x[k] for k in ("site_id","concept","unit","model","mae","persistence_mae")] for x in metrics]),"</html>"]
         (p/"atlas.html").write_text("\n".join(html),encoding="utf-8")
         if usgs_compact:
-            export(p/"usgs_regional_policy_metrics.csv",read_csv(usgs_compact/"integration"/"regional_policy_metrics.csv"))
+            export(p/"usgs_regional_policy_metrics.csv",[x for x in read_csv(usgs_compact/"integration"/"regional_policy_metrics.csv") if x["bundle"]!="m10_west"],["bundle","concept","policy","scope","mae","persistence_mae"])
             # Link to a compact local registry instead of external HTML links.
             html.insert(-1,'<p><a href="'+escape(Path(os.path.relpath(usgs_compact/"integration"/"expert_registry.csv",p)).as_posix(),quote=True)+'">USGS estuary evidence registry</a></p>')
-            (p/"atlas.html").write_text("\\n".join(html),encoding="utf-8")
+            (p/"atlas.html").write_text("\n".join(html),encoding="utf-8")
         report=dict(n_candidates=len(inventory),n_evaluated=sum(x["status"]=="evaluated" for x in inventory),
                     n_registry_entries=len(registry),n_marine_registry_entries=sum(x.get("bundle")=="m12_marine" for x in registry),
-                    n_predictions=len(preds),n_metrics=len(metrics),n_regional_fits=usgs_folds,n_usgs_registry_entries=usgs_registry,
+                    n_predictions=len(preds),n_metrics=len(metrics),n_regional_fits=usgs_folds,n_usgs_registry_entries=usgs_registry,n_usgs_observed_sites=usgs_sites,
                     no_deployment=True,physical_connectivity_verified=False,historical_depth_verified=False,
                     test_based_selection=False,source_lineage=lineage,raw_bytes=sum(x["bytes"] for x in raw_records.values()),
                     outputs_sha256={f.name:sha(f) for f in p.iterdir() if f.is_file()})
@@ -217,13 +220,53 @@ def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Ar
         return report
     p=st.run("integration",integrate,dependencies=deps)
     report=json_at(p/"manifest.json")
-    lines=["# M12 — NOAA coastal and marine archive expansion","",f"{report['n_evaluated']} evaluated sites of {report['n_candidates']} candidates; {report['n_registry_entries']} registry entries.",
-           f"{report['n_predictions']} prediction rows; {report['n_metrics']} metrics; {report[\'n_regional_fits\']} authorized USGS regional holdout folds.",
+    lines=["# M12 — NOAA coastal and marine archive expansion","",f"{report['n_evaluated']} evaluated NOAA sites of {report['n_candidates']} candidates; {report['n_registry_entries']} registry entries.",
+           f"{report['n_predictions']} prediction rows; {report['n_metrics']} metrics; {report[\'n_regional_fits\']} USGS regional holdout folds; {report['n_usgs_observed_sites']} USGS observed sites.",
            "Observed physical oceanography, not coral-health forecasts. Historical depth/site equivalence not verified.",
            "",f"[Evidence atlas]({(p/'atlas.html').relative_to(out).as_posix()})","",
            "NPS/FDEP/SFWMD and direct ecological sources remain cataloged leads, not acquired data."]
     (out/"INDEX.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     return report
+
+def infer(out,site,target_date,concept,policy):
+    """Archive-only replay of evaluated NOAA or M11 residual experts."""
+    if policy not in ("persistence","residual_bounded","residual_unbounded","residual_no_conductance","residual_blend"):
+        raise ValueError("unknown archive-only residual policy")
+    out=Path(out)
+    from scripts.run_m11_regime_audit import completed
+    if site.startswith("NOAA-"):
+        state=json_at(out/"checkpoint.json")
+        matches=[(k,out/v["path"]) for k,v in state["stages"].items()
+                 if v["status"]=="complete" and k.startswith(("coops_","ndbc_")) and
+                 json_at(out/v["path"]/"manifest.json")["site_id"]==site]
+        if len(matches)!=1: raise ValueError("unknown NOAA station")
+        key,p=matches[0]
+        completed(out,state,key)
+        m=json_at(p/"manifest.json"); rows=read_csv(p/"daily.csv")
+        models=json_at(p/"models.json").get("residual",{}); units=m.get("units",{})
+    else:
+        previous_registry()
+        state=json_at(M11/"checkpoint.json")
+        p=completed(M11,state,site.replace("-","_")+"_daily")
+        if p is None: raise ValueError("unknown M11 residual station")
+        rows=read_csv(p/("m11_"+site.replace("-","_")+".csv"))
+        models=json_at(AUDIT/"models.json")[site]
+        ready=read_csv(p/"panel_readiness.csv")[0]
+        units=dict(x.split("=",1) for x in ready["concept_units"].split(";"))
+    if not models: raise ValueError("no evaluated residual model")
+    m=models["residual_bounded" if policy in ("persistence","residual_blend") else policy]
+    cs=m["concepts"]
+    if concept not in cs: raise ValueError("unknown concept")
+    d=date.fromisoformat(target_date); previous=(d-timedelta(days=1)).isoformat()
+    if not m["validation_end"]<target_date<=max(r["date"] for r in rows):
+        raise ValueError("outside archived holdout window")
+    state=next((r for r in rows if r["date"]==previous),None)
+    if state is None: raise ValueError("missing previous-day observation; abstain")
+    x=[float(state[c]) for c in cs]; j=cs.index(concept)
+    v=x if policy=="persistence" else predict(m,x,policy=="residual_blend")
+    return dict(site_id=site,date=target_date,state_date=previous,concept=concept,unit=units[concept],
+                policy=policy,prediction=v[j],persistence=x[j],research_only=True,as_issued_verified=False)
+
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -232,7 +275,11 @@ def main():
     p.add_argument("--execute",action="store_true"); p.add_argument("--resume",action="store_true")
     p.add_argument("--include-usgs",action="store_true",help="Also run bounded USGS estuary replication using existing M11 inventory")
     p.add_argument("--offline",action="store_true",help="Require all external raw responses already cached")
+    p.add_argument("--query",nargs=3,metavar=("SITE","DATE","CONCEPT"))
+    p.add_argument("--policy",default="persistence")
     a=p.parse_args()
+    if a.query:
+        print(json.dumps(infer(a.out,*a.query,a.policy),indent=2)); return
     if not a.execute and not a.offline:
         print(json.dumps(dict(start=START,end=END,candidates=STATIONS),indent=2)); return
     r=run(a.out,a.raw,a.resume,a.offline,include_usgs=a.include_usgs)

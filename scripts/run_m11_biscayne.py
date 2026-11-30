@@ -226,7 +226,7 @@ def run(out,config,resume=False,inventory=None,window_cache=None):
     final=st.run("integration",lambda p:integration(p,bundles,findings),dependencies=integrated_deps)
     report=json_at(final/"manifest.json")
     # Root summary is derived from immutable stage checkpoints; safe to recreate.
-    lines=["# M11 — Biscayne Bay independent regional replication","",
+    lines=["# "+("M11 — Biscayne Bay independent regional replication" if config["protocol"]=="m11_frozen_m10_v1" else "M12 — USGS estuary replication"),"",
            f"Frozen observation window: {config['start']} to {config['end']}.",
            f"Planned {len(grouped)} stations, {len(tasks)} series, {request_count(tasks)} historical series-window requests.",
            f"Integrated {report['n_bundles']} bundles (including M10 west); {report['n_registry_entries']} registry entries.",

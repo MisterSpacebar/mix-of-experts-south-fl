@@ -193,13 +193,20 @@ def acquire_station(station,archive):
         if not meta or not 23<=meta["latitude"]<=27 or not -84<=meta["longitude"]<=-79:
             return dict(site_id=site,status="metadata_not_verified",station=station),[],[],{}
         url="https://www.ndbc.noaa.gov/data/historical/stdmet/"+sid.lower()+"h2025.txt.gz"
-        data=archive.read(url,ndbc_rows)
+        try:
+            data=archive.read(url,ndbc_rows)
+        except AcquisitionError as exc:
+            if not str(exc).startswith("HTTP 404 "): raise
+            return dict(site_id=site,station=station,metadata=meta,status="annual_archive_not_found",source_url=url),[],[],{}
         for code in station["core"]+station["optional"]:
             d=daily(data.get(code,[]),18)
             pilot[code]=sum(k<="2025-01-14" for k in d)
             if pilot[code]<7: continue
             c,u,*_=NDBC[code]; cs.append(c); units[c]=u; series[c]=d
     core=[(COOPS if source=="coops" else NDBC)[c][0] for c in station["core"]]
+    if source=="ndbc" and set(core)<=set(cs):
+        joint=sum(d<="2025-01-14" for d in set.intersection(*(set(series[c]) for c in core)))
+        if joint<7: cs=[]
     report=dict(site_id=site,station=station,metadata=meta,pilot_complete_days=pilot,units=units,
                 historical_sensor_depth_verified=False,regional_pooling_authorized=False,
                 qa="CO-OPS zero flags, verified levels; NDBC historical archive sentinels and range screen")
