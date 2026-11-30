@@ -1,0 +1,211 @@
+"""M12: resumable coastal and marine research expansion, external raw archive."""
+import argparse
+import json
+import os
+import sys
+from collections import defaultdict
+from html import escape
+from pathlib import Path
+from statistics import mean
+from math import sqrt
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from southfl.marine_sources import Archive,STATIONS,START,END,acquire_station
+from southfl.regional_pipeline import Stages,sha,save,json_at
+from southfl.audit import read_csv
+from southfl.net import write_csv
+from southfl.fcm_model import fit_preview,NotReadyError
+from southfl.environment_regimes import experiment,predict,partitions
+from southfl.regional_fcm import paired_block
+from southfl.temporal_integrity import verify_historical_hash
+from visuals.hierarchy import classify
+
+M11=Path("data/m11/biscayne_v1")
+AUDIT=Path("data/m11/regime_audit_v1")
+REGIONS=["florida_bay","upper_keys","middle_keys","lower_keys","dry_tortugas"]
+# Catalog entries are access leads, never acquired observations.
+LEADS=[
+ ("NPS","Florida Bay Monitoring Program","https://www.nps.gov/ever/learn/nature/flbaymon.htm","salinity;temperature;water level;rainfall","continuous network; archive export not implemented"),
+ ("FDEP","Aquatic Preserve continuous monitoring","https://data.florida-seacar.org/programs/details/10004","salinity;temperature;DO;pH;turbidity","15-minute program; agency export adapter pending"),
+ ("SFWMD","DBHYDRO","https://sfwmd.gov/science-data/dbhydro","salinity;hydrology;water quality","source-specific export and QA pending"),
+ ("FKNMS/FIU","Water Quality Monitoring Project","https://gis.myfwc.com/FKNMS_WQPP/waterqualitymonitoring.htm","nutrients;salinity;DO;chlorophyll","monthly/quarterly surveys; not daily FCM targets"),
+ ("NOAA","Sanctuary monitoring programs","https://sanctuaries.noaa.gov/science/monitoring/mi_fknms.html","coral condition;reef temperature;physical monitoring","direct ecological and reef-depth observations not acquired"),
+]
+def export(p,rows,fields=None):
+    write_csv(p,rows,fields or list(dict.fromkeys(k for r in rows for k in r)) or ["status"])
+
+def evaluate(rows,cs):
+    try: original=fit_preview(rows,cs)
+    except NotReadyError: original=None
+    models,preds,corr=experiment(rows,cs,original)
+    if original:
+        for p in original["predictions"]:
+            preds.append(dict(date=p["date"],concept=p["concept"],model="original_self_ar",
+                              actual=p["actual"],previous=p["persistence"],prediction=p["self_ar"]))
+    return dict(residual=models,original=original),preds
+
+def score(preds):
+    groups=defaultdict(list)
+    for p in preds: groups[p["site_id"],p["concept"],p["model"]].append(p)
+    metrics=[]; paired=[]
+    for (site,c,m),rows in sorted(groups.items()):
+        errors=[r["prediction"]-r["actual"] for r in rows]
+        pm=mean(abs(r["previous"]-r["actual"]) for r in rows)
+        mae=mean(map(abs,errors))
+        metrics.append(dict(site_id=site,concept=c,unit=rows[0]["unit"],model=m,n=len(rows),
+                           mae=mae,rmse=sqrt(mean(e*e for e in errors)),persistence_mae=pm,delta_mae=mae-pm))
+        for b in ("persistence",{"activation_ablation":"original_fcm","residual_blend":"residual_bounded",
+                                "residual_no_conductance":"residual_bounded"}.get(m)):
+            if not b or b==m or (site,c,b) not in groups: continue
+            lookup={r["date"]:r for r in groups[site,c,b]}
+            if set(lookup)!={r["date"] for r in rows}: raise ValueError("unmatched contrast")
+            prs=[dict(site_id=site,date=r["date"],concept=c,actual=r["actual"],
+                      regional_fcm=r["prediction"],persistence=lookup[r["date"]]["prediction"]) for r in rows]
+            delta=mean(abs(r["regional_fcm"]-r["actual"])-abs(r["persistence"]-r["actual"]) for r in prs)
+            q=dict(site_id=site,concept=c,model=m,baseline=b,n=len(prs),delta_mae=delta,ci_low="",ci_high="")
+            try:
+                ci=paired_block(prs,"persistence",7,2000); q.update(ci_low=ci["ci_low"],ci_high=ci["ci_high"])
+            except ValueError: pass
+            paired.append(q)
+    return metrics,paired
+
+def previous_registry():
+    cp=json_at(M11/"checkpoint.json")
+    p=M11/cp["stages"]["integration"]["path"]
+    from scripts.run_m11_regime_audit import completed
+    if completed(M11,cp,"integration")!=p: raise ValueError("M11 integration missing")
+    m=json_at(AUDIT/"manifest.json")
+    verify_historical_hash(M11/"checkpoint.json",m["checkpoint_sha256"])
+    for f,h in m["outputs_sha256"].items(): verify_historical_hash(AUDIT/f,h)
+    reg=read_csv(p/"expert_registry.csv")
+    inv={r["site_id"]:r for r in read_csv(AUDIT/"environment_inventory.csv")}
+    for r in reg:
+        if r["site_id"] in inv:
+            i=inv[r["site_id"]]; r.update(environment=i["environment"],environment_evidence=i["environment_evidence"],
+                                           sensor_placement=i["salinity_position"]+"/"+i["temperature_position"])
+    for site,models in json_at(AUDIT/"models.json").items():
+        i=inv[site]
+        for k,v in models.items():
+            reg.append(dict(expert_id="m11:"+site+":"+k,bundle="m11_residual",site_id=site,region=i["region"],
+                            environment=i["environment"],environment_evidence=i["environment_evidence"],
+                            kind="residual_component",level="station",concepts=json.dumps(v["concepts"]),
+                            status="retrospective_exploratory",source=str(AUDIT/"models.json"),source_selector=json.dumps([site,k]),deployable="False"))
+        reg.append(dict(expert_id="m11:"+site+":residual_blend",bundle="m11_residual",site_id=site,region=i["region"],
+                        kind="mixture",level="station",concepts=json.dumps(models["residual_bounded"]["concepts"]),
+                        status="retrospective_exploratory",source=str(AUDIT/"models.json"),source_selector=json.dumps([site,"residual_bounded"]),deployable="False"))
+    return reg,dict(m11_checkpoint_sha256=sha(M11/"checkpoint.json"),m11_registry_sha256=sha(p/"expert_registry.csv"),
+                    m11_audit_manifest_sha256=sha(AUDIT/"manifest.json")),p
+
+def run(out,raw,resume=False,offline=False,station_specs=None,archive_factory=Archive):
+    out,raw=Path(out),Path(raw)
+    if raw.resolve().is_relative_to(out.resolve()) or out.resolve().is_relative_to(raw.resolve()):
+        raise ValueError("raw and tracked output roots must be separate")
+    specs=STATIONS if station_specs is None else station_specs
+    prior,lineage,prior_atlas=previous_registry()
+    st=Stages(out,dict(protocol="m12_noaa_archive_2025_v1",start=START,end=END,stations=specs,
+                       raw_root=str(raw),**lineage),resume)
+    st.verify_all()
+    roots=[]; deps=[]
+    for spec in specs:
+        key=spec["source"]+"_"+spec["id"]
+        def station_stage(p):
+            archive=archive_factory(raw,offline=offline)
+            report,rows,cs,units=acquire_station(spec,archive)
+            p.mkdir(parents=True)
+            report["raw_records"]=list(archive.records.values())
+            export(p/"daily.csv",rows,["date","site_id",*cs,*["n_"+c for c in cs]])
+            preds=[]; models={}
+            if report["status"]=="observed_panel":
+                try:
+                    models,preds=evaluate(rows,cs); report["status"]="evaluated"
+                except ValueError as exc:
+                    if "insufficient observed chronological pairs" not in str(exc): raise
+                    report.update(status="insufficient_pairs",reason=str(exc))
+            preds=[dict(site_id=report["site_id"],region=spec["region"],unit=units[r["concept"]],**r) for r in preds]
+            save(p/"models.json",models); export(p/"predictions.csv",preds)
+            save(p/"manifest.json",report)
+            return report
+        p=st.run(key,station_stage)
+        # Reuse verifies compact files plus the referenced raw bytes; no live calls.
+        for m in json_at(p/"manifest.json")["raw_records"]:
+            rp=raw/m["cache_key"]
+            if json_at(rp/"manifest.json")!=m or sha(rp/"response.bin")!=m["sha256"]:
+                raise ValueError("external raw archive drift")
+        roots.append(p); deps.append(key)
+    def integrate(p):
+        p.mkdir(parents=True)
+        inventory=[]; preds=[]; registry=list(prior); cov=[]; raw_records={}
+        for r in roots:
+            m=json_at(r/"manifest.json"); s=m["station"]; site=m["site_id"]
+            inventory.append(dict(site_id=site,source=s["source"],region=s["region"],environment=s["environment"],
+                                  status=m["status"],complete_days=m.get("complete_days",0),
+                                  concepts=";".join(m.get("concepts",[])),pooling="not_authorized",
+                                  pilot=json.dumps(m.get("pilot_complete_days",{})),metadata=json.dumps(m.get("metadata",{}))))
+            for a in m["raw_records"]: raw_records[a["cache_key"]]=a
+            rows=read_csv(r/"predictions.csv")
+            for x in rows:
+                if "prediction" not in x: continue
+                preds.append({**x,**{k:float(x[k]) for k in ("actual","previous","prediction")}})
+            models=json_at(r/"models.json")
+            for k,v in models.get("residual",{}).items():
+                registry.append(dict(expert_id="m12:"+site+":"+k,bundle="m12_marine",site_id=site,region=s["region"],
+                     environment=s["environment"],kind="residual_component",level="station",concepts=json.dumps(v["concepts"]),
+                     status="retrospective_station_fit",source=str(r/"models.json"),source_selector=json.dumps(["residual",k]),deployable="False"))
+            if models:
+                for k,kind,selector in (("persistence","persistence",[]),("residual_blend","mixture",["residual","residual_bounded"])):
+                    registry.append(dict(expert_id="m12:"+site+":"+k,bundle="m12_marine",site_id=site,region=s["region"],
+                         environment=s["environment"],kind=kind,level="station",concepts=json.dumps(m["concepts"]),
+                         status="retrospective_policy",source=str(r/"models.json"),source_selector=json.dumps(selector),deployable="False"))
+                if models.get("original"):
+                    registry.append(dict(expert_id="m12:"+site+":original_fcm",bundle="m12_marine",site_id=site,region=s["region"],
+                        environment=s["environment"],kind="station_fcm",level="station",concepts=json.dumps(m["concepts"]),
+                        status="retrospective_station_fit",source=str(r/"models.json"),source_selector=json.dumps(["original"]),deployable="False"))
+            for c in m.get("concepts",[]):
+                cat,sub=classify(c)
+                if c in ("air_temperature","air_pressure"): cat,sub="oceanography","meteorological_forcing"
+                cov.append(dict(site_id=site,region=s["region"],environment=s["environment"],concept=c,category=cat,
+                                subcategory=sub,status=m["status"],regional_pooling=False))
+        if len({x["expert_id"] for x in registry})!=len(registry): raise ValueError("duplicate expert IDs")
+        metrics,paired=score(preds)
+        export(p/"expert_registry.csv",registry); export(p/"station_inventory.csv",inventory)
+        export(p/"concept_coverage.csv",cov); export(p/"metrics.csv",metrics); export(p/"paired_comparisons.csv",paired)
+        export(p/"source_leads.csv",[dict(agency=a,program=b,url=c,concepts=d,status=e) for a,b,c,d,e in LEADS])
+        save(p/"raw_manifest.json",dict(records=list(raw_records.values()),raw_root=str(raw),total_bytes=sum(x["bytes"] for x in raw_records.values())))
+        def table(headers,rows):
+            return "<table><tr>"+"".join("<th>"+escape(str(h))+"</th>" for h in headers)+"</tr>"+"".join("<tr>"+"".join("<td>"+escape(str(v))+"</td>" for v in row)+"</tr>" for row in rows)+"</table>"
+        html=["<!doctype html><html lang='en'><meta charset='utf-8'><title>M12 marine evidence</title>",
+              "<style>body{font:15px system-ui;margin:32px;color:#18324b}td,th{padding:8px;border:1px solid #abc}table{border-collapse:collapse}</style>",
+              "<h1>M12 — coastal and marine evidence</h1><p>Station-local research; no cross-site physical connectivity or reef health inference.</p>",
+              '<p><a href="'+escape(Path(os.path.relpath(prior_atlas/"atlas.html",p)).as_posix(),quote=True)+'">M10/M11 atlas</a> · <a href="expert_registry.csv">Integrated registry</a> · <a href="source_leads.csv">Outstanding source programs</a></p>',
+              table(["Site","Region","Environment","Status","Complete days"],[[x[k] for k in ("site_id","region","environment","status","complete_days")] for x in inventory]),
+              "<h2>Native-unit matched performance</h2>",table(["Site","Concept","Unit","Model","MAE","Persistence MAE"],[[x[k] for k in ("site_id","concept","unit","model","mae","persistence_mae")] for x in metrics]),"</html>"]
+        (p/"atlas.html").write_text("\n".join(html),encoding="utf-8")
+        report=dict(n_candidates=len(inventory),n_evaluated=sum(x["status"]=="evaluated" for x in inventory),
+                    n_registry_entries=len(registry),n_marine_registry_entries=sum(x.get("bundle")=="m12_marine" for x in registry),
+                    n_predictions=len(preds),n_metrics=len(metrics),n_regional_fits=0,
+                    no_deployment=True,physical_connectivity_verified=False,historical_depth_verified=False,
+                    test_based_selection=False,source_lineage=lineage,raw_bytes=sum(x["bytes"] for x in raw_records.values()),
+                    outputs_sha256={f.name:sha(f) for f in p.iterdir() if f.is_file()})
+        save(p/"manifest.json",report)
+        return report
+    p=st.run("integration",integrate,dependencies=deps)
+    report=json_at(p/"manifest.json")
+    lines=["# M12 — NOAA coastal and marine archive expansion","",f"{report['n_evaluated']} evaluated sites of {report['n_candidates']} candidates; {report['n_registry_entries']} registry entries.",
+           f"{report['n_predictions']} prediction rows; {report['n_metrics']} metrics; zero authorized regional fits.",
+           "Observed physical oceanography, not coral-health forecasts. Historical depth/site equivalence not verified.",
+           "",f"[Evidence atlas]({(p/'atlas.html').relative_to(out).as_posix()})","",
+           "NPS/FDEP/SFWMD and direct ecological sources remain cataloged leads, not acquired data."]
+    (out/"INDEX.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
+    return report
+
+def main():
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--out",type=Path,default=Path("data/m12/marine_v1"))
+    p.add_argument("--raw",type=Path,default=Path("data/raw/m12_noaa_v1"))
+    p.add_argument("--execute",action="store_true"); p.add_argument("--resume",action="store_true")
+    p.add_argument("--offline",action="store_true",help="Require all external raw responses already cached")
+    a=p.parse_args()
+    if not a.execute and not a.offline:
+        print(json.dumps(dict(start=START,end=END,candidates=STATIONS),indent=2)); return
+    r=run(a.out,a.raw,a.resume,a.offline)
+    print(json.dumps(r,indent=2))
+if __name__=="__main__": main()
