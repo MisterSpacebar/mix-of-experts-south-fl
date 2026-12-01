@@ -1,5 +1,9 @@
+import csv
+import hashlib
+import json
 import tempfile
 import unittest
+from unittest.mock import patch
 from datetime import date,timedelta
 from pathlib import Path
 
@@ -86,6 +90,30 @@ class CouplingTests(unittest.TestCase):
         for i in (0,2):self.assertEqual(days[idx[i+1]]-days[idx[i]],DAY)
         g=choose_gate([{"persistence":1,"local_full":1}],[1],["persistence","local_full"])
         self.assertEqual(g,{"persistence":1.,"local_full":0.})
+
+    def test_end_to_end_synthetic_snapshot(self):
+        from southfl.m13_coupling import run
+        s,x,y,z,b=synthetic()
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            old=root/"data/m12/recovery_v1"
+            reg=old/"stages/integration/attempt_01/expert_registry.csv"
+            reg.parent.mkdir(parents=True)
+            reg.write_text("expert_id,status\nprior,trained\n",encoding="utf-8")
+            h=hashlib.sha256(reg.read_bytes()).hexdigest()
+            (old/"checkpoint.json").write_text(json.dumps({"stages":{"integration":{"files":{"expert_registry.csv":h}}}}))
+            out=root/"data/m13/result"
+            with patch("southfl.m13_coupling.load_alignment",return_value=(s,{})), \
+                 patch("southfl.m13_coupling.WINDOWS",{"synthetic":("2025-01-01","2025-06-09")}), \
+                 patch("southfl.m13_coupling.N_BOOT",8):
+                summary=run(root,root/"data/m13/alignment",out)
+            self.assertGreater(summary["coupled_eligible"],0)
+            self.assertEqual(summary["prior_registry_entries"],1)
+            self.assertTrue((out/"atlas.html").exists())
+            self.assertTrue((out/"visuals/lag_heatmap.svg").exists())
+            self.assertTrue(any((out/"visuals").glob("*_network.svg")))
+            for path,h in summary["outputs"].items():
+                self.assertEqual(hashlib.sha256((out/path).read_bytes()).hexdigest(),h)
 
     def test_committed_alignment_replay(self):
         root=Path(__file__).resolve().parents[1]

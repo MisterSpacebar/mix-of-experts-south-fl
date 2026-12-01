@@ -92,6 +92,9 @@ averaging or treating targets as independent replicates.
 `mixture_weights.csv`, prior and coupled registry CSVs, SVG/PNG figures and
 HTML atlas are generated together. The atlas includes source-coordinate
 scatter (not coastline/transport), category link counts, lag distribution,
-skill distributions, mixture weights and per-target hindcasts/edge plots.
+skill distributions, lag heatmap, mixture weights and per-target hindcasts,
+signed edge plots and directed residual predictor-row networks. Paired
+scale-free target skill differences and lag-sensitivity intervals are
+exported separately.
 The manifest records input and output digests; output index/manifest are
 not self-hashed. No newly acquired data, no fabricated observations.

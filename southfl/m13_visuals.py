@@ -34,6 +34,19 @@ def render(out,series,plans,status,predictions,metrics,edges,gates):
     for i in range(len(categories)):
         for j in range(len(categories)):ax.text(j,i,int(matrix[i,j]),ha="center",va="center")
     fig.colorbar(im,ax=ax);save(fig,"category_links",True)
+    fig,ax=plt.subplots(figsize=(8,5))
+    matrix=np.zeros((len(categories),4))
+    for p in plans:
+        for e in p["external"]:
+            a=series[e["feature"][0]].category
+            matrix[categories.index(a),(1,2,3,7).index(e["feature"][1])]+=1
+    im=ax.imshow(matrix,cmap="Blues",aspect="auto")
+    ax.set_yticks(range(len(categories)),categories)
+    ax.set_xticks(range(4),["1","2","3","7"])
+    ax.set_xlabel("Selected source lag (days)");ax.set_title("Lag heatmap by external source category")
+    for i in range(len(categories)):
+        for j in range(4):ax.text(j,i,int(matrix[i,j]),ha="center",va="center")
+    fig.colorbar(im,ax=ax);save(fig,"lag_heatmap",True)
     # Geographic station map, not a coastline or transport model.
     fig,ax=plt.subplots(figsize=(8,6))
     sites={}
@@ -100,13 +113,27 @@ def render(out,series,plans,status,predictions,metrics,edges,gates):
             ax.axvline(0,color="black",lw=.7);ax.set_xlim(-1.05,1.05)
             ax.set_xlabel("Signed standardized residual coefficient");ax.set_title("Incoming predictive links — conditional on chosen features")
             name=f"target_{i:03d}_edges";save(fig,name);links[(w,key)].append(name)
+            fig,ax=plt.subplots(figsize=(10,max(3,.6*len(ee)+1)))
+            ax.set_xlim(0,1);ax.set_ylim(-.06,1.06);ax.axis("off")
+            ax.text(.82,.5,key,ha="center",va="center",fontsize=8,
+                    bbox=dict(boxstyle="round",fc="#e8f3fa",ec="#1767a5"))
+            for j,e in enumerate(ee):
+                y=1-(j+1)/(len(ee)+1)
+                color="#1767a5" if e["weight"]>=0 else "#b64838"
+                ax.text(.18,y,e["source"]+"\n"+str(e["lag"])+"d "+e["mode"],ha="center",va="center",fontsize=7,
+                        bbox=dict(boxstyle="round",fc="white",ec=color))
+                ax.annotate("",xy=(.68,.5),xytext=(.36,y),arrowprops=dict(arrowstyle="->",color=color,
+                            lw=.5+2*abs(e["weight"]),alpha=.75))
+                ax.text(.42,y,f'{e["weight"]:+.2f}',fontsize=7,color=color)
+            ax.set_title("Directed residual predictor row — not causal transport")
+            name=f"target_{i:03d}_network";save(fig,name);links[(w,key)].append(name)
     esc=html.escape
     h=['<!doctype html><html><head><meta charset="utf-8"><title>M13 evidence atlas</title>',
        '<style>body{font:15px system-ui;max-width:1150px;margin:35px auto;padding:0 20px;color:#172c40}table{border-collapse:collapse;width:100%}td,th{padding:7px;border-bottom:1px solid #ddd;text-align:left}img{max-width:100%;height:auto}a{color:#175c91}</style></head><body>',
        '<h1>M13: South Florida coupled ecosystem evidence</h1>',
        '<p>Retrospective, target-specific daily predictors. No causal transport, ecological health, prospective deployment or cross-station level pooling. Conditional bootstrap intervals are exploratory, not multiplicity-adjusted.</p>',
-       '<p><a href="prior_expert_registry.csv">Prior expert registry</a> | <a href="coupled_expert_registry.csv">New policy registry</a> | <a href="metrics.csv">Metrics</a> | <a href="paired_comparisons.csv">Paired intervals</a> | <a href="edge_stability.csv">Edge stability</a> | <a href="lag_sensitivity.csv">Lag sensitivity</a> | <a href="frozen_plan.json">Frozen plan</a></p>']
-    for name in ("category_links","station_map","skill","lags","mixture_weights"):
+       '<p><a href="prior_expert_registry.csv">Prior expert registry</a> | <a href="coupled_expert_registry.csv">New policy registry</a> | <a href="metrics.csv">Metrics</a> | <a href="target_skill_differences.csv">Paired skill differences</a> | <a href="paired_comparisons.csv">Paired intervals</a> | <a href="edge_stability.csv">Edge stability</a> | <a href="lag_sensitivity.csv">Lag sensitivity</a> | <a href="frozen_plan.json">Frozen plan</a></p>']
+    for name in ("category_links","lag_heatmap","station_map","skill","lags","mixture_weights"):
         h.append(f'<h2>{esc(name.replace("_"," ").title())}</h2><img src="visuals/{name}.svg" alt="{esc(name)}">')
     h.append('<h2>Target evidence</h2><table><tr><th>Window</th><th>Target</th><th>Region / category</th><th>Status</th><th>Matched test</th><th>Figures</th></tr>')
     for r in status:

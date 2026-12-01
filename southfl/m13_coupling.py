@@ -294,9 +294,10 @@ def policy_predictions(models, series, target, t, start):
     prev=target.values[t-DAY]
     local=predict_on(models["local_full"],series,target,t,start)
     self_ar=predict_on(models["self_full"],series,target,t,start)
+    local_available=local is not None
     local=prev if local is None else local
     ans={PERSIST:prev,"self_full":prev if self_ar is None else self_ar,"local_full":local}
-    available={}
+    available={"local_full":local_available,"self_full":self_ar is not None}
     for name in ("geography","subsystem","coupled"):
         if name in models:
             pred=predict_on(models[name],series,target,t,start)
@@ -413,8 +414,8 @@ def evaluate_target(series, target, plan, seed):
         pp,avail=policy_predictions(models,series,target,t,bounds[0])
         pp["hierarchical_blend"]=sum(gate[k]*pp[k] for k in names)
         for k,v in pp.items():
-            fallback=(k in avail and not avail[k]) or (k=="local_full" and predict_on(models[k],series,target,t,bounds[0]) is None)
-            missing_mass=sum(gate[k2] for k2 in avail if not avail[k2]) if k=="hierarchical_blend" else float(fallback)
+            fallback=k in avail and not avail[k]
+            missing_mass=sum(gate[k2] for k2 in gate if k2 in avail and not avail[k2]) if k=="hierarchical_blend" else float(fallback)
             predictions.append(dict(date=t.isoformat(),scope="full",model=k,actual=y,previous=p,
                                     prediction=v,fallback=bool(missing_mass),fallback_weight=missing_mass,
                                     season="wet_calendar" if 5<=t.month<=10 else "dry_calendar"))
@@ -427,6 +428,10 @@ def evaluate_target(series, target, plan, seed):
                 predictions.append(dict(date=t.isoformat(),scope="matched",model=k,actual=y,previous=p,
                                         prediction=v,fallback=False,fallback_weight=0.,
                                         season="wet_calendar" if 5<=t.month<=10 else "dry_calendar"))
+    if len(sensitivity)>=MIN_TEST:
+        dd=[abs(s["selected_lag"]-s["actual"])-abs(s["forced_lag1"]-s["actual"]) for s in sensitivity]
+        for row in paired([date.fromisoformat(s["date"]) for s in sensitivity],dd,seed):
+            comparisons.append(dict(scope="lag_sensitivity_matched",model="selected_lag",reference="forced_lag1",**row))
     for scope, model, ref in (("full","hierarchical_blend","local_full"),
                               ("full","hierarchical_blend",PERSIST),
                               ("matched","coupled","local_matched"),
@@ -532,6 +537,22 @@ def run(root, aligned, out):
         table(out/(name+".csv"),items,schemas[name].split())
     mm=metrics(predictions)
     table(out/"metrics.csv",mm)
+    # Matched scale-free differences by target, with explicit zero-baseline abstention.
+    skill_rows=[]
+    lookup={(m["window"],m["target"],m["scope"],m["model"]):m for m in mm if m["regime"]=="all"}
+    for r in results:
+        for scope,model,ref in (("matched","coupled","local_matched"),("full","hierarchical_blend","local_full")):
+            a=lookup.get((r["window"],r["target"],scope,model))
+            b=lookup.get((r["window"],r["target"],scope,ref))
+            if not a or not b:continue
+            if a["n"]!=b["n"]:raise ValueError("unmatched metric counts")
+            delta=a["mae"]-b["mae"]
+            skill_rows.append(dict(window=r["window"],target=r["target"],region=r["region"],
+                                   category=r["category"],scope=scope,model=model,reference=ref,n=a["n"],
+                                   delta_mae=delta,delta_over_persistence=delta/a["persistence_mae"] if a["persistence_mae"]>EPS else "",
+                                   status=a["status"]))
+    table(out/"target_skill_differences.csv",skill_rows,
+          "window target region category scope model reference n delta_mae delta_over_persistence status".split())
     # Preserve original registry rows separately, add explicitly new policy
     # inventory instead of claiming an incompatible frozen-router schema.
     a=Archive(root)
