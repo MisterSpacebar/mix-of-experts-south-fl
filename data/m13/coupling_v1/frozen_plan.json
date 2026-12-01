@@ -1,0 +1,7052 @@
+[
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      70,
+      23,
+      29
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-BREWSTER|water_temperature",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.20102060053748572
+      },
+      {
+        "feature": [
+          "USGS-CREST-BBNORTH|water_temperature",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.16197284085236455
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC_OCEAN-BKYF1|salinity",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC_OCEAN-BKYF1|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC_OCEAN-BKYF1|salinity",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      70,
+      23,
+      29
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-FOWEY|water_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.29877122514889043
+      },
+      {
+        "feature": [
+          "USGS-CREST-BREWSTER|water_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.2638713366156359
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC_OCEAN-BKYF1|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC_OCEAN-BKYF1|salinity",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC_OCEAN-BKYF1|water_temperature",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      70,
+      23,
+      29
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-BBNORTH|water_temperature",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2681755882578251
+      },
+      {
+        "feature": [
+          "USGS-CREST-FOWEY|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.19637111991801026
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC_OCEAN-BNKF1|salinity",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC_OCEAN-BNKF1|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC_OCEAN-BNKF1|salinity",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      70,
+      23,
+      29
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-BBNORTH|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3935486932862745
+      },
+      {
+        "feature": [
+          "USGS-CREST-FOWEY|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.37274781427578635
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC_OCEAN-BNKF1|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC_OCEAN-BNKF1|salinity",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC_OCEAN-BNKF1|water_temperature",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      70,
+      23,
+      29
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-SHADOW|water_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.21223108247976435
+      },
+      {
+        "feature": [
+          "USGS-CREST-BBNORTH|water_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.12083827669242436
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC_OCEAN-DKKF1|salinity",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC_OCEAN-DKKF1|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC_OCEAN-DKKF1|salinity",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      70,
+      23,
+      29
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-BBNORTH|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3658973004824884
+      },
+      {
+        "feature": [
+          "USGS-CREST-FOWEY|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3607710672074852
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC_OCEAN-DKKF1|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC_OCEAN-DKKF1|salinity",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC_OCEAN-DKKF1|water_temperature",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      70,
+      23,
+      29
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-BREWSTER|water_temperature",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2727038251284324
+      },
+      {
+        "feature": [
+          "USGS-CREST-FOWEY|water_temperature",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.233707096364068
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC_OCEAN-MDKF1|salinity",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC_OCEAN-MDKF1|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC_OCEAN-MDKF1|salinity",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      70,
+      23,
+      29
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-BBNORTH|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2604110127030394
+      },
+      {
+        "feature": [
+          "USGS-CREST-BREWSTER|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.23641266894991142
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC_OCEAN-MDKF1|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC_OCEAN-MDKF1|salinity",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC_OCEAN-MDKF1|water_temperature",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      70,
+      19,
+      27
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-SHADOW|water_temperature",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2775065736167816
+      },
+      {
+        "feature": [
+          "USGS-CREST-BBNORTH|water_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.11097008380904323
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC_OCEAN-MUKF1|salinity",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC_OCEAN-MUKF1|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC_OCEAN-MUKF1|salinity",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      70,
+      19,
+      27
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-BREWSTER|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.21319923897648838
+      },
+      {
+        "feature": [
+          "USGS-CREST-FOWEY|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.21175904931878262
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC_OCEAN-MUKF1|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC_OCEAN-MUKF1|salinity",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC_OCEAN-MUKF1|water_temperature",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      66,
+      23,
+      29
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-BBNORTH|water_temperature",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.2699486525181564
+      },
+      {
+        "feature": [
+          "USGS-CREST-SHADOW|water_temperature",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.26538082111802647
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC_OCEAN-PKYF1|salinity",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC_OCEAN-PKYF1|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC_OCEAN-PKYF1|salinity",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      66,
+      23,
+      29
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-BBNORTH|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.37406961018132123
+      },
+      {
+        "feature": [
+          "USGS-CREST-FOWEY|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2989554114919965
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC_OCEAN-PKYF1|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC_OCEAN-PKYF1|salinity",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC_OCEAN-PKYF1|water_temperature",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      113,
+      38,
+      38
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC_OCEAN-BKYF1|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.33019210969006985
+      },
+      {
+        "feature": [
+          "NOAA-NDBC_OCEAN-MUKF1|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2913338004357907
+      }
+    ],
+    "local": [
+      [
+        "USGS-CREST-BBNORTH|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-CREST-BBNORTH|water_temperature",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      113,
+      38,
+      38
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC_OCEAN-BKYF1|salinity",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.27603063237466896
+      },
+      {
+        "feature": [
+          "NOAA-NDBC_OCEAN-MUKF1|water_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.24549412579248445
+      }
+    ],
+    "local": [
+      [
+        "USGS-CREST-BREWSTER|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-CREST-BREWSTER|water_temperature",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      113,
+      38,
+      38
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC_OCEAN-DKKF1|salinity",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2794332722220908
+      },
+      {
+        "feature": [
+          "NOAA-NDBC_OCEAN-BKYF1|salinity",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.26612375269041244
+      }
+    ],
+    "local": [
+      [
+        "USGS-CREST-FOWEY|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-CREST-FOWEY|water_temperature",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      113,
+      17,
+      0
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-FOWEY|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.20582041058257078
+      },
+      {
+        "feature": [
+          "USGS-CREST-BREWSTER|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.19440265699538742
+      }
+    ],
+    "local": [
+      [
+        "USGS-CREST-GARDEN-KEY|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-CREST-GARDEN-KEY|water_temperature",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      113,
+      17,
+      0
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-BBNORTH|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.36321424758264576
+      },
+      {
+        "feature": [
+          "USGS-CREST-BREWSTER|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.33622515298446565
+      }
+    ],
+    "local": [
+      [
+        "USGS-CREST-PULASKI-LIGHT|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-CREST-PULASKI-LIGHT|water_temperature",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      113,
+      17,
+      0
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-CREST-BBNORTH|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.3253055683101677
+      },
+      {
+        "feature": [
+          "USGS-CREST-BREWSTER|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.24611806797840655
+      }
+    ],
+    "local": [
+      [
+        "USGS-CREST-PULASKI-WEST|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-CREST-PULASKI-WEST|water_temperature",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2024-01-01",
+      "2024-04-23",
+      "2024-05-31",
+      "2024-07-08"
+    ],
+    "counts": [
+      113,
+      38,
+      38
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC_OCEAN-MDKF1|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.48272284795512527
+      },
+      {
+        "feature": [
+          "NOAA-NDBC_OCEAN-DKKF1|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.48117551925795665
+      }
+    ],
+    "local": [
+      [
+        "USGS-CREST-SHADOW|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-CREST-SHADOW|water_temperature",
+    "window": "2024_bay_reef"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      218,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC-SMKF1|wind_speed",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.42901005940879045
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8724580|water_level",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.30279881403652487
+      }
+    ],
+    "local": [
+      [
+        "NOAA-COOPS-8723214|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8723214|water_level",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8723214|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-COOPS-8723214|air_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      218,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC-SANF1|air_pressure",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.316714492018042
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-SMKF1|air_pressure",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.29917886184205955
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8724580|water_level",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.2717679123583922
+      }
+    ],
+    "local": [
+      [
+        "NOAA-COOPS-8723214|water_level",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8723214|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8723214|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-COOPS-8723214|water_level",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      218,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-COOPS-8723970|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.4659811286250847
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8724580|air_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.38765983797173553
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-LONF1|air_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.38440597593934656
+      }
+    ],
+    "local": [
+      [
+        "NOAA-COOPS-8723214|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8723214|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8723214|water_level",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-COOPS-8723214|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      182,
+      70,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-COOPS-8724580|water_level",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.35625635032034986
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8723214|water_level",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.30178017020034503
+      }
+    ],
+    "local": [
+      [
+        "NOAA-COOPS-8723970|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8723970|water_level",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8723970|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-COOPS-8723970|air_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      182,
+      70,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC-SANF1|air_pressure",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.4797763971931191
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-LONF1|air_pressure",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.44227433627551827
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8723214|water_level",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.35105400559503674
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8724580|water_level",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.34393464902344345
+      }
+    ],
+    "local": [
+      [
+        "NOAA-COOPS-8723970|water_level",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8723970|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8723970|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-COOPS-8723970|water_level",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      182,
+      70,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-COOPS-8724580|air_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.608305586778249
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-LONF1|air_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.5716515239585429
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8723214|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.293709357124729
+      }
+    ],
+    "local": [
+      [
+        "NOAA-COOPS-8723970|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8723970|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8723970|water_level",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-COOPS-8723970|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      218,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-COOPS-8723970|air_temperature",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.3701651266557256
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8723214|air_temperature",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.3358358887060402
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-SANF1|air_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.3293062989126015
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-LONF1|air_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.3222772750797045
+      }
+    ],
+    "local": [
+      [
+        "NOAA-COOPS-8724580|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8724580|water_level",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8724580|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-COOPS-8724580|air_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      218,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC-SMKF1|air_pressure",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3648071751213412
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-SANF1|air_pressure",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3450986073161268
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8723214|water_level",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.2433269631789908
+      }
+    ],
+    "local": [
+      [
+        "NOAA-COOPS-8724580|water_level",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8724580|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8724580|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-COOPS-8724580|water_level",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      218,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-COOPS-8723970|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.6885023865115117
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8723214|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.5544365117582538
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-LONF1|air_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.5386391278749303
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-SANF1|air_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.4667535130458749
+      }
+    ],
+    "local": [
+      [
+        "NOAA-COOPS-8724580|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8724580|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-COOPS-8724580|water_level",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-COOPS-8724580|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      197,
+      68,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-COOPS-8724580|water_level",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2658701273704891
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-SANF1|wind_speed",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.22945855882978347
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC-42095|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-42095|wave_height",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC-42095|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      197,
+      68,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC-SANF1|wind_speed",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.4009364978610597
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-SMKF1|wind_speed",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.39204618438062716
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC-42095|wave_height",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-42095|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC-42095|wave_height",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      218,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC-SANF1|air_pressure",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.4813981601909344
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8723970|water_level",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.36063366171784117
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8724580|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2854733589228908
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC-LONF1|air_pressure",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-LONF1|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-LONF1|wind_speed",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC-LONF1|air_pressure",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      218,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-COOPS-8723970|air_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.34561753020298985
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8724580|air_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.333413447184468
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-SANF1|air_temperature",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.3094849403180132
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC-LONF1|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-LONF1|air_pressure",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-LONF1|wind_speed",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC-LONF1|air_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      218,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-COOPS-8723970|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.44164681540230466
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8723214|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.37831328133523057
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-SANF1|wind_speed",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.2483246606663166
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC-LONF1|wind_speed",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-LONF1|air_pressure",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-LONF1|air_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC-LONF1|wind_speed",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      218,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC-SMKF1|air_pressure",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.5567119706493477
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-LONF1|air_pressure",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.5049214860049113
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8724580|water_level",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3006557038740658
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8723214|water_level",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2841487568688446
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC-SANF1|air_pressure",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-SANF1|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-SANF1|wind_speed",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC-SANF1|air_pressure",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      218,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC-SMKF1|air_temperature",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.49059406655991206
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8724580|air_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.41902275040234904
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8723214|air_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.3940966723727467
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-LONF1|air_temperature",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.3781309359683193
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC-SANF1|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-SANF1|air_pressure",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-SANF1|wind_speed",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC-SANF1|air_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      218,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC-SMKF1|wind_speed",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.45347629276754753
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8724580|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2874233456710302
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8723214|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.283499612114881
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-LONF1|wind_speed",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.23459756565225945
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC-SANF1|wind_speed",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-SANF1|air_pressure",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-SANF1|air_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC-SANF1|wind_speed",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      55,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC-SANF1|air_pressure",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.6158117166402635
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8724580|air_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.4584397114502515
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-42095|wave_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3711263712038942
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC-SMKF1|air_pressure",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-SMKF1|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-SMKF1|wind_speed",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC-SMKF1|air_pressure",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      55,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC-SANF1|air_pressure",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.48323486408904104
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-42095|water_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.3811300929723883
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8724580|air_temperature",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.35442088110198744
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC-SMKF1|air_temperature",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-SMKF1|air_pressure",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-SMKF1|wind_speed",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC-SMKF1|air_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      55,
+      73,
+      73
+    ],
+    "external": [
+      {
+        "feature": [
+          "NOAA-NDBC-42095|wave_height",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.37804271551433183
+      },
+      {
+        "feature": [
+          "NOAA-NDBC-SANF1|wind_speed",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.3218242492414733
+      },
+      {
+        "feature": [
+          "NOAA-COOPS-8723214|air_temperature",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2511331491211144
+      }
+    ],
+    "local": [
+      [
+        "NOAA-NDBC-SMKF1|wind_speed",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-SMKF1|air_pressure",
+        1,
+        "level"
+      ],
+      [
+        "NOAA-NDBC-SMKF1|air_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "NOAA-NDBC-SMKF1|wind_speed",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-02286328|gage_height",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-02286328|salinity",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-02286328|specific_conductance",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-02286328|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-02290709|gage_height",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-02290709|salinity",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-02290709|specific_conductance",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-02290709|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-252653080273001|salinity",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-252653080273001|specific_conductance",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-252653080273001|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-252654080220201|salinity",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-252654080220201|specific_conductance",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-252654080220201|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-253256080205103|salinity",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-253256080205103|specific_conductance",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-253256080205103|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-253335080213501|salinity",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-253335080213501|specific_conductance",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-253335080213501|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-254157080213800|discharge",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-254157080213800|gage_height",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-254157080213800|salinity",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-254157080213800|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-254838080155301|salinity",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-254838080155301|specific_conductance",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-254838080155301|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-254929080170101|salinity",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-254929080170101|specific_conductance",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-254929080170101|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-255242080110901|salinity",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-255242080110901|specific_conductance",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      60
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-255242080110901|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      57
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-255358080114102|salinity",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      57
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-255358080114102|specific_conductance",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2025-01-01",
+      "2025-08-07",
+      "2025-10-19",
+      "2025-12-31"
+    ],
+    "counts": [
+      0,
+      0,
+      57
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-255358080114102|water_temperature",
+    "window": "2025_marine_met"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-254838080155301|specific_conductance",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3326491212339997
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|discharge",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.32751608463730914
+      },
+      {
+        "feature": [
+          "USGS-0229070854|discharge",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.3054582580144588
+      },
+      {
+        "feature": [
+          "USGS-253335080213501|specific_conductance",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.25323261150455784
+      }
+    ],
+    "local": [
+      [
+        "USGS-02286328|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02286328|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02286328|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02286328|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-02286328|gage_height",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-252653080273001|specific_conductance",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.27224742402560037
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|water_temperature",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.23166981276822854
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.1560979650603952
+      },
+      {
+        "feature": [
+          "USGS-02290709|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.14166859054763137
+      }
+    ],
+    "local": [
+      [
+        "USGS-02286328|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02286328|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02286328|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02286328|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-02286328|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-253335080213501|water_temperature",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.2597895951266964
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|water_temperature",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.23797368586000256
+      },
+      {
+        "feature": [
+          "USGS-02290709|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.1897864243379884
+      },
+      {
+        "feature": [
+          "USGS-0229070854|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.1894315618500388
+      }
+    ],
+    "local": [
+      [
+        "USGS-02286328|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02286328|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02286328|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02286328|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-02286328|specific_conductance",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255327081275900|salinity",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.39888870979183044
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.32108937917375574
+      },
+      {
+        "feature": [
+          "USGS-253256080205103|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.31469079381095727
+      },
+      {
+        "feature": [
+          "USGS-255432081303900|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.28904601259981666
+      }
+    ],
+    "local": [
+      [
+        "USGS-02286328|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02286328|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02286328|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02286328|specific_conductance",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-02286328|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      89,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-02286328|specific_conductance",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.6547519944608876
+      },
+      {
+        "feature": [
+          "USGS-252653080273001|specific_conductance",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.45502431474075133
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.2734508010627014
+      },
+      {
+        "feature": [
+          "USGS-255432081303900|gage_height",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.20390693215280087
+      }
+    ],
+    "local": [
+      [
+        "USGS-0229070854|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-0229070854|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-0229070854|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-0229070854|discharge",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      89,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.3310433834077669
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.29402467305243
+      },
+      {
+        "feature": [
+          "USGS-02290709|specific_conductance",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2858034046488448
+      },
+      {
+        "feature": [
+          "USGS-253335080213501|specific_conductance",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.263726416599843
+      }
+    ],
+    "local": [
+      [
+        "USGS-0229070854|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-0229070854|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-0229070854|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-0229070854|gage_height",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      89,
+      31,
+      32
+    ],
+    "external": [],
+    "local": [
+      [
+        "USGS-0229070854|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-0229070854|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-0229070854|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-0229070854|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "local_only_no_external",
+    "target": "USGS-0229070854|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      89,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-254838080155301|specific_conductance",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.26155325496723536
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2519366114891543
+      },
+      {
+        "feature": [
+          "USGS-255358080114102|water_temperature",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.23883024554448398
+      },
+      {
+        "feature": [
+          "USGS-02286328|gage_height",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.2306393661512168
+      }
+    ],
+    "local": [
+      [
+        "USGS-0229070854|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-0229070854|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-0229070854|gage_height",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-0229070854|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.32407524048894165
+      },
+      {
+        "feature": [
+          "USGS-255432081303900|gage_height",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.28904433525077117
+      },
+      {
+        "feature": [
+          "USGS-253256080205103|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.23641789628668441
+      },
+      {
+        "feature": [
+          "USGS-0229070854|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.229779470405067
+      }
+    ],
+    "local": [
+      [
+        "USGS-02290709|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290709|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290709|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-02290709|gage_height",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [],
+    "local": [
+      [
+        "USGS-02290709|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290709|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290709|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290709|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "local_only_no_external",
+    "target": "USGS-02290709|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255654081350200|specific_conductance",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.27907486763787637
+      },
+      {
+        "feature": [
+          "USGS-0229070854|discharge",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2726095451157201
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|discharge",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.2618027709400538
+      },
+      {
+        "feature": [
+          "USGS-255138081321701|specific_conductance",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.2583730877243707
+      }
+    ],
+    "local": [
+      [
+        "USGS-02290709|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290709|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290709|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-02290709|specific_conductance",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-254838080155301|specific_conductance",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.3135770725078606
+      },
+      {
+        "feature": [
+          "USGS-02286328|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.3135705147184049
+      },
+      {
+        "feature": [
+          "USGS-0229070854|discharge",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.23031452477300682
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.19525525254575438
+      }
+    ],
+    "local": [
+      [
+        "USGS-02290709|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290709|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290709|specific_conductance",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-02290709|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      88,
+      28,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255432081303900|salinity",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.3031985173659442
+      },
+      {
+        "feature": [
+          "USGS-255358080114102|salinity",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.2894976615696625
+      },
+      {
+        "feature": [
+          "USGS-02290709|gage_height",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.18221930889791726
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|gage_height",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.17982906413067487
+      }
+    ],
+    "local": [
+      [
+        "USGS-02290930|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290930|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290930|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290930|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-02290930|gage_height",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      88,
+      28,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255432081303900|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.38646205858251437
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.36330061320330426
+      },
+      {
+        "feature": [
+          "USGS-253335080213501|specific_conductance",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.2517529467635078
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|salinity",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.2121381973502688
+      }
+    ],
+    "local": [
+      [
+        "USGS-02290930|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290930|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290930|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290930|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-02290930|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      88,
+      28,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255432081303900|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.39168762929604645
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.36790395784324165
+      },
+      {
+        "feature": [
+          "USGS-253335080213501|specific_conductance",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.25528323660503105
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|salinity",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.2075092851114869
+      }
+    ],
+    "local": [
+      [
+        "USGS-02290930|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290930|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290930|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290930|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-02290930|specific_conductance",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      88,
+      28,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-254838080155301|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.4048531988997735
+      },
+      {
+        "feature": [
+          "USGS-253256080205103|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.35794491760117475
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.25590365328749026
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.19527418092870355
+      }
+    ],
+    "local": [
+      [
+        "USGS-02290930|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290930|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290930|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-02290930|specific_conductance",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-02290930|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [],
+    "local": [
+      [
+        "USGS-252653080273001|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-252653080273001|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-252653080273001|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "local_only_no_external",
+    "target": "USGS-252653080273001|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-02286328|salinity",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.29776057472986606
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|discharge",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.2598270121736204
+      },
+      {
+        "feature": [
+          "USGS-255138081321701|water_temperature",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.2488359266674591
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.15572481417110925
+      }
+    ],
+    "local": [
+      [
+        "USGS-252653080273001|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-252653080273001|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-252653080273001|specific_conductance",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255358080114102|water_temperature",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.29705253460310865
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2770751340420155
+      },
+      {
+        "feature": [
+          "USGS-02290930|salinity",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.25812604264822475
+      },
+      {
+        "feature": [
+          "USGS-02286328|gage_height",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2476286407852065
+      }
+    ],
+    "local": [
+      [
+        "USGS-252653080273001|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-252653080273001|specific_conductance",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-252653080273001|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255358080114102|water_temperature",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.3567450752976009
+      },
+      {
+        "feature": [
+          "USGS-254838080155301|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.2454493141501402
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.228281594205265
+      },
+      {
+        "feature": [
+          "USGS-02286328|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.1910854616024775
+      }
+    ],
+    "local": [
+      [
+        "USGS-252654080220201|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-252654080220201|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-252654080220201|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-252654080220201|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255358080114102|specific_conductance",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.4200048480777981
+      },
+      {
+        "feature": [
+          "USGS-254838080155301|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.38171085786322084
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.3251997433417166
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.29538900441324695
+      }
+    ],
+    "local": [
+      [
+        "USGS-252654080220201|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-252654080220201|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-252654080220201|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-252654080220201|specific_conductance",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-254838080155301|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.5164137182385029
+      },
+      {
+        "feature": [
+          "USGS-254929080170101|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.5034194482731902
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.3170125810438047
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.26219819612441725
+      }
+    ],
+    "local": [
+      [
+        "USGS-252654080220201|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-252654080220201|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-252654080220201|specific_conductance",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-252654080220201|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      30
+    ],
+    "external": [],
+    "local": [
+      [
+        "USGS-253256080205103|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-253256080205103|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-253256080205103|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "local_only_no_external",
+    "target": "USGS-253256080205103|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      30
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-254838080155301|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.328994492710076
+      },
+      {
+        "feature": [
+          "USGS-254929080170101|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.28529223315632307
+      },
+      {
+        "feature": [
+          "USGS-02290709|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.2756824832722363
+      },
+      {
+        "feature": [
+          "USGS-0229070854|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.25369707401565733
+      }
+    ],
+    "local": [
+      [
+        "USGS-253256080205103|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-253256080205103|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-253256080205103|specific_conductance",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      30
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-02286328|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.3873336870147444
+      },
+      {
+        "feature": [
+          "USGS-254838080155301|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.3394793604364614
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.23103664014918374
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.22597710096380977
+      }
+    ],
+    "local": [
+      [
+        "USGS-253256080205103|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-253256080205103|specific_conductance",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-253256080205103|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [],
+    "local": [
+      [
+        "USGS-253335080213501|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-253335080213501|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-253335080213501|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "local_only_no_external",
+    "target": "USGS-253335080213501|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-254157080213800|gage_height",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.23892087573833257
+      },
+      {
+        "feature": [
+          "USGS-255358080114102|salinity",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.2271671238240278
+      },
+      {
+        "feature": [
+          "USGS-02286328|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.2200813451407857
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.18537752843935415
+      }
+    ],
+    "local": [
+      [
+        "USGS-253335080213501|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-253335080213501|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-253335080213501|specific_conductance",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255654081350200|salinity",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.2707106885706308
+      },
+      {
+        "feature": [
+          "USGS-255432081303900|salinity",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.24832904807459433
+      },
+      {
+        "feature": [
+          "USGS-0229070854|discharge",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.23390637325361766
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2206829049335058
+      }
+    ],
+    "local": [
+      [
+        "USGS-253335080213501|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-253335080213501|specific_conductance",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-253335080213501|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-252653080273001|water_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.31444206866181407
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.2886194381114106
+      },
+      {
+        "feature": [
+          "USGS-255358080114102|salinity",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.26229400281651877
+      },
+      {
+        "feature": [
+          "USGS-255432081303900|gage_height",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.2609037149177949
+      }
+    ],
+    "local": [
+      [
+        "USGS-254157080213800|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254157080213800|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254157080213800|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254157080213800|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-254157080213800|discharge",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-252653080273001|water_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.36632828102182946
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|salinity",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3156988210907059
+      },
+      {
+        "feature": [
+          "USGS-02286328|gage_height",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.16278080806061332
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.1498043254637741
+      }
+    ],
+    "local": [
+      [
+        "USGS-254157080213800|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254157080213800|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254157080213800|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254157080213800|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-254157080213800|gage_height",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-02286328|gage_height",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.31666742971821193
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|discharge",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.2983913333099429
+      },
+      {
+        "feature": [
+          "USGS-254838080155301|specific_conductance",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.27013515271203775
+      },
+      {
+        "feature": [
+          "USGS-255654081350200|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.2630562098767981
+      }
+    ],
+    "local": [
+      [
+        "USGS-254157080213800|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254157080213800|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254157080213800|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254157080213800|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-254157080213800|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-02286328|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.37112583077624123
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|gage_height",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.298767839958436
+      },
+      {
+        "feature": [
+          "USGS-255432081303900|water_temperature",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.29478964688078835
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.1767913700269222
+      }
+    ],
+    "local": [
+      [
+        "USGS-254157080213800|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254157080213800|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254157080213800|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254157080213800|salinity",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-254157080213800|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [],
+    "local": [
+      [
+        "USGS-254838080155301|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254838080155301|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254838080155301|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "local_only_no_external",
+    "target": "USGS-254838080155301|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-253335080213501|specific_conductance",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.3613317276217328
+      },
+      {
+        "feature": [
+          "USGS-253256080205103|water_temperature",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.35925479013549
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.3040085282910898
+      },
+      {
+        "feature": [
+          "USGS-255432081303900|discharge",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.21400858377022527
+      }
+    ],
+    "local": [
+      [
+        "USGS-254838080155301|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254838080155301|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-254838080155301|specific_conductance",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-253256080205103|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.4467323567365915
+      },
+      {
+        "feature": [
+          "USGS-02290709|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.42252490560865363
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.23697042463696058
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.22512061172302256
+      }
+    ],
+    "local": [
+      [
+        "USGS-254838080155301|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254838080155301|specific_conductance",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-254838080155301|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [],
+    "local": [
+      [
+        "USGS-254929080170101|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254929080170101|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254929080170101|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "local_only_no_external",
+    "target": "USGS-254929080170101|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3319718866219661
+      },
+      {
+        "feature": [
+          "USGS-255654081350200|specific_conductance",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.31237354510970616
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2773045332127565
+      },
+      {
+        "feature": [
+          "USGS-252654080220201|water_temperature",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.22539461984011822
+      }
+    ],
+    "local": [
+      [
+        "USGS-254929080170101|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254929080170101|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-254929080170101|specific_conductance",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-252654080220201|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.4120494210969648
+      },
+      {
+        "feature": [
+          "USGS-253256080205103|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.38533085034007036
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3463359698885439
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.28727554305078684
+      }
+    ],
+    "local": [
+      [
+        "USGS-254929080170101|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-254929080170101|specific_conductance",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-254929080170101|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      88,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.32600080118132074
+      },
+      {
+        "feature": [
+          "USGS-255432081303900|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.2908749156546647
+      },
+      {
+        "feature": [
+          "USGS-252653080273001|water_temperature",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.21921227890794476
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|salinity",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.2121070732645382
+      }
+    ],
+    "local": [
+      [
+        "USGS-255138081321701|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255138081321701|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255138081321701|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255138081321701|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      88,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.31937513310202614
+      },
+      {
+        "feature": [
+          "USGS-255432081303900|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.2966720511810775
+      },
+      {
+        "feature": [
+          "USGS-252653080273001|specific_conductance",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.2319324422258571
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|salinity",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.20181089233467128
+      }
+    ],
+    "local": [
+      [
+        "USGS-255138081321701|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255138081321701|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255138081321701|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255138081321701|specific_conductance",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      88,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255534081324000|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.3527588109216255
+      },
+      {
+        "feature": [
+          "USGS-254838080155301|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.34804753202569255
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3074650401023438
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.16078006532445857
+      }
+    ],
+    "local": [
+      [
+        "USGS-255138081321701|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255138081321701|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255138081321701|specific_conductance",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255138081321701|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255327081275900|salinity",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.3536017295054309
+      },
+      {
+        "feature": [
+          "USGS-253256080205103|water_temperature",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.2926032848575199
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2492643493166574
+      },
+      {
+        "feature": [
+          "USGS-0229070854|discharge",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.21668936209336548
+      }
+    ],
+    "local": [
+      [
+        "USGS-255242080110901|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255242080110901|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255242080110901|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255242080110901|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255327081275900|salinity",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.337567192904883
+      },
+      {
+        "feature": [
+          "USGS-253256080205103|water_temperature",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.2850738118400344
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.24000743104804598
+      },
+      {
+        "feature": [
+          "USGS-0229070854|discharge",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.22275253133675724
+      }
+    ],
+    "local": [
+      [
+        "USGS-255242080110901|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255242080110901|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255242080110901|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255242080110901|specific_conductance",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-253256080205103|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.43702983783078786
+      },
+      {
+        "feature": [
+          "USGS-02290709|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.427846872927925
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.30053166767920003
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.27903812515540377
+      }
+    ],
+    "local": [
+      [
+        "USGS-255242080110901|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255242080110901|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255242080110901|specific_conductance",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255242080110901|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      77,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-0229070854|water_temperature",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.34184408174421577
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|salinity",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.31300136841806087
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.17651959837933953
+      },
+      {
+        "feature": [
+          "USGS-02290709|gage_height",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.1672835560739335
+      }
+    ],
+    "local": [
+      [
+        "USGS-255327081275900|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255327081275900|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255327081275900|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255327081275900|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255327081275900|discharge",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      77,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-02290709|specific_conductance",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.34768602395499343
+      },
+      {
+        "feature": [
+          "USGS-255358080114102|specific_conductance",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.29474381164466107
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.2569546240605494
+      },
+      {
+        "feature": [
+          "USGS-0229070854|gage_height",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.19317186820774004
+      }
+    ],
+    "local": [
+      [
+        "USGS-255327081275900|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255327081275900|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255327081275900|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255327081275900|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255327081275900|gage_height",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      77,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255432081303900|discharge",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.290838630853691
+      },
+      {
+        "feature": [
+          "USGS-02290709|specific_conductance",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.26577995810222405
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|salinity",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.26341740863152496
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.20201319773314202
+      }
+    ],
+    "local": [
+      [
+        "USGS-255327081275900|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255327081275900|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255327081275900|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255327081275900|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255327081275900|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      77,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-254838080155301|specific_conductance",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.31666385545952574
+      },
+      {
+        "feature": [
+          "USGS-02290709|specific_conductance",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.31301653468671137
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2830087709116918
+      },
+      {
+        "feature": [
+          "USGS-255432081303900|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.19672175488680757
+      }
+    ],
+    "local": [
+      [
+        "USGS-255327081275900|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255327081275900|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255327081275900|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255327081275900|salinity",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255327081275900|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-02290930|specific_conductance",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.27281104583393684
+      },
+      {
+        "feature": [
+          "USGS-253256080205103|specific_conductance",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.2517634144116556
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.22406768328643623
+      },
+      {
+        "feature": [
+          "USGS-255432081303900|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2184144690459144
+      }
+    ],
+    "local": [
+      [
+        "USGS-255358080114102|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255358080114102|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255358080114102|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255358080114102|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-253256080205103|water_temperature",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.3562737062764352
+      },
+      {
+        "feature": [
+          "USGS-02290709|water_temperature",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.30968831723752627
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.27759232520064464
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.25792057019493775
+      }
+    ],
+    "local": [
+      [
+        "USGS-255358080114102|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255358080114102|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255358080114102|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255358080114102|specific_conductance",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-02290930|salinity",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.40654259313726265
+      },
+      {
+        "feature": [
+          "USGS-252654080220201|specific_conductance",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.360088951505207
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|gage_height",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2646848020384205
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.17320318362767623
+      }
+    ],
+    "local": [
+      [
+        "USGS-255358080114102|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255358080114102|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255358080114102|specific_conductance",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255358080114102|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-254157080213800|salinity",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.36863669947996486
+      },
+      {
+        "feature": [
+          "USGS-02290930|salinity",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3516236709349328
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.23699283421824618
+      },
+      {
+        "feature": [
+          "USGS-0229070854|discharge",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.19083097054641343
+      }
+    ],
+    "local": [
+      [
+        "USGS-255432081303900|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255432081303900|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255432081303900|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255432081303900|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255432081303900|discharge",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-254157080213800|salinity",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.2937944875834268
+      },
+      {
+        "feature": [
+          "USGS-252653080273001|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.2873111376289117
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.19382206510685854
+      },
+      {
+        "feature": [
+          "USGS-02290709|gage_height",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.19254338010892866
+      }
+    ],
+    "local": [
+      [
+        "USGS-255432081303900|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255432081303900|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255432081303900|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255432081303900|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255432081303900|gage_height",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255534081324000|discharge",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.3733815170133711
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.30804429454661403
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|salinity",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.20699331271239582
+      },
+      {
+        "feature": [
+          "USGS-253256080205103|specific_conductance",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.19753290083567737
+      }
+    ],
+    "local": [
+      [
+        "USGS-255432081303900|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255432081303900|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255432081303900|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255432081303900|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255432081303900|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      92,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-254838080155301|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.33651907139854176
+      },
+      {
+        "feature": [
+          "USGS-02290709|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.33306876637874705
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.30564468453316235
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.1868783238193856
+      }
+    ],
+    "local": [
+      [
+        "USGS-255432081303900|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255432081303900|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255432081303900|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255432081303900|salinity",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255432081303900|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      90,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-254157080213800|salinity",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3300287165149126
+      },
+      {
+        "feature": [
+          "USGS-02290930|salinity",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.3051279983845755
+      },
+      {
+        "feature": [
+          "USGS-02290709|gage_height",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.20728667807062598
+      },
+      {
+        "feature": [
+          "USGS-0229070854|gage_height",
+          3,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.2046332226498807
+      }
+    ],
+    "local": [
+      [
+        "USGS-255534081324000|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255534081324000|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255534081324000|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255534081324000|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255534081324000|discharge",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      90,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-254157080213800|salinity",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.34998711021084067
+      },
+      {
+        "feature": [
+          "USGS-02290709|gage_height",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.3043752928713205
+      },
+      {
+        "feature": [
+          "USGS-0229070854|gage_height",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.2998872789173678
+      },
+      {
+        "feature": [
+          "USGS-253335080213501|specific_conductance",
+          3,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.27383540937425743
+      }
+    ],
+    "local": [
+      [
+        "USGS-255534081324000|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255534081324000|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255534081324000|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255534081324000|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255534081324000|gage_height",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      90,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255138081321701|specific_conductance",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.3997808169816137
+      },
+      {
+        "feature": [
+          "USGS-255432081303900|salinity",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.3226604725926561
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|discharge",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.1961762810568615
+      },
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.14685114999955864
+      }
+    ],
+    "local": [
+      [
+        "USGS-255534081324000|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255534081324000|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255534081324000|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255534081324000|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255534081324000|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      90,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255327081275900|salinity",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.3607809117241714
+      },
+      {
+        "feature": [
+          "USGS-255138081321701|specific_conductance",
+          2,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.33378815414625423
+      },
+      {
+        "feature": [
+          "USGS-0229070854|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.22752690291081015
+      },
+      {
+        "feature": [
+          "USGS-02290709|gage_height",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.21554088089343207
+      }
+    ],
+    "local": [
+      [
+        "USGS-255534081324000|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255534081324000|discharge",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255534081324000|gage_height",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255534081324000|salinity",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255534081324000|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      89,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.33125916591727644
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.32770159719311176
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|salinity",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.31061643263722416
+      },
+      {
+        "feature": [
+          "USGS-02286328|water_temperature",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.28712679798044327
+      }
+    ],
+    "local": [
+      [
+        "USGS-255654081350200|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255654081350200|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255654081350200|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255654081350200|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      89,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255327081275900|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.32886910555799564
+      },
+      {
+        "feature": [
+          "USGS-02290930|gage_height",
+          7,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.3234073413680011
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|salinity",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.3038773006725434
+      },
+      {
+        "feature": [
+          "USGS-02286328|water_temperature",
+          7,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": -0.2751594492995377
+      }
+    ],
+    "local": [
+      [
+        "USGS-255654081350200|specific_conductance",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255654081350200|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255654081350200|water_temperature",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255654081350200|specific_conductance",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      89,
+      31,
+      32
+    ],
+    "external": [
+      {
+        "feature": [
+          "USGS-255327081275900|discharge",
+          1,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": 0.45226736946474183
+      },
+      {
+        "feature": [
+          "USGS-255534081324000|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.36796809968799593
+      },
+      {
+        "feature": [
+          "USGS-254838080155301|water_temperature",
+          1,
+          "change"
+        ],
+        "group": "geography",
+        "train_r": 0.2906207372597294
+      },
+      {
+        "feature": [
+          "USGS-254157080213800|gage_height",
+          2,
+          "change"
+        ],
+        "group": "subsystem",
+        "train_r": -0.19019965733342226
+      }
+    ],
+    "local": [
+      [
+        "USGS-255654081350200|water_temperature",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255654081350200|salinity",
+        1,
+        "level"
+      ],
+      [
+        "USGS-255654081350200|specific_conductance",
+        1,
+        "level"
+      ]
+    ],
+    "status": "planned",
+    "target": "USGS-255654081350200|water_temperature",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      0,
+      0,
+      8
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-255726081303700|salinity",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      0,
+      0,
+      8
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-255726081303700|specific_conductance",
+    "window": "2026_usgs"
+  },
+  {
+    "bounds": [
+      "2026-05-29",
+      "2026-08-29",
+      "2026-09-29",
+      "2026-10-31"
+    ],
+    "counts": [
+      0,
+      0,
+      8
+    ],
+    "external": [],
+    "local": [],
+    "status": "insufficient_train_validation",
+    "target": "USGS-255726081303700|water_temperature",
+    "window": "2026_usgs"
+  }
+]
