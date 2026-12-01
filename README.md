@@ -362,6 +362,14 @@ See [M12.7 runbook](docs/M12_7_ARCHIVE_RECOVERY.md). Reuse M12's external cache 
 python scripts/run_m12_recovery.py --execute --resume
 ```
 
+## M13.1–2 — cross-system observed alignment
+
+See [M13 coupling runbook](docs/M13_CROSS_SYSTEM_COUPLING.md). Offline daily alignment and training-only lag screening; no new model fits or acquisitions.
+
+```powershell
+python scripts/run_m13_alignment.py --out data/m13/alignment_v1
+```
+
 ## Documentation
 
 - [18-dataset source catalog](catalog/datasets.json)
