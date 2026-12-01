@@ -370,6 +370,14 @@ See [M13 coupling runbook](docs/M13_CROSS_SYSTEM_COUPLING.md). Offline daily ali
 python scripts/run_m13_alignment.py --out data/m13/alignment_v1
 ```
 
+## M13.3–6 — coupled residual experts and evidence atlas
+
+See [combined M13 runbook](docs/M13_COUPLED_EXPERTS.md). Reuse the committed M13 alignment snapshot; no network acquisition.
+
+```powershell
+python scripts/run_m13_coupling.py --out data/m13/coupling_v1
+```
+
 ## Documentation
 
 - [18-dataset source catalog](catalog/datasets.json)
