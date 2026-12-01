@@ -1,0 +1,11 @@
+site_id,source_column,region,environment,latitude,longitude,reported_site_depth_ft,complete_days,status,samples_ge_30,samples_ge_31,samples_ge_32
+USGS-CREST-PULASKI-LIGHT,Pulaski Light,dry_tortugas,in_situ_reef,24.69355,-82.7728,16,131,observed_only,0,0,0
+USGS-CREST-PULASKI-WEST,Pulaski West,dry_tortugas,in_situ_reef,24.7028,-82.79883,12,131,observed_only,0,0,0
+USGS-CREST-GARDEN-KEY,Garden Key,dry_tortugas,in_situ_reef,24.62074,-82.8674,7,131,observed_only,0,0,0
+USGS-CREST-SOMBRERO,Sombrero,middle_keys,in_situ_reef,24.62687,-81.10893,14,0,no_2024_complete_days,0,0,0
+USGS-CREST-CROCKER,Crocker,upper_keys,in_situ_reef,24.90908,-80.52665,13,0,no_2024_complete_days,0,0,0
+USGS-CREST-MOLASSES,Molasses,upper_keys,in_situ_reef,25.01047,-80.3753,13,0,no_2024_complete_days,0,0,0
+USGS-CREST-FOWEY,Fowey,central_south_biscayne,in_situ_reef,25.59047,-80.0956,13,191,evaluated,763,50,0
+USGS-CREST-BREWSTER,Brewster,central_south_biscayne,in_situ_reef,25.56676,-80.09974,13,191,evaluated,720,45,0
+USGS-CREST-SHADOW,Shadow,central_south_biscayne,in_situ_reef,25.47775,-80.14088,12,190,evaluated,1568,303,22
+USGS-CREST-BBNORTH,BBNorth,central_south_biscayne,in_situ_reef,25.31877,-80.18426,11,190,evaluated,877,59,0

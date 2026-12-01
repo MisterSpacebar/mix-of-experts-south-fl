@@ -1,0 +1,67 @@
+{
+  "complete_days": 255,
+  "concepts": [
+    "salinity",
+    "water_temperature"
+  ],
+  "depth_coverage": [
+    {
+      "complete_days": 255,
+      "depth_m": 1.5,
+      "train_days": 164
+    }
+  ],
+  "metadata": {
+    "archive_reported_depth_m": 1.5,
+    "archive_time_units": "seconds since 1970-01-01 00:00:00 UTC",
+    "depth_labels": [
+      "1.5"
+    ],
+    "depth_reference_verified": false,
+    "latitude": 25.288999557495117,
+    "longitude": -80.39600372314453,
+    "n_archive_times": 6001,
+    "source_name": "Middle Key, FL",
+    "source_quality": "Automated QC checks with periodic manual QC",
+    "source_units": {
+      "depth": "meters",
+      "salinity": "psu",
+      "water_temperature": "degree_celsius"
+    },
+    "station": "MDKF1"
+  },
+  "raw_namespace": "recovery",
+  "raw_records": [
+    {
+      "bytes": 267248,
+      "cache_key": "6676e8d37db5c223fadd2157f93f1b0944e7a3baa86e4f3c602b0b2df8ccac4e",
+      "retrieved_at_utc": "2026-12-01T19:51:22.054279+00:00",
+      "sha256": "128b17ba26bfb851440f715c0fdd17040a573eeb894dc540095aa0a7a5507713",
+      "url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/mdkf1/mdkf1o2024.nc"
+    }
+  ],
+  "regional_pooling_authorized": false,
+  "selection": "fixed training-window joint coverage; unknown depth is local only",
+  "site_id": "NOAA-NDBC_OCEAN-MDKF1",
+  "source_url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/mdkf1/mdkf1o2024.nc",
+  "station": {
+    "core": [
+      "SAL",
+      "OTMP"
+    ],
+    "environment": "nps_bay_monitoring",
+    "id": "MDKF1",
+    "name": "Middle Key",
+    "optional": [],
+    "program": "Everglades National Park",
+    "program_source": "https://www.ndbc.noaa.gov/station_page.php?station=MDKF1",
+    "region": "florida_bay",
+    "source": "ndbc_ocean",
+    "year": 2024
+  },
+  "status": "evaluated",
+  "units": {
+    "salinity": "psu",
+    "water_temperature": "degC"
+  }
+}

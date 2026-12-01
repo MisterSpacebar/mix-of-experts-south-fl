@@ -1,0 +1,223 @@
+{
+  "config": {
+    "bay_year": 2024,
+    "met_year": 2025,
+    "old_checkpoint_sha256": "521ab539ca6a5b1cc893b983d4c6ad31d7c0177fd68973ef453a46ff8a100587",
+    "old_raw_root": "data/raw/m12_noaa_v1",
+    "old_registry_sha256": "b1d2e8be27266b82fb690f9f1bf7bdc7e889c0459fcbb8f89679c94b81876518",
+    "protocol": "m12_7_recovery_v1",
+    "raw_root": "data/raw/m12_recovery_v1",
+    "reef_model_window": [
+      "2024-01-01",
+      "2024-05-31"
+    ],
+    "reef_version": 9
+  },
+  "stages": {
+    "bay_BKYF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "6bf8a4d006932ec3d726475002c1645f238d030b93d50f607fd4d501fa56c068",
+        "manifest.json": "e7119d62d133ee56bbd1943df5602b3f5739404b8988ae7c4b8c50a3d2f92c9b",
+        "models.json": "a0b1eb58dcf742e023cc3628500147ca0bfa17be2751646df6704e39a09198a0",
+        "predictions.csv": "aa37b1efce1c23141762a29685b7e83ee2d8d53b9c25b199ecaf8d809a1e8375"
+      },
+      "path": "stages/bay_BKYF1/attempt_01",
+      "status": "complete"
+    },
+    "bay_BNKF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "b05b9682e5b10bbd2e096293dee5f8cded8f72068349842e86d56acc401a8a97",
+        "manifest.json": "5948df89749116b6e3edd385bdc233cc29b59c885dfef6b6e2a6dfb2d5f3949f",
+        "models.json": "aab9f95ccc08b8b350636e484a90b5c5157bda1338c10c5fcbc279c7b3e0c5ad",
+        "predictions.csv": "be6374ff203e29823592a8e6ccf69d9aa2cc7f0d0c07f9b44a7c6e398948cf99"
+      },
+      "path": "stages/bay_BNKF1/attempt_01",
+      "status": "complete"
+    },
+    "bay_DKKF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "17fc7cbaca18cdfa745a6241cb7ad95fcba16f8db36488393b2841b1e47c4a0c",
+        "manifest.json": "7ee980998a8bcc4dd834acf30ad906cfdeffc4cd705882bd27bc051a5431865e",
+        "models.json": "f02afc7923cb6158250995abf130157744751e055d6f6a29c3761e1a7c9c8a96",
+        "predictions.csv": "144fea8d3dbd480081154b7908c33a90b7ad1d946b23433a6985e494947d6115"
+      },
+      "path": "stages/bay_DKKF1/attempt_01",
+      "status": "complete"
+    },
+    "bay_MDKF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "4f93f0efadc2bf46c196a9f5d84f5c8d12e1a3810feedbb4dbcbbd441163d92d",
+        "manifest.json": "3761f1b5f832e2faa7c5d0502bcce9bb6a1804b5f358ed76cdc383b7ccf6054b",
+        "models.json": "06afab1736ab7a24611707d970799a5cd84a61c23318df058d4d2c70de0c6093",
+        "predictions.csv": "97fe094aafd3ee679f23425c24c38ddba45babbb2380bd3a9c1eedfad380b6a7"
+      },
+      "path": "stages/bay_MDKF1/attempt_01",
+      "status": "complete"
+    },
+    "bay_MUKF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "70f48acfe65d2700617d90140dcc795dd078524daad7fa3f645b0b6f12689846",
+        "manifest.json": "0580becdd0a0216e784de6d47d7d0259335a470fd1d84a0904b1e99219562fac",
+        "models.json": "1c75101768aeebffb65af149288fa843f5db81522c0f03c25460e748b8df3be1",
+        "predictions.csv": "67d50722f6f44f617ac5a38aa1e249038087fb6033521dda8bdda98c7d67d528"
+      },
+      "path": "stages/bay_MUKF1/attempt_01",
+      "status": "complete"
+    },
+    "bay_PKYF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "d709e05fe5045328688d4f628a5d59cb53baa8d21b52c5b7010ae4b5cbe21bf7",
+        "manifest.json": "50f85ca9d0ef5b7b91a018b1cffb984b4b2c806c1876ac84694b94e85d05341c",
+        "models.json": "7d1e416d030d1af704ee13440cc784c2746fd6db6506e06a5a6af438ea7c36ff",
+        "predictions.csv": "696b2daed85ebea0c1fb16ecedfb606020bfa90e1fc0ce429ece49f51c24109c"
+      },
+      "path": "stages/bay_PKYF1/attempt_01",
+      "status": "complete"
+    },
+    "integration": {
+      "attempt": 1,
+      "dependencies": {
+        "bay_BKYF1": {
+          "daily.csv": "6bf8a4d006932ec3d726475002c1645f238d030b93d50f607fd4d501fa56c068",
+          "manifest.json": "e7119d62d133ee56bbd1943df5602b3f5739404b8988ae7c4b8c50a3d2f92c9b",
+          "models.json": "a0b1eb58dcf742e023cc3628500147ca0bfa17be2751646df6704e39a09198a0",
+          "predictions.csv": "aa37b1efce1c23141762a29685b7e83ee2d8d53b9c25b199ecaf8d809a1e8375"
+        },
+        "bay_BNKF1": {
+          "daily.csv": "b05b9682e5b10bbd2e096293dee5f8cded8f72068349842e86d56acc401a8a97",
+          "manifest.json": "5948df89749116b6e3edd385bdc233cc29b59c885dfef6b6e2a6dfb2d5f3949f",
+          "models.json": "aab9f95ccc08b8b350636e484a90b5c5157bda1338c10c5fcbc279c7b3e0c5ad",
+          "predictions.csv": "be6374ff203e29823592a8e6ccf69d9aa2cc7f0d0c07f9b44a7c6e398948cf99"
+        },
+        "bay_DKKF1": {
+          "daily.csv": "17fc7cbaca18cdfa745a6241cb7ad95fcba16f8db36488393b2841b1e47c4a0c",
+          "manifest.json": "7ee980998a8bcc4dd834acf30ad906cfdeffc4cd705882bd27bc051a5431865e",
+          "models.json": "f02afc7923cb6158250995abf130157744751e055d6f6a29c3761e1a7c9c8a96",
+          "predictions.csv": "144fea8d3dbd480081154b7908c33a90b7ad1d946b23433a6985e494947d6115"
+        },
+        "bay_MDKF1": {
+          "daily.csv": "4f93f0efadc2bf46c196a9f5d84f5c8d12e1a3810feedbb4dbcbbd441163d92d",
+          "manifest.json": "3761f1b5f832e2faa7c5d0502bcce9bb6a1804b5f358ed76cdc383b7ccf6054b",
+          "models.json": "06afab1736ab7a24611707d970799a5cd84a61c23318df058d4d2c70de0c6093",
+          "predictions.csv": "97fe094aafd3ee679f23425c24c38ddba45babbb2380bd3a9c1eedfad380b6a7"
+        },
+        "bay_MUKF1": {
+          "daily.csv": "70f48acfe65d2700617d90140dcc795dd078524daad7fa3f645b0b6f12689846",
+          "manifest.json": "0580becdd0a0216e784de6d47d7d0259335a470fd1d84a0904b1e99219562fac",
+          "models.json": "1c75101768aeebffb65af149288fa843f5db81522c0f03c25460e748b8df3be1",
+          "predictions.csv": "67d50722f6f44f617ac5a38aa1e249038087fb6033521dda8bdda98c7d67d528"
+        },
+        "bay_PKYF1": {
+          "daily.csv": "d709e05fe5045328688d4f628a5d59cb53baa8d21b52c5b7010ae4b5cbe21bf7",
+          "manifest.json": "50f85ca9d0ef5b7b91a018b1cffb984b4b2c806c1876ac84694b94e85d05341c",
+          "models.json": "7d1e416d030d1af704ee13440cc784c2746fd6db6506e06a5a6af438ea7c36ff",
+          "predictions.csv": "696b2daed85ebea0c1fb16ecedfb606020bfa90e1fc0ce429ece49f51c24109c"
+        },
+        "met_LONF1": {
+          "daily.csv": "1be2d02afe8bf3715a3e69ed5d98e71dbd0a3e1c2c16bb780ac6b7b1ecb093c2",
+          "manifest.json": "6f44731f2c0a4bb04469344686f6359995bc14354df242e07dc57f8c22f460f0",
+          "models.json": "037ef3a951c3162d1c0c496de4022a00ae12615aa3f7789deadf962bc6cbda45",
+          "predictions.csv": "63ca43322f7b1d6d840b9c7454e407a138aa9673ba49789ab07aeae34ec45dcd"
+        },
+        "met_SANF1": {
+          "daily.csv": "60e2b5b7047ce2789ef85bc2ca8092c2fe8d4542b855db221dd5627a81eb7cdb",
+          "manifest.json": "5a49c5b413050090f5ae2abf02eea992461e9d901ef8026c77fbec1d4e338289",
+          "models.json": "1f63cc7a81921f3cda43114920c0fdc4feb4dac64729ef472489ac84cab13785",
+          "predictions.csv": "633a1b518737960b6c0ae08793655736962ba264d9dc413029893b3024fbbd0a"
+        },
+        "met_SMKF1": {
+          "daily.csv": "bf74a163aee6920ae890bc93d993aef98ce9ec032d81be9f47f1a24031252e68",
+          "manifest.json": "d524d27325e7cfda745b535f0654387600bd0fdd59c6c462d9684a0626ed5b01",
+          "models.json": "fff9e24bed5d7aeedf9fc45dbcb2076ffe2571b2980e0b40dbf0e4736611417f",
+          "predictions.csv": "3466ccb74edf7f4955d75f32f2c9c8be1dc687958d666a7cd2979ca1aabc946c"
+        },
+        "reef": {
+          "daily.csv": "966e35e9fbd55a3602e8975a658834bbba5cdd781f874eb63ffe98dede91324c",
+          "inventory.csv": "7cdd252c715b184531649afa9299d03956ca6122437216b48e45eb92be4d0ca3",
+          "manifest.json": "32793dc9bfabc8dbff40ba8f333d199de9c27916d7b742983c7be0fb03ad3223",
+          "models.json": "1d7ceaf148b89704323f638edbd20be4f5d69f974fa83be346eaf791168400cb",
+          "predictions.csv": "f9e52af70ae3b0208cc29d33417ed9d86a613473676b9e02ab3cbd8b0a97177f"
+        }
+      },
+      "files": {
+        "atlas.html": "457bbf2e6888522e98e196c4ae5d4cee5e77bfbf6eae3aca5233c88773ad25c7",
+        "bay_cohort_audit.csv": "1f21f41a31dc8c9d8ee2fc7b9fda069ce4a62284021191970bbce1bc5cb66f79",
+        "bay_fold_models.json": "9aa014e80c77fa78f12b2680d6e1f84655ae312f1ceec66df4f290084993c113",
+        "bay_metrics.csv": "8201fc9bf53656006c35c407bc232056f64f9c7fc7b875b10689000913f89761",
+        "bay_paired_comparisons.csv": "537e09b8d0348906a13170b2ee1c08802dd26e844f8bca7c9b3946868ea9ed4c",
+        "bay_predictions.csv": "fde50411ad992bcb3b1486f1461d299cc13933a5f5d713f73ce768244a3a9d5c",
+        "expert_registry.csv": "28c337c89362614a62bfc1402ae74dcb3b86c0b5889de173d3f22b4fc308da34",
+        "manifest.json": "2271f4515efbc1ae9ba6abc311c40d13d2cb24013995e6c1a0bd1be8c1f0c7b5",
+        "metrics.csv": "786984f4760ddf7e0f720a846f7d535935fd3572fa8185ef6422d5db582c44de",
+        "paired_comparisons.csv": "3bb00c1bf96c957baf2eda09078fd244f381863d3d60c44b40b24b7d8547c7a1",
+        "predictions.csv": "9009b3e18513952556f79bb6738a456020a5a62c8c5b930ece9536e0c3ce88a8",
+        "raw_manifest.json": "c90d04d45c0c0418e2825404a10d02d613d2f8a1c1c3fb5700d4355630d7717a",
+        "reef_inventory.csv": "7cdd252c715b184531649afa9299d03956ca6122437216b48e45eb92be4d0ca3",
+        "station_inventory.csv": "fcdcbe1675f096c6c2b4dc2a7edd63cc64eb9ff63230d93edddf8159b9131ebb"
+      },
+      "path": "stages/integration/attempt_01",
+      "status": "complete"
+    },
+    "met_LONF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "1be2d02afe8bf3715a3e69ed5d98e71dbd0a3e1c2c16bb780ac6b7b1ecb093c2",
+        "manifest.json": "6f44731f2c0a4bb04469344686f6359995bc14354df242e07dc57f8c22f460f0",
+        "models.json": "037ef3a951c3162d1c0c496de4022a00ae12615aa3f7789deadf962bc6cbda45",
+        "predictions.csv": "63ca43322f7b1d6d840b9c7454e407a138aa9673ba49789ab07aeae34ec45dcd"
+      },
+      "path": "stages/met_LONF1/attempt_01",
+      "status": "complete"
+    },
+    "met_SANF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "60e2b5b7047ce2789ef85bc2ca8092c2fe8d4542b855db221dd5627a81eb7cdb",
+        "manifest.json": "5a49c5b413050090f5ae2abf02eea992461e9d901ef8026c77fbec1d4e338289",
+        "models.json": "1f63cc7a81921f3cda43114920c0fdc4feb4dac64729ef472489ac84cab13785",
+        "predictions.csv": "633a1b518737960b6c0ae08793655736962ba264d9dc413029893b3024fbbd0a"
+      },
+      "path": "stages/met_SANF1/attempt_01",
+      "status": "complete"
+    },
+    "met_SMKF1": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "bf74a163aee6920ae890bc93d993aef98ce9ec032d81be9f47f1a24031252e68",
+        "manifest.json": "d524d27325e7cfda745b535f0654387600bd0fdd59c6c462d9684a0626ed5b01",
+        "models.json": "fff9e24bed5d7aeedf9fc45dbcb2076ffe2571b2980e0b40dbf0e4736611417f",
+        "predictions.csv": "3466ccb74edf7f4955d75f32f2c9c8be1dc687958d666a7cd2979ca1aabc946c"
+      },
+      "path": "stages/met_SMKF1/attempt_01",
+      "status": "complete"
+    },
+    "reef": {
+      "attempt": 2,
+      "dependencies": {},
+      "files": {
+        "daily.csv": "966e35e9fbd55a3602e8975a658834bbba5cdd781f874eb63ffe98dede91324c",
+        "inventory.csv": "7cdd252c715b184531649afa9299d03956ca6122437216b48e45eb92be4d0ca3",
+        "manifest.json": "32793dc9bfabc8dbff40ba8f333d199de9c27916d7b742983c7be0fb03ad3223",
+        "models.json": "1d7ceaf148b89704323f638edbd20be4f5d69f974fa83be346eaf791168400cb",
+        "predictions.csv": "f9e52af70ae3b0208cc29d33417ed9d86a613473676b9e02ab3cbd8b0a97177f"
+      },
+      "path": "stages/reef/attempt_02",
+      "status": "complete"
+    }
+  }
+}

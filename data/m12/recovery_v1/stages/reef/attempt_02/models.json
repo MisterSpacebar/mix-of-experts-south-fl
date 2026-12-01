@@ -1,0 +1,46 @@
+{
+  "USGS-CREST-BBNORTH": {
+    "ar_weight": 0,
+    "beta": 0.8784176690165809,
+    "intercept": 2.93233361736225,
+    "n_test": 31,
+    "n_train": 90,
+    "n_validation": 30,
+    "test_end": "2024-05-31",
+    "train_end": "2024-03-31",
+    "validation_end": "2024-04-30"
+  },
+  "USGS-CREST-BREWSTER": {
+    "ar_weight": 0,
+    "beta": 0.864693367124183,
+    "intercept": 3.2814379352322156,
+    "n_test": 31,
+    "n_train": 90,
+    "n_validation": 30,
+    "test_end": "2024-05-31",
+    "train_end": "2024-03-31",
+    "validation_end": "2024-04-30"
+  },
+  "USGS-CREST-FOWEY": {
+    "ar_weight": 0,
+    "beta": 0.8712391981640423,
+    "intercept": 3.126176774869723,
+    "n_test": 31,
+    "n_train": 90,
+    "n_validation": 30,
+    "test_end": "2024-05-31",
+    "train_end": "2024-03-31",
+    "validation_end": "2024-04-30"
+  },
+  "USGS-CREST-SHADOW": {
+    "ar_weight": 0,
+    "beta": 0.892678823601603,
+    "intercept": 2.567750679319772,
+    "n_test": 31,
+    "n_train": 90,
+    "n_validation": 30,
+    "test_end": "2024-05-31",
+    "train_end": "2024-03-31",
+    "validation_end": "2024-04-30"
+  }
+}

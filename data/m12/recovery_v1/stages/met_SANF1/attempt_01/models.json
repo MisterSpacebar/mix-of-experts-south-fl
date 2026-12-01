@@ -1,0 +1,2251 @@
+{
+  "original": {
+    "concepts": [
+      "air_temperature",
+      "air_pressure",
+      "wind_speed"
+    ],
+    "edges": [
+      {
+        "edge_kind": "self_memory",
+        "interpretation": "held-out predictive association; NOT demonstrated causality",
+        "sign": "positive",
+        "source_concept": "air_temperature",
+        "target_concept": "air_temperature",
+        "weight": 0.936583
+      },
+      {
+        "edge_kind": "cross_concept",
+        "interpretation": "held-out predictive association; NOT demonstrated causality",
+        "sign": "positive",
+        "source_concept": "air_pressure",
+        "target_concept": "air_temperature",
+        "weight": 0.087958
+      },
+      {
+        "edge_kind": "cross_concept",
+        "interpretation": "held-out predictive association; NOT demonstrated causality",
+        "sign": "negative",
+        "source_concept": "wind_speed",
+        "target_concept": "air_temperature",
+        "weight": -0.04798
+      },
+      {
+        "edge_kind": "cross_concept",
+        "interpretation": "held-out predictive association; NOT demonstrated causality",
+        "sign": "negative",
+        "source_concept": "air_temperature",
+        "target_concept": "air_pressure",
+        "weight": -0.059928
+      },
+      {
+        "edge_kind": "self_memory",
+        "interpretation": "held-out predictive association; NOT demonstrated causality",
+        "sign": "positive",
+        "source_concept": "air_pressure",
+        "target_concept": "air_pressure",
+        "weight": 0.729648
+      },
+      {
+        "edge_kind": "cross_concept",
+        "interpretation": "held-out predictive association; NOT demonstrated causality",
+        "sign": "negative",
+        "source_concept": "wind_speed",
+        "target_concept": "air_pressure",
+        "weight": -0.052088
+      },
+      {
+        "edge_kind": "cross_concept",
+        "interpretation": "held-out predictive association; NOT demonstrated causality",
+        "sign": "negative",
+        "source_concept": "air_temperature",
+        "target_concept": "wind_speed",
+        "weight": -0.079203
+      },
+      {
+        "edge_kind": "cross_concept",
+        "interpretation": "held-out predictive association; NOT demonstrated causality",
+        "sign": "positive",
+        "source_concept": "air_pressure",
+        "target_concept": "wind_speed",
+        "weight": 0.059418
+      },
+      {
+        "edge_kind": "self_memory",
+        "interpretation": "held-out predictive association; NOT demonstrated causality",
+        "sign": "positive",
+        "source_concept": "wind_speed",
+        "target_concept": "wind_speed",
+        "weight": 0.589273
+      }
+    ],
+    "evaluation": [
+      {
+        "concept": "air_temperature",
+        "fcm_mae": 0.976036,
+        "fcm_rmse": 1.522771,
+        "fcm_vs_persistence_mae_delta": -0.024913,
+        "fcm_vs_self_ar_mae_delta": 0.021582,
+        "n_test_pairs": 74,
+        "persistence_mae": 1.000949,
+        "self_ar_mae": 0.954454,
+        "test_target_mean": 24.269312,
+        "train_climatology_mae": 1.785141,
+        "unit_note": "native source unit; verify in panel plan"
+      },
+      {
+        "concept": "air_pressure",
+        "fcm_mae": 1.240493,
+        "fcm_rmse": 1.649167,
+        "fcm_vs_persistence_mae_delta": -0.083738,
+        "fcm_vs_self_ar_mae_delta": -0.014735,
+        "n_test_pairs": 74,
+        "persistence_mae": 1.32423,
+        "self_ar_mae": 1.255228,
+        "test_target_mean": 1017.13839,
+        "train_climatology_mae": 2.204314,
+        "unit_note": "native source unit; verify in panel plan"
+      },
+      {
+        "concept": "wind_speed",
+        "fcm_mae": 1.579611,
+        "fcm_rmse": 2.076016,
+        "fcm_vs_persistence_mae_delta": -0.2969,
+        "fcm_vs_self_ar_mae_delta": -0.002441,
+        "n_test_pairs": 74,
+        "persistence_mae": 1.876511,
+        "self_ar_mae": 1.582051,
+        "test_target_mean": 6.738187,
+        "train_climatology_mae": 1.883953,
+        "unit_note": "native source unit; verify in panel plan"
+      }
+    ],
+    "forecast_type": "one-day-ahead prediction conditioned on observed previous-day state",
+    "intercepts": [
+      0.007359491781317139,
+      0.0016590566019095826,
+      0.0023548131711359703
+    ],
+    "limitations": "predictive associations not causal effects; daily mean and one site only; test result not an operational risk estimate",
+    "matrix_source_to_target": [
+      [
+        0.9365828586611894,
+        -0.059927879125671185,
+        -0.07920311198216268
+      ],
+      [
+        0.08795839644772037,
+        0.7296479936153039,
+        0.059418435233126815
+      ],
+      [
+        -0.04797953706752853,
+        -0.05208821927251466,
+        0.5892729919292042
+      ]
+    ],
+    "method": "train-standardized ridge, signed clipped FCM weights, bounded linear-threshold activation, chronological holdout",
+    "n_pairs": 364,
+    "normalization_mean": [
+      25.061795586897805,
+      1017.5713773675793,
+      6.189609332395966
+    ],
+    "normalization_scale": [
+      3.4294371300422597,
+      2.37130146071911,
+      2.2063708905321207
+    ],
+    "predictions": [
+      {
+        "actual": 27.58888888888889,
+        "concept": "air_temperature",
+        "date": "2025-10-19",
+        "fcm": 25.802914204286534,
+        "persistence": 26.57777777777778,
+        "self_ar": 26.489813005814522
+      },
+      {
+        "actual": 27.525,
+        "concept": "air_temperature",
+        "date": "2025-10-20",
+        "fcm": 27.063356025742806,
+        "persistence": 27.58888888888889,
+        "self_ar": 27.425420917902578
+      },
+      {
+        "actual": 27.245833333333334,
+        "concept": "air_temperature",
+        "date": "2025-10-21",
+        "fcm": 27.284987454663835,
+        "persistence": 27.525,
+        "self_ar": 27.366302835545362
+      },
+      {
+        "actual": 27.54652777777778,
+        "concept": "air_temperature",
+        "date": "2025-10-22",
+        "fcm": 26.91807210238602,
+        "persistence": 27.245833333333334,
+        "self_ar": 27.107982519158416
+      },
+      {
+        "actual": 27.30625,
+        "concept": "air_temperature",
+        "date": "2025-10-23",
+        "fcm": 27.161753356298995,
+        "persistence": 27.54652777777778,
+        "self_ar": 27.38622305894834
+      },
+      {
+        "actual": 26.877777777777776,
+        "concept": "air_temperature",
+        "date": "2025-10-24",
+        "fcm": 26.89326862136738,
+        "persistence": 27.30625,
+        "self_ar": 27.163887662257082
+      },
+      {
+        "actual": 26.788888888888888,
+        "concept": "air_temperature",
+        "date": "2025-10-25",
+        "fcm": 26.128095260739755,
+        "persistence": 26.877777777777776,
+        "self_ar": 26.767410957752734
+      },
+      {
+        "actual": 27.072222222222223,
+        "concept": "air_temperature",
+        "date": "2025-10-26",
+        "fcm": 25.96361669264634,
+        "persistence": 26.788888888888888,
+        "self_ar": 26.685159712734006
+      },
+      {
+        "actual": 27.677777777777777,
+        "concept": "air_temperature",
+        "date": "2025-10-27",
+        "fcm": 26.09103640928854,
+        "persistence": 27.072222222222223,
+        "self_ar": 26.94733555623121
+      },
+      {
+        "actual": 27.520833333333332,
+        "concept": "air_temperature",
+        "date": "2025-10-28",
+        "fcm": 26.496262823902093,
+        "persistence": 27.677777777777777,
+        "self_ar": 27.507672162921306
+      },
+      {
+        "actual": 26.468055555555555,
+        "concept": "air_temperature",
+        "date": "2025-10-29",
+        "fcm": 26.43605042935534,
+        "persistence": 27.520833333333332,
+        "self_ar": 27.36244730843511
+      },
+      {
+        "actual": 25.153472222222224,
+        "concept": "air_temperature",
+        "date": "2025-10-30",
+        "fcm": 25.26243626918579,
+        "persistence": 26.468055555555555,
+        "self_ar": 26.388284125244525
+      },
+      {
+        "actual": 23.832638888888887,
+        "concept": "air_temperature",
+        "date": "2025-10-31",
+        "fcm": 24.138364887018785,
+        "persistence": 25.153472222222224,
+        "self_ar": 25.17186532195971
+      },
+      {
+        "actual": 23.086111111111112,
+        "concept": "air_temperature",
+        "date": "2025-11-01",
+        "fcm": 23.605970551606937,
+        "persistence": 23.832638888888887,
+        "self_ar": 23.949663228009513
+      },
+      {
+        "actual": 24.63125,
+        "concept": "air_temperature",
+        "date": "2025-11-02",
+        "fcm": 23.093603124251743,
+        "persistence": 23.086111111111112,
+        "self_ar": 23.258881287422522
+      },
+      {
+        "actual": 24.690277777777776,
+        "concept": "air_temperature",
+        "date": "2025-11-03",
+        "fcm": 24.423514763226436,
+        "persistence": 24.63125,
+        "self_ar": 24.68863925747467
+      },
+      {
+        "actual": 24.76388888888889,
+        "concept": "air_temperature",
+        "date": "2025-11-04",
+        "fcm": 24.68190706280017,
+        "persistence": 24.690277777777776,
+        "self_ar": 24.743259224869917
+      },
+      {
+        "actual": 24.839583333333334,
+        "concept": "air_temperature",
+        "date": "2025-11-05",
+        "fcm": 24.915654862456933,
+        "persistence": 24.76388888888889,
+        "self_ar": 24.811373537151056
+      },
+      {
+        "actual": 25.218055555555555,
+        "concept": "air_temperature",
+        "date": "2025-11-06",
+        "fcm": 25.114558834756945,
+        "persistence": 24.839583333333334,
+        "self_ar": 24.88141561298732
+      },
+      {
+        "actual": 26.57361111111111,
+        "concept": "air_temperature",
+        "date": "2025-11-07",
+        "fcm": 25.18005037697575,
+        "persistence": 25.218055555555555,
+        "self_ar": 25.23162599216863
+      },
+      {
+        "actual": 26.3,
+        "concept": "air_temperature",
+        "date": "2025-11-08",
+        "fcm": 26.11794689527695,
+        "persistence": 26.57361111111111,
+        "self_ar": 26.485957478704265
+      },
+      {
+        "actual": 27.20763888888889,
+        "concept": "air_temperature",
+        "date": "2025-11-09",
+        "fcm": 25.886168356285495,
+        "persistence": 26.3,
+        "self_ar": 26.232777865130988
+      },
+      {
+        "actual": 25.24861111111111,
+        "concept": "air_temperature",
+        "date": "2025-11-10",
+        "fcm": 27.049173494311148,
+        "persistence": 27.20763888888889,
+        "self_ar": 27.07264018731443
+      },
+      {
+        "actual": 17.538194444444443,
+        "concept": "air_temperature",
+        "date": "2025-11-11",
+        "fcm": 25.16751427653748,
+        "persistence": 25.24861111111111,
+        "self_ar": 25.259899857643816
+      },
+      {
+        "actual": 19.533333333333335,
+        "concept": "air_temperature",
+        "date": "2025-11-12",
+        "fcm": 18.463577408982843,
+        "persistence": 17.538194444444443,
+        "self_ar": 18.125246940120675
+      },
+      {
+        "actual": 21.727083333333333,
+        "concept": "air_temperature",
+        "date": "2025-11-13",
+        "fcm": 20.324044237015762,
+        "persistence": 19.533333333333335,
+        "self_ar": 19.971401838080148
+      },
+      {
+        "actual": 22.144444444444446,
+        "concept": "air_temperature",
+        "date": "2025-11-14",
+        "fcm": 22.13877282907365,
+        "persistence": 21.727083333333333,
+        "self_ar": 22.00133686162834
+      },
+      {
+        "actual": 22.964583333333334,
+        "concept": "air_temperature",
+        "date": "2025-11-15",
+        "fcm": 22.43207443948936,
+        "persistence": 22.144444444444446,
+        "self_ar": 22.387532160505348
+      },
+      {
+        "actual": 22.90416666666667,
+        "concept": "air_temperature",
+        "date": "2025-11-16",
+        "fcm": 23.019485629596062,
+        "persistence": 22.964583333333334,
+        "self_ar": 23.146428413373478
+      },
+      {
+        "actual": 23.177083333333332,
+        "concept": "air_temperature",
+        "date": "2025-11-17",
+        "fcm": 22.840315711211503,
+        "persistence": 22.90416666666667,
+        "self_ar": 23.09052327027481
+      },
+      {
+        "actual": 23.897202797202798,
+        "concept": "air_temperature",
+        "date": "2025-11-18",
+        "fcm": 23.218335078117814,
+        "persistence": 23.177083333333332,
+        "self_ar": 23.343060295996377
+      },
+      {
+        "actual": 25.240277777777777,
+        "concept": "air_temperature",
+        "date": "2025-11-19",
+        "fcm": 23.936955560750707,
+        "persistence": 23.897202797202798,
+        "self_ar": 24.009405923733073
+      },
+      {
+        "actual": 24.565034965034965,
+        "concept": "air_temperature",
+        "date": "2025-11-20",
+        "fcm": 25.364795982740475,
+        "persistence": 25.240277777777777,
+        "self_ar": 25.252188803423312
+      },
+      {
+        "actual": 24.87291666666667,
+        "concept": "air_temperature",
+        "date": "2025-11-21",
+        "fcm": 24.77994182698499,
+        "persistence": 24.565034965034965,
+        "self_ar": 24.6273687304953
+      },
+      {
+        "actual": 24.57847222222222,
+        "concept": "air_temperature",
+        "date": "2025-11-22",
+        "fcm": 24.968176338893834,
+        "persistence": 24.87291666666667,
+        "self_ar": 24.912259829869345
+      },
+      {
+        "actual": 23.961111111111112,
+        "concept": "air_temperature",
+        "date": "2025-11-23",
+        "fcm": 24.710229817885967,
+        "persistence": 24.57847222222222,
+        "self_ar": 24.639802580744796
+      },
+      {
+        "actual": 24.374305555555555,
+        "concept": "air_temperature",
+        "date": "2025-11-24",
+        "fcm": 24.19267919461058,
+        "persistence": 23.961111111111112,
+        "self_ar": 24.06854198057565
+      },
+      {
+        "actual": 25.763194444444444,
+        "concept": "air_temperature",
+        "date": "2025-11-25",
+        "fcm": 24.558900896753425,
+        "persistence": 24.374305555555555,
+        "self_ar": 24.4508817523424
+      },
+      {
+        "actual": 26.178472222222222,
+        "concept": "air_temperature",
+        "date": "2025-11-26",
+        "fcm": 25.654214493246236,
+        "persistence": 25.763194444444444,
+        "self_ar": 25.73605745576006
+      },
+      {
+        "actual": 25.602083333333333,
+        "concept": "air_temperature",
+        "date": "2025-11-27",
+        "fcm": 26.212508812605197,
+        "persistence": 26.178472222222222,
+        "self_ar": 26.120324991081944
+      },
+      {
+        "actual": 20.913194444444443,
+        "concept": "air_temperature",
+        "date": "2025-11-28",
+        "fcm": 25.82218240119783,
+        "persistence": 25.602083333333333,
+        "self_ar": 25.586977074163613
+      },
+      {
+        "actual": 21.959027777777777,
+        "concept": "air_temperature",
+        "date": "2025-11-29",
+        "fcm": 21.031433714428395,
+        "persistence": 20.913194444444443,
+        "self_ar": 21.24822389942559
+      },
+      {
+        "actual": 23.883333333333333,
+        "concept": "air_temperature",
+        "date": "2025-11-30",
+        "fcm": 21.987330727353275,
+        "persistence": 21.959027777777777,
+        "self_ar": 22.215961204099088
+      },
+      {
+        "actual": 24.898611111111112,
+        "concept": "air_temperature",
+        "date": "2025-12-01",
+        "fcm": 23.73285762748492,
+        "persistence": 23.883333333333333,
+        "self_ar": 23.99657214118426
+      },
+      {
+        "actual": 25.90138888888889,
+        "concept": "air_temperature",
+        "date": "2025-12-02",
+        "fcm": 24.783086785153653,
+        "persistence": 24.898611111111112,
+        "self_ar": 24.93603558038257
+      },
+      {
+        "actual": 24.463194444444444,
+        "concept": "air_temperature",
+        "date": "2025-12-03",
+        "fcm": 25.428531899377663,
+        "persistence": 25.90138888888889,
+        "self_ar": 25.86393243825012
+      },
+      {
+        "actual": 23.947222222222223,
+        "concept": "air_temperature",
+        "date": "2025-12-04",
+        "fcm": 24.676578159447015,
+        "persistence": 24.463194444444444,
+        "self_ar": 24.533132997361133
+      },
+      {
+        "actual": 25.665972222222223,
+        "concept": "air_temperature",
+        "date": "2025-12-05",
+        "fcm": 24.228014538854733,
+        "persistence": 23.947222222222223,
+        "self_ar": 24.055690223541472
+      },
+      {
+        "actual": 26.020833333333332,
+        "concept": "air_temperature",
+        "date": "2025-12-06",
+        "fcm": 25.75600810287796,
+        "persistence": 25.665972222222223,
+        "self_ar": 25.646095156520825
+      },
+      {
+        "actual": 26.411805555555556,
+        "concept": "air_temperature",
+        "date": "2025-12-07",
+        "fcm": 26.023737534826083,
+        "persistence": 26.020833333333332,
+        "self_ar": 25.974457548744038
+      },
+      {
+        "actual": 25.8875,
+        "concept": "air_temperature",
+        "date": "2025-12-08",
+        "fcm": 26.22356460267984,
+        "persistence": 26.411805555555556,
+        "self_ar": 26.336234509256112
+      },
+      {
+        "actual": 23.644444444444446,
+        "concept": "air_temperature",
+        "date": "2025-12-09",
+        "fcm": 25.573613216413356,
+        "persistence": 25.8875,
+        "self_ar": 25.851080681215944
+      },
+      {
+        "actual": 22.8875,
+        "concept": "air_temperature",
+        "date": "2025-12-10",
+        "fcm": 23.374633640340715,
+        "persistence": 23.644444444444446,
+        "self_ar": 23.77552192019642
+      },
+      {
+        "actual": 22.272916666666667,
+        "concept": "air_temperature",
+        "date": "2025-12-11",
+        "fcm": 22.62150647771487,
+        "persistence": 22.8875,
+        "self_ar": 23.075101161833796
+      },
+      {
+        "actual": 22.304166666666667,
+        "concept": "air_temperature",
+        "date": "2025-12-12",
+        "fcm": 22.400294758316623,
+        "persistence": 22.272916666666667,
+        "self_ar": 22.50641091307148
+      },
+      {
+        "actual": 23.518055555555556,
+        "concept": "air_temperature",
+        "date": "2025-12-13",
+        "fcm": 22.622631276523144,
+        "persistence": 22.304166666666667,
+        "self_ar": 22.535327366398377
+      },
+      {
+        "actual": 24.124305555555555,
+        "concept": "air_temperature",
+        "date": "2025-12-14",
+        "fcm": 23.582181641298032,
+        "persistence": 23.518055555555556,
+        "self_ar": 23.658570931185412
+      },
+      {
+        "actual": 22.601388888888888,
+        "concept": "air_temperature",
+        "date": "2025-12-15",
+        "fcm": 24.313195498288604,
+        "persistence": 24.124305555555555,
+        "self_ar": 24.219550125727224
+      },
+      {
+        "actual": 21.884722222222223,
+        "concept": "air_temperature",
+        "date": "2025-12-16",
+        "fcm": 22.675199171644497,
+        "persistence": 22.601388888888888,
+        "self_ar": 22.810354966929758
+      },
+      {
+        "actual": 22.790277777777778,
+        "concept": "air_temperature",
+        "date": "2025-12-17",
+        "fcm": 21.883354462115673,
+        "persistence": 21.884722222222223,
+        "self_ar": 22.147204303966245
+      },
+      {
+        "actual": 24.688194444444445,
+        "concept": "air_temperature",
+        "date": "2025-12-18",
+        "fcm": 22.829997633459747,
+        "persistence": 22.790277777777778,
+        "self_ar": 22.98513886259456
+      },
+      {
+        "actual": 25.153472222222224,
+        "concept": "air_temperature",
+        "date": "2025-12-19",
+        "fcm": 24.373209970974237,
+        "persistence": 24.688194444444445,
+        "self_ar": 24.741331461314793
+      },
+      {
+        "actual": 22.988194444444446,
+        "concept": "air_temperature",
+        "date": "2025-12-20",
+        "fcm": 25.15967936785063,
+        "persistence": 25.153472222222224,
+        "self_ar": 25.17186532195971
+      },
+      {
+        "actual": 23.979861111111113,
+        "concept": "air_temperature",
+        "date": "2025-12-21",
+        "fcm": 23.355707483772044,
+        "persistence": 22.988194444444446,
+        "self_ar": 23.168276400331578
+      },
+      {
+        "actual": 23.943055555555556,
+        "concept": "air_temperature",
+        "date": "2025-12-22",
+        "fcm": 24.41824115652823,
+        "persistence": 23.979861111111113,
+        "self_ar": 24.085891852571788
+      },
+      {
+        "actual": 24.443055555555556,
+        "concept": "air_temperature",
+        "date": "2025-12-23",
+        "fcm": 24.328459025262088,
+        "persistence": 23.943055555555556,
+        "self_ar": 24.051834696431218
+      },
+      {
+        "actual": 23.273611111111112,
+        "concept": "air_temperature",
+        "date": "2025-12-24",
+        "fcm": 24.748572963540752,
+        "persistence": 24.443055555555556,
+        "self_ar": 24.51449794966158
+      },
+      {
+        "actual": 22.568055555555556,
+        "concept": "air_temperature",
+        "date": "2025-12-25",
+        "fcm": 23.904816296310912,
+        "persistence": 23.273611111111112,
+        "self_ar": 23.432380007383905
+      },
+      {
+        "actual": 22.64375,
+        "concept": "air_temperature",
+        "date": "2025-12-26",
+        "fcm": 23.172867757664072,
+        "persistence": 22.568055555555556,
+        "self_ar": 22.779510750047734
+      },
+      {
+        "actual": 22.03076923076923,
+        "concept": "air_temperature",
+        "date": "2025-12-27",
+        "fcm": 23.124166682323438,
+        "persistence": 22.64375,
+        "self_ar": 22.849552825883997
+      },
+      {
+        "actual": 22.52638888888889,
+        "concept": "air_temperature",
+        "date": "2025-12-28",
+        "fcm": 22.49649085969287,
+        "persistence": 22.03076923076923,
+        "self_ar": 22.28234547216409
+      },
+      {
+        "actual": 23.242361111111112,
+        "concept": "air_temperature",
+        "date": "2025-12-29",
+        "fcm": 23.037565426956903,
+        "persistence": 22.52638888888889,
+        "self_ar": 22.740955478945203
+      },
+      {
+        "actual": 21.304861111111112,
+        "concept": "air_temperature",
+        "date": "2025-12-30",
+        "fcm": 23.68183398765212,
+        "persistence": 23.242361111111112,
+        "self_ar": 23.40346355405701
+      },
+      {
+        "actual": 16.978472222222223,
+        "concept": "air_temperature",
+        "date": "2025-12-31",
+        "fcm": 21.476481940788652,
+        "persistence": 21.304861111111112,
+        "self_ar": 21.61064344778937
+      },
+      {
+        "actual": 1014.95625,
+        "concept": "air_pressure",
+        "date": "2025-10-19",
+        "fcm": 1014.6439296058383,
+        "persistence": 1013.88125,
+        "self_ar": 1014.8680963253069
+      },
+      {
+        "actual": 1015.9854166666667,
+        "concept": "air_pressure",
+        "date": "2025-10-20",
+        "fcm": 1015.519049391718,
+        "persistence": 1014.95625,
+        "self_ar": 1015.656756448154
+      },
+      {
+        "actual": 1015.7923611111111,
+        "concept": "air_pressure",
+        "date": "2025-10-21",
+        "fcm": 1016.3856396700891,
+        "persistence": 1015.9854166666667,
+        "self_ar": 1016.4117915270041
+      },
+      {
+        "actual": 1015.5909722222223,
+        "concept": "air_pressure",
+        "date": "2025-10-22",
+        "fcm": 1016.195620192425,
+        "persistence": 1015.7923611111111,
+        "self_ar": 1016.2701587659242
+      },
+      {
+        "actual": 1015.5694444444445,
+        "concept": "air_pressure",
+        "date": "2025-10-23",
+        "fcm": 1016.0269646214498,
+        "persistence": 1015.5909722222223,
+        "self_ar": 1016.1224123604813
+      },
+      {
+        "actual": 1015.0645833333333,
+        "concept": "air_pressure",
+        "date": "2025-10-24",
+        "fcm": 1015.9906566196631,
+        "persistence": 1015.5694444444445,
+        "self_ar": 1016.1066187792098
+      },
+      {
+        "actual": 1014.7965277777778,
+        "concept": "air_pressure",
+        "date": "2025-10-25",
+        "fcm": 1015.4151020617217,
+        "persistence": 1015.0645833333333,
+        "self_ar": 1015.7362338248752
+      },
+      {
+        "actual": 1012.8486111111112,
+        "concept": "air_pressure",
+        "date": "2025-10-26",
+        "fcm": 1015.1878217297333,
+        "persistence": 1014.7965277777778,
+        "self_ar": 1015.539578264527
+      },
+      {
+        "actual": 1010.0111111111111,
+        "concept": "air_pressure",
+        "date": "2025-10-27",
+        "fcm": 1013.8372443339848,
+        "persistence": 1012.8486111111112,
+        "self_ar": 1014.110513894639
+      },
+      {
+        "actual": 1008.6715277777778,
+        "concept": "air_pressure",
+        "date": "2025-10-28",
+        "fcm": 1011.8911772240825,
+        "persistence": 1010.0111111111111,
+        "self_ar": 1012.028817988984
+      },
+      {
+        "actual": 1009.4701388888889,
+        "concept": "air_pressure",
+        "date": "2025-10-29",
+        "fcm": 1011.1133161658128,
+        "persistence": 1008.6715277777778,
+        "self_ar": 1011.0460496576065
+      },
+      {
+        "actual": 1011.2569444444445,
+        "concept": "air_pressure",
+        "date": "2025-10-30",
+        "fcm": 1011.5225601372613,
+        "persistence": 1009.4701388888889,
+        "self_ar": 1011.6319405757424
+      },
+      {
+        "actual": 1014.9770833333333,
+        "concept": "air_pressure",
+        "date": "2025-10-31",
+        "fcm": 1012.7905790958009,
+        "persistence": 1011.2569444444445,
+        "self_ar": 1012.942807821276
+      },
+      {
+        "actual": 1016.7652777777778,
+        "concept": "air_pressure",
+        "date": "2025-11-01",
+        "fcm": 1015.7334412353449,
+        "persistence": 1014.9770833333333,
+        "self_ar": 1015.672040559062
+      },
+      {
+        "actual": 1016.2597222222222,
+        "concept": "air_pressure",
+        "date": "2025-11-02",
+        "fcm": 1017.038609998201,
+        "persistence": 1016.7652777777778,
+        "self_ar": 1016.9839267453228
+      },
+      {
+        "actual": 1017.0861111111111,
+        "concept": "air_pressure",
+        "date": "2025-11-03",
+        "fcm": 1016.5659742040277,
+        "persistence": 1016.2597222222222,
+        "self_ar": 1016.6130323206246
+      },
+      {
+        "actual": 1020.2597222222222,
+        "concept": "air_pressure",
+        "date": "2025-11-04",
+        "fcm": 1017.240055256995,
+        "persistence": 1017.0861111111111,
+        "self_ar": 1017.2193020533044
+      },
+      {
+        "actual": 1020.5930555555556,
+        "concept": "air_pressure",
+        "date": "2025-11-05",
+        "fcm": 1019.3732874676261,
+        "persistence": 1020.2597222222222,
+        "self_ar": 1019.54758161494
+      },
+      {
+        "actual": 1017.6381944444445,
+        "concept": "air_pressure",
+        "date": "2025-11-06",
+        "fcm": 1019.6776294568306,
+        "persistence": 1020.5930555555556,
+        "self_ar": 1019.7921273894664
+      },
+      {
+        "actual": 1014.1777777777778,
+        "concept": "air_pressure",
+        "date": "2025-11-07",
+        "fcm": 1017.5711725417698,
+        "persistence": 1017.6381944444445,
+        "self_ar": 1017.6243309923635
+      },
+      {
+        "actual": 1013.0291666666667,
+        "concept": "air_pressure",
+        "date": "2025-11-08",
+        "fcm": 1015.0715616358336,
+        "persistence": 1014.1777777777778,
+        "self_ar": 1015.0856401705626
+      },
+      {
+        "actual": 1014.9069444444444,
+        "concept": "air_pressure",
+        "date": "2025-11-09",
+        "fcm": 1014.3728762183933,
+        "persistence": 1013.0291666666667,
+        "self_ar": 1014.2429761891741
+      },
+      {
+        "actual": 1017.0520833333334,
+        "concept": "air_pressure",
+        "date": "2025-11-10",
+        "fcm": 1015.7609759347745,
+        "persistence": 1014.9069444444444,
+        "self_ar": 1015.6205840523388
+      },
+      {
+        "actual": 1023.9111111111112,
+        "concept": "air_pressure",
+        "date": "2025-11-11",
+        "fcm": 1017.1673268350893,
+        "persistence": 1017.0520833333334,
+        "self_ar": 1017.1943380054881
+      },
+      {
+        "actual": 1023.0409722222222,
+        "concept": "air_pressure",
+        "date": "2025-11-12",
+        "fcm": 1022.2250053091126,
+        "persistence": 1023.9111111111112,
+        "self_ar": 1022.22637678673
+      },
+      {
+        "actual": 1020.89375,
+        "concept": "air_pressure",
+        "date": "2025-11-13",
+        "fcm": 1021.5844119178253,
+        "persistence": 1023.0409722222222,
+        "self_ar": 1021.5880104211437
+      },
+      {
+        "actual": 1019.3680555555555,
+        "concept": "air_pressure",
+        "date": "2025-11-14",
+        "fcm": 1019.9517466918454,
+        "persistence": 1020.89375,
+        "self_ar": 1020.0127280569036
+      },
+      {
+        "actual": 1017.1083333333333,
+        "concept": "air_pressure",
+        "date": "2025-11-15",
+        "fcm": 1018.8936631111012,
+        "persistence": 1019.3680555555555,
+        "self_ar": 1018.8934216680822
+      },
+      {
+        "actual": 1014.2291666666666,
+        "concept": "air_pressure",
+        "date": "2025-11-16",
+        "fcm": 1017.2910009938821,
+        "persistence": 1017.1083333333333,
+        "self_ar": 1017.2356051049395
+      },
+      {
+        "actual": 1014.8743055555556,
+        "concept": "air_pressure",
+        "date": "2025-11-17",
+        "fcm": 1015.3756394599068,
+        "persistence": 1014.2291666666666,
+        "self_ar": 1015.1233409774686
+      },
+      {
+        "actual": 1017.4468531468532,
+        "concept": "air_pressure",
+        "date": "2025-11-18",
+        "fcm": 1015.8653394516632,
+        "persistence": 1014.8743055555556,
+        "self_ar": 1015.5966389452498
+      },
+      {
+        "actual": 1019.1736111111111,
+        "concept": "air_pressure",
+        "date": "2025-11-19",
+        "fcm": 1017.5000557151071,
+        "persistence": 1017.4468531468532,
+        "self_ar": 1017.4839558749086
+      },
+      {
+        "actual": 1018.9804195804196,
+        "concept": "air_pressure",
+        "date": "2025-11-20",
+        "fcm": 1018.6670063437191,
+        "persistence": 1019.1736111111111,
+        "self_ar": 1018.7507699662752
+      },
+      {
+        "actual": 1018.19375,
+        "concept": "air_pressure",
+        "date": "2025-11-21",
+        "fcm": 1018.6081795877136,
+        "persistence": 1018.9804195804196,
+        "self_ar": 1018.6090374487607
+      },
+      {
+        "actual": 1018.14375,
+        "concept": "air_pressure",
+        "date": "2025-11-22",
+        "fcm": 1018.021391003367,
+        "persistence": 1018.19375,
+        "self_ar": 1018.0319072832407
+      },
+      {
+        "actual": 1018.2375,
+        "concept": "air_pressure",
+        "date": "2025-11-23",
+        "fcm": 1018.0152648717379,
+        "persistence": 1018.14375,
+        "self_ar": 1017.9952254170616
+      },
+      {
+        "actual": 1018.1125,
+        "concept": "air_pressure",
+        "date": "2025-11-24",
+        "fcm": 1018.1458338573257,
+        "persistence": 1018.2375,
+        "self_ar": 1018.0640039161473
+      },
+      {
+        "actual": 1017.8291666666667,
+        "concept": "air_pressure",
+        "date": "2025-11-25",
+        "fcm": 1018.0338517664079,
+        "persistence": 1018.1125,
+        "self_ar": 1017.9722992506998
+      },
+      {
+        "actual": 1017.91875,
+        "concept": "air_pressure",
+        "date": "2025-11-26",
+        "fcm": 1017.6423628253733,
+        "persistence": 1017.8291666666667,
+        "self_ar": 1017.7644353423525
+      },
+      {
+        "actual": 1017.5673611111112,
+        "concept": "air_pressure",
+        "date": "2025-11-27",
+        "fcm": 1017.8090918889516,
+        "persistence": 1017.91875,
+        "self_ar": 1017.8301570192565
+      },
+      {
+        "actual": 1019.4305555555555,
+        "concept": "air_pressure",
+        "date": "2025-11-28",
+        "fcm": 1017.7223720067668,
+        "persistence": 1017.5673611111112,
+        "self_ar": 1017.5723650152768
+      },
+      {
+        "actual": 1019.1236111111111,
+        "concept": "air_pressure",
+        "date": "2025-11-29",
+        "fcm": 1018.7985478854354,
+        "persistence": 1019.4305555555555,
+        "self_ar": 1018.9392740008059
+      },
+      {
+        "actual": 1017.6006944444445,
+        "concept": "air_pressure",
+        "date": "2025-11-30",
+        "fcm": 1018.5428349864951,
+        "persistence": 1019.1236111111111,
+        "self_ar": 1018.7140881000963
+      },
+      {
+        "actual": 1016.74375,
+        "concept": "air_pressure",
+        "date": "2025-12-01",
+        "fcm": 1017.4547315107399,
+        "persistence": 1017.6006944444445,
+        "self_ar": 1017.5968195927294
+      },
+      {
+        "actual": 1014.5368055555556,
+        "concept": "air_pressure",
+        "date": "2025-12-02",
+        "fcm": 1016.9437926910712,
+        "persistence": 1016.74375,
+        "self_ar": 1016.9681331640513
+      },
+      {
+        "actual": 1016.5791666666667,
+        "concept": "air_pressure",
+        "date": "2025-12-03",
+        "fcm": 1015.2821896103336,
+        "persistence": 1014.5368055555556,
+        "self_ar": 1015.349036348542
+      },
+      {
+        "actual": 1018.5361111111112,
+        "concept": "air_pressure",
+        "date": "2025-12-04",
+        "fcm": 1017.0836358704361,
+        "persistence": 1016.5791666666667,
+        "self_ar": 1016.847388687879
+      },
+      {
+        "actual": 1017.5347222222222,
+        "concept": "air_pressure",
+        "date": "2025-12-05",
+        "fcm": 1018.372065641454,
+        "persistence": 1018.5361111111112,
+        "self_ar": 1018.2830761724938
+      },
+      {
+        "actual": 1015.8777777777777,
+        "concept": "air_pressure",
+        "date": "2025-12-06",
+        "fcm": 1017.6044337092637,
+        "persistence": 1017.5347222222222,
+        "self_ar": 1017.5484199081876
+      },
+      {
+        "actual": 1015.1416666666667,
+        "concept": "air_pressure",
+        "date": "2025-12-07",
+        "fcm": 1016.4904519920908,
+        "persistence": 1015.8777777777777,
+        "self_ar": 1016.3328236206465
+      },
+      {
+        "actual": 1014.3631944444444,
+        "concept": "air_pressure",
+        "date": "2025-12-08",
+        "fcm": 1015.8825667436229,
+        "persistence": 1015.1416666666667,
+        "self_ar": 1015.7927850352344
+      },
+      {
+        "actual": 1014.2159722222223,
+        "concept": "air_pressure",
+        "date": "2025-12-09",
+        "fcm": 1015.2913408859758,
+        "persistence": 1014.3631944444444,
+        "self_ar": 1015.2216687576428
+      },
+      {
+        "actual": 1014.2895833333333,
+        "concept": "air_pressure",
+        "date": "2025-12-10",
+        "fcm": 1015.217230657245,
+        "persistence": 1014.2159722222223,
+        "self_ar": 1015.1136610405604
+      },
+      {
+        "actual": 1016.2104166666667,
+        "concept": "air_pressure",
+        "date": "2025-12-11",
+        "fcm": 1015.2621085646084,
+        "persistence": 1014.2895833333333,
+        "self_ar": 1015.1676648991016
+      },
+      {
+        "actual": 1018.0583333333333,
+        "concept": "air_pressure",
+        "date": "2025-12-12",
+        "fcm": 1016.7717197101506,
+        "persistence": 1016.2104166666667,
+        "self_ar": 1016.5768599248092
+      },
+      {
+        "actual": 1018.1541666666667,
+        "concept": "air_pressure",
+        "date": "2025-12-13",
+        "fcm": 1018.0872247743765,
+        "persistence": 1018.0583333333333,
+        "self_ar": 1017.9325605623393
+      },
+      {
+        "actual": 1017.3979166666667,
+        "concept": "air_pressure",
+        "date": "2025-12-14",
+        "fcm": 1017.9645615651649,
+        "persistence": 1018.1541666666667,
+        "self_ar": 1018.0028674725157
+      },
+      {
+        "actual": 1018.5423611111111,
+        "concept": "air_pressure",
+        "date": "2025-12-15",
+        "fcm": 1017.582375367624,
+        "persistence": 1017.3979166666667,
+        "self_ar": 1017.4480542465592
+      },
+      {
+        "actual": 1018.9416666666667,
+        "concept": "air_pressure",
+        "date": "2025-12-16",
+        "fcm": 1018.2123537864323,
+        "persistence": 1018.5423611111111,
+        "self_ar": 1018.287661405766
+      },
+      {
+        "actual": 1017.7493055555556,
+        "concept": "air_pressure",
+        "date": "2025-12-17",
+        "fcm": 1018.4047224552793,
+        "persistence": 1018.9416666666667,
+        "self_ar": 1018.5806068648341
+      },
+      {
+        "actual": 1015.2972222222222,
+        "concept": "air_pressure",
+        "date": "2025-12-18",
+        "fcm": 1017.6850062200948,
+        "persistence": 1017.7493055555556,
+        "self_ar": 1017.705846250539
+      },
+      {
+        "actual": 1016.6361111111111,
+        "concept": "air_pressure",
+        "date": "2025-12-19",
+        "fcm": 1015.8754404866969,
+        "persistence": 1015.2972222222222,
+        "self_ar": 1015.90690639668
+      },
+      {
+        "actual": 1018.9888888888889,
+        "concept": "air_pressure",
+        "date": "2025-12-20",
+        "fcm": 1016.9684844219177,
+        "persistence": 1016.6361111111111,
+        "self_ar": 1016.8891652576939
+      },
+      {
+        "actual": 1019.8722222222223,
+        "concept": "air_pressure",
+        "date": "2025-12-21",
+        "fcm": 1018.7183813723193,
+        "persistence": 1018.9888888888889,
+        "self_ar": 1018.6152508495586
+      },
+      {
+        "actual": 1021.3118055555556,
+        "concept": "air_pressure",
+        "date": "2025-12-22",
+        "fcm": 1019.3378675713724,
+        "persistence": 1019.8722222222223,
+        "self_ar": 1019.2632971520533
+      },
+      {
+        "actual": 1022.0298611111111,
+        "concept": "air_pressure",
+        "date": "2025-12-23",
+        "fcm": 1020.2107951631499,
+        "persistence": 1021.3118055555556,
+        "self_ar": 1020.3194292157887
+      },
+      {
+        "actual": 1022.81875,
+        "concept": "air_pressure",
+        "date": "2025-12-24",
+        "fcm": 1020.6092714076321,
+        "persistence": 1022.0298611111111,
+        "self_ar": 1020.8462215717474
+      },
+      {
+        "actual": 1021.6020833333333,
+        "concept": "air_pressure",
+        "date": "2025-12-25",
+        "fcm": 1021.3468213864792,
+        "persistence": 1022.81875,
+        "self_ar": 1021.4249799047928
+      },
+      {
+        "actual": 1019.6041666666666,
+        "concept": "air_pressure",
+        "date": "2025-12-26",
+        "fcm": 1020.5510992413837,
+        "persistence": 1021.6020833333333,
+        "self_ar": 1020.5323878277719
+      },
+      {
+        "actual": 1018.9538461538461,
+        "concept": "air_pressure",
+        "date": "2025-12-27",
+        "fcm": 1019.1911929152715,
+        "persistence": 1019.6041666666666,
+        "self_ar": 1019.066641591705
+      },
+      {
+        "actual": 1018.7493055555556,
+        "concept": "air_pressure",
+        "date": "2025-12-28",
+        "fcm": 1018.7639755809333,
+        "persistence": 1018.9538461538461,
+        "self_ar": 1018.589542191211
+      },
+      {
+        "actual": 1018.0833333333334,
+        "concept": "air_pressure",
+        "date": "2025-12-29",
+        "fcm": 1018.6714430071603,
+        "persistence": 1018.7493055555556,
+        "self_ar": 1018.4394835741178
+      },
+      {
+        "actual": 1017.3930555555555,
+        "concept": "air_pressure",
+        "date": "2025-12-30",
+        "fcm": 1018.1997021623339,
+        "persistence": 1018.0833333333334,
+        "self_ar": 1017.9509014954289
+      },
+      {
+        "actual": 1020.0840277777778,
+        "concept": "air_pressure",
+        "date": "2025-12-31",
+        "fcm": 1017.5489397324184,
+        "persistence": 1017.3930555555555,
+        "self_ar": 1017.444487954014
+      },
+      {
+        "actual": 6.965277777777778,
+        "concept": "wind_speed",
+        "date": "2025-10-19",
+        "fcm": 7.766874812742721,
+        "persistence": 9.334722222222222,
+        "self_ar": 8.165302925055755
+      },
+      {
+        "actual": 4.946527777777778,
+        "concept": "wind_speed",
+        "date": "2025-10-20",
+        "fcm": 6.378534858428029,
+        "persistence": 6.965277777777778,
+        "self_ar": 6.680782112664032
+      },
+      {
+        "actual": 6.03125,
+        "concept": "wind_speed",
+        "date": "2025-10-21",
+        "fcm": 5.249093766591376,
+        "persistence": 4.946527777777778,
+        "self_ar": 5.415980822622196
+      },
+      {
+        "actual": 6.196527777777778,
+        "concept": "wind_speed",
+        "date": "2025-10-22",
+        "fcm": 5.8918433622406035,
+        "persistence": 6.03125,
+        "self_ar": 6.09558853333611
+      },
+      {
+        "actual": 6.742361111111111,
+        "concept": "wind_speed",
+        "date": "2025-10-23",
+        "fcm": 5.9627808858590345,
+        "persistence": 6.196527777777778,
+        "self_ar": 6.199139516146553
+      },
+      {
+        "actual": 10.760416666666666,
+        "concept": "wind_speed",
+        "date": "2025-10-24",
+        "fcm": 6.295479216090182,
+        "persistence": 6.742361111111111,
+        "self_ar": 6.541118812318855
+      },
+      {
+        "actual": 11.39236111111111,
+        "concept": "wind_speed",
+        "date": "2025-10-25",
+        "fcm": 8.657132586386709,
+        "persistence": 10.760416666666666,
+        "self_ar": 9.05853892383659
+      },
+      {
+        "actual": 9.919444444444444,
+        "concept": "wind_speed",
+        "date": "2025-10-26",
+        "fcm": 9.01923018505612,
+        "persistence": 11.39236111111111,
+        "self_ar": 9.45446915222946
+      },
+      {
+        "actual": 7.250694444444444,
+        "concept": "wind_speed",
+        "date": "2025-10-27",
+        "fcm": 8.029150581408263,
+        "persistence": 9.919444444444444,
+        "self_ar": 8.531647158359926
+      },
+      {
+        "actual": 3.8020833333333335,
+        "concept": "wind_speed",
+        "date": "2025-10-28",
+        "fcm": 6.268798184031074,
+        "persistence": 7.250694444444444,
+        "self_ar": 6.859603347685426
+      },
+      {
+        "actual": 7.679861111111111,
+        "concept": "wind_speed",
+        "date": "2025-10-29",
+        "fcm": 4.1705622778589175,
+        "persistence": 3.8020833333333335,
+        "self_ar": 4.6989555298843415
+      },
+      {
+        "actual": 9.290972222222223,
+        "concept": "wind_speed",
+        "date": "2025-10-30",
+        "fcm": 6.553429444781954,
+        "persistence": 7.679861111111111,
+        "self_ar": 7.128487832462122
+      },
+      {
+        "actual": 6.1875,
+        "concept": "wind_speed",
+        "date": "2025-10-31",
+        "fcm": 7.668584847014275,
+        "persistence": 9.290972222222223,
+        "self_ar": 8.137892370782403
+      },
+      {
+        "actual": 6.732638888888889,
+        "concept": "wind_speed",
+        "date": "2025-11-01",
+        "fcm": 6.11276782271792,
+        "persistence": 6.1875,
+        "self_ar": 6.193483370026654
+      },
+      {
+        "actual": 7.442361111111111,
+        "concept": "wind_speed",
+        "date": "2025-11-02",
+        "fcm": 6.570905358428922,
+        "persistence": 6.732638888888889,
+        "self_ar": 6.535027578035888
+      },
+      {
+        "actual": 6.128472222222222,
+        "concept": "wind_speed",
+        "date": "2025-11-03",
+        "fcm": 6.88244092660968,
+        "persistence": 7.442361111111111,
+        "self_ar": 6.979687680692495
+      },
+      {
+        "actual": 9.331944444444444,
+        "concept": "wind_speed",
+        "date": "2025-11-04",
+        "fcm": 6.150881356376249,
+        "persistence": 6.128472222222222,
+        "self_ar": 6.156500876165782
+      },
+      {
+        "actual": 8.184027777777779,
+        "concept": "wind_speed",
+        "date": "2025-11-05",
+        "fcm": 8.21030543879595,
+        "persistence": 9.331944444444444,
+        "self_ar": 8.16356257240348
+      },
+      {
+        "actual": 7.01875,
+        "concept": "wind_speed",
+        "date": "2025-11-06",
+        "fcm": 7.548440613975825,
+        "persistence": 8.184027777777779,
+        "self_ar": 7.44436183885028
+      },
+      {
+        "actual": 5.563888888888889,
+        "concept": "wind_speed",
+        "date": "2025-11-07",
+        "fcm": 6.67912672522891,
+        "persistence": 7.01875,
+        "self_ar": 6.714283901220352
+      },
+      {
+        "actual": 3.276388888888889,
+        "concept": "wind_speed",
+        "date": "2025-11-08",
+        "fcm": 5.561430641628682,
+        "persistence": 5.563888888888889,
+        "self_ar": 5.802774199590615
+      },
+      {
+        "actual": 2.283333333333333,
+        "concept": "wind_speed",
+        "date": "2025-11-09",
+        "fcm": 4.163909092574116,
+        "persistence": 3.276388888888889,
+        "self_ar": 4.3695937904410425
+      },
+      {
+        "actual": 6.570833333333333,
+        "concept": "wind_speed",
+        "date": "2025-11-10",
+        "fcm": 3.636292645396282,
+        "persistence": 2.283333333333333,
+        "self_ar": 3.7474177172522483
+      },
+      {
+        "actual": 11.33125,
+        "concept": "wind_speed",
+        "date": "2025-11-11",
+        "fcm": 6.381220958649435,
+        "persistence": 6.570833333333333,
+        "self_ar": 6.43365203604079
+      },
+      {
+        "actual": 9.95625,
+        "concept": "wind_speed",
+        "date": "2025-11-12",
+        "fcm": 9.958506547048806,
+        "persistence": 11.33125,
+        "self_ar": 9.41618139387938
+      },
+      {
+        "actual": 9.51048951048951,
+        "concept": "wind_speed",
+        "date": "2025-11-13",
+        "fcm": 8.998485025566545,
+        "persistence": 9.95625,
+        "self_ar": 8.554706831002589
+      },
+      {
+        "actual": 8.216666666666667,
+        "concept": "wind_speed",
+        "date": "2025-11-14",
+        "fcm": 8.505314292395903,
+        "persistence": 9.51048951048951,
+        "self_ar": 8.27542586893074
+      },
+      {
+        "actual": 6.785416666666666,
+        "concept": "wind_speed",
+        "date": "2025-11-15",
+        "fcm": 7.637283140460207,
+        "persistence": 8.216666666666667,
+        "self_ar": 7.464810982514527
+      },
+      {
+        "actual": 3.5180555555555557,
+        "concept": "wind_speed",
+        "date": "2025-11-16",
+        "fcm": 6.627164556821559,
+        "persistence": 6.785416666666666,
+        "self_ar": 6.568094278429138
+      },
+      {
+        "actual": 2.9770833333333333,
+        "concept": "wind_speed",
+        "date": "2025-11-17",
+        "fcm": 4.545698710345613,
+        "persistence": 3.5180555555555557,
+        "self_ar": 4.521004471189085
+      },
+      {
+        "actual": 6.772916666666666,
+        "concept": "wind_speed",
+        "date": "2025-11-18",
+        "fcm": 4.248678533019657,
+        "persistence": 2.9770833333333333,
+        "self_ar": 4.1820707921582665
+      },
+      {
+        "actual": 7.439583333333333,
+        "concept": "wind_speed",
+        "date": "2025-11-19",
+        "fcm": 6.5909911148023035,
+        "persistence": 6.772916666666666,
+        "self_ar": 6.560262691493894
+      },
+      {
+        "actual": 6.472222222222222,
+        "concept": "wind_speed",
+        "date": "2025-11-20",
+        "fcm": 7.010866694502843,
+        "persistence": 7.439583333333333,
+        "self_ar": 6.977947328040218
+      },
+      {
+        "actual": 6.472916666666666,
+        "concept": "wind_speed",
+        "date": "2025-11-21",
+        "fcm": 6.464554063627553,
+        "persistence": 6.472222222222222,
+        "self_ar": 6.37186951688498
+      },
+      {
+        "actual": 6.148611111111111,
+        "concept": "wind_speed",
+        "date": "2025-11-22",
+        "fcm": 6.40578317417061,
+        "persistence": 6.472916666666666,
+        "self_ar": 6.372304605048049
+      },
+      {
+        "actual": 5.495138888888889,
+        "concept": "wind_speed",
+        "date": "2025-11-23",
+        "fcm": 6.226918183809207,
+        "persistence": 6.148611111111111,
+        "self_ar": 6.169118432894786
+      },
+      {
+        "actual": 5.560416666666667,
+        "concept": "wind_speed",
+        "date": "2025-11-24",
+        "fcm": 5.878486128833713,
+        "persistence": 5.495138888888889,
+        "self_ar": 5.7597004714467746
+      },
+      {
+        "actual": 7.832638888888889,
+        "concept": "wind_speed",
+        "date": "2025-11-25",
+        "fcm": 5.888986983700939,
+        "persistence": 5.560416666666667,
+        "self_ar": 5.800598758775269
+      },
+      {
+        "actual": 5.714583333333334,
+        "concept": "wind_speed",
+        "date": "2025-11-26",
+        "fcm": 7.141509239559974,
+        "persistence": 7.832638888888889,
+        "self_ar": 7.224207228337321
+      },
+      {
+        "actual": 3.110416666666666,
+        "concept": "wind_speed",
+        "date": "2025-11-27",
+        "fcm": 5.877187963584547,
+        "persistence": 5.714583333333334,
+        "self_ar": 5.897188330976607
+      },
+      {
+        "actual": 11.64166666666667,
+        "concept": "wind_speed",
+        "date": "2025-11-28",
+        "fcm": 4.352566740524161,
+        "persistence": 3.110416666666666,
+        "self_ar": 4.265607719467531
+      },
+      {
+        "actual": 11.434722222222222,
+        "concept": "wind_speed",
+        "date": "2025-11-29",
+        "fcm": 9.721738444462993,
+        "persistence": 11.64166666666667,
+        "self_ar": 9.610665802771262
+      },
+      {
+        "actual": 9.597916666666666,
+        "concept": "wind_speed",
+        "date": "2025-11-30",
+        "fcm": 9.529530227068387,
+        "persistence": 11.434722222222222,
+        "self_ar": 9.481009530176674
+      },
+      {
+        "actual": 6.804166666666666,
+        "concept": "wind_speed",
+        "date": "2025-12-01",
+        "fcm": 8.264899280344348,
+        "persistence": 9.597916666666666,
+        "self_ar": 8.33020133885894
+      },
+      {
+        "actual": 6.978472222222222,
+        "concept": "wind_speed",
+        "date": "2025-12-02",
+        "fcm": 6.519506266498178,
+        "persistence": 6.804166666666666,
+        "self_ar": 6.579841658832003
+      },
+      {
+        "actual": 2.4833333333333334,
+        "concept": "wind_speed",
+        "date": "2025-12-03",
+        "fcm": 6.449109463441735,
+        "persistence": 6.978472222222222,
+        "self_ar": 6.689048787762344
+      },
+      {
+        "actual": 5.35625,
+        "concept": "wind_speed",
+        "date": "2025-12-04",
+        "fcm": 3.9864439966478935,
+        "persistence": 2.4833333333333334,
+        "self_ar": 3.8727231082161455
+      },
+      {
+        "actual": 4.7444444444444445,
+        "concept": "wind_speed",
+        "date": "2025-12-05",
+        "fcm": 5.813859314109499,
+        "persistence": 5.35625,
+        "self_ar": 5.672682838832958
+      },
+      {
+        "actual": 2.7847222222222223,
+        "concept": "wind_speed",
+        "date": "2025-12-06",
+        "fcm": 5.310395171955944,
+        "persistence": 4.7444444444444445,
+        "self_ar": 5.289370167169092
+      },
+      {
+        "actual": 3.7597222222222224,
+        "concept": "wind_speed",
+        "date": "2025-12-07",
+        "fcm": 4.045896019384152,
+        "persistence": 2.7847222222222223,
+        "self_ar": 4.06155137098813
+      },
+      {
+        "actual": 4.5625,
+        "concept": "wind_speed",
+        "date": "2025-12-08",
+        "fcm": 4.559818255201064,
+        "persistence": 3.7597222222222224,
+        "self_ar": 4.672415151937127
+      },
+      {
+        "actual": 5.627777777777778,
+        "concept": "wind_speed",
+        "date": "2025-12-09",
+        "fcm": 5.0165517950008605,
+        "persistence": 4.5625,
+        "self_ar": 5.175377068444991
+      },
+      {
+        "actual": 6.345833333333333,
+        "concept": "wind_speed",
+        "date": "2025-12-10",
+        "fcm": 5.750449752588963,
+        "persistence": 5.627777777777778,
+        "self_ar": 5.842802310592971
+      },
+      {
+        "actual": 4.870138888888889,
+        "concept": "wind_speed",
+        "date": "2025-12-11",
+        "fcm": 6.216221232546876,
+        "persistence": 6.345833333333333,
+        "self_ar": 6.292683471206407
+      },
+      {
+        "actual": 5.433333333333334,
+        "concept": "wind_speed",
+        "date": "2025-12-12",
+        "fcm": 5.484145898840237,
+        "persistence": 4.870138888888889,
+        "self_ar": 5.368121124684596
+      },
+      {
+        "actual": 7.975,
+        "concept": "wind_speed",
+        "date": "2025-12-13",
+        "fcm": 5.916592190944458,
+        "persistence": 5.433333333333334,
+        "self_ar": 5.720977624933626
+      },
+      {
+        "actual": 4.496527777777778,
+        "concept": "wind_speed",
+        "date": "2025-12-14",
+        "fcm": 7.357770635657796,
+        "persistence": 7.975,
+        "self_ar": 7.3134003017664835
+      },
+      {
+        "actual": 9.286805555555555,
+        "concept": "wind_speed",
+        "date": "2025-12-15",
+        "fcm": 5.235298817788777,
+        "persistence": 4.496527777777778,
+        "self_ar": 5.134043692953428
+      },
+      {
+        "actual": 11.585416666666667,
+        "concept": "wind_speed",
+        "date": "2025-12-16",
+        "fcm": 8.198953774394747,
+        "persistence": 9.286805555555555,
+        "self_ar": 8.135281841803987
+      },
+      {
+        "actual": 8.230555555555556,
+        "concept": "wind_speed",
+        "date": "2025-12-17",
+        "fcm": 9.612057800284694,
+        "persistence": 11.585416666666667,
+        "self_ar": 9.575423661562667
+      },
+      {
+        "actual": 7.190277777777777,
+        "concept": "wind_speed",
+        "date": "2025-12-18",
+        "fcm": 7.523064450563093,
+        "persistence": 8.230555555555556,
+        "self_ar": 7.473512745775908
+      },
+      {
+        "actual": 4.771527777777778,
+        "concept": "wind_speed",
+        "date": "2025-12-19",
+        "fcm": 6.677780843752006,
+        "persistence": 7.190277777777777,
+        "self_ar": 6.821750677498415
+      },
+      {
+        "actual": 5.78125,
+        "concept": "wind_speed",
+        "date": "2025-12-20",
+        "fcm": 5.30278939334439,
+        "persistence": 4.771527777777778,
+        "self_ar": 5.3063386055287864
+      },
+      {
+        "actual": 5.4944444444444445,
+        "concept": "wind_speed",
+        "date": "2025-12-21",
+        "fcm": 6.138200991526387,
+        "persistence": 5.78125,
+        "self_ar": 5.938956794631239
+      },
+      {
+        "actual": 8.691666666666666,
+        "concept": "wind_speed",
+        "date": "2025-12-22",
+        "fcm": 5.967498273950566,
+        "persistence": 5.4944444444444445,
+        "self_ar": 5.759265383283706
+      },
+      {
+        "actual": 10.5625,
+        "concept": "wind_speed",
+        "date": "2025-12-23",
+        "fcm": 7.932998853201121,
+        "persistence": 8.691666666666666,
+        "self_ar": 7.762411286053782
+      },
+      {
+        "actual": 8.535416666666666,
+        "concept": "wind_speed",
+        "date": "2025-12-24",
+        "fcm": 9.049650474530056,
+        "persistence": 10.5625,
+        "self_ar": 8.9345387973619
+      },
+      {
+        "actual": 7.413986013986014,
+        "concept": "wind_speed",
+        "date": "2025-12-25",
+        "fcm": 7.958349869663394,
+        "persistence": 8.535416666666666,
+        "self_ar": 7.664516449363237
+      },
+      {
+        "actual": 5.6097222222222225,
+        "concept": "wind_speed",
+        "date": "2025-12-26",
+        "fcm": 7.266209285783408,
+        "persistence": 7.413986013986014,
+        "self_ar": 6.961909917498
+      },
+      {
+        "actual": 5.21875,
+        "concept": "wind_speed",
+        "date": "2025-12-27",
+        "fcm": 6.088691994750563,
+        "persistence": 5.6097222222222225,
+        "self_ar": 5.831490018353175
+      },
+      {
+        "actual": 3.8388888888888886,
+        "concept": "wind_speed",
+        "date": "2025-12-28",
+        "fcm": 5.8535844209499945,
+        "persistence": 5.21875,
+        "self_ar": 5.586535382545279
+      },
+      {
+        "actual": 3.0555555555555554,
+        "concept": "wind_speed",
+        "date": "2025-12-29",
+        "fcm": 5.003906415614622,
+        "persistence": 3.8388888888888886,
+        "self_ar": 4.722015202527003
+      },
+      {
+        "actual": 7.117361111111111,
+        "concept": "wind_speed",
+        "date": "2025-12-30",
+        "fcm": 4.4690071874025445,
+        "persistence": 3.0555555555555554,
+        "self_ar": 4.231235754585073
+      },
+      {
+        "actual": 8.332638888888889,
+        "concept": "wind_speed",
+        "date": "2025-12-31",
+        "fcm": 6.923084835480592,
+        "persistence": 7.117361111111111,
+        "self_ar": 6.776066420376162
+      }
+    ],
+    "ridge_alpha": 0.1,
+    "rollout": [
+      {
+        "concept": "air_temperature",
+        "simulated_value": 17.67614181299779,
+        "step": 1
+      },
+      {
+        "concept": "air_pressure",
+        "simulated_value": 1019.623643081116,
+        "step": 1
+      },
+      {
+        "concept": "wind_speed",
+        "simulated_value": 8.008444328474145,
+        "step": 1
+      },
+      {
+        "concept": "air_temperature",
+        "simulated_value": 18.295179922686835,
+        "step": 2
+      },
+      {
+        "concept": "air_pressure",
+        "simulated_value": 1019.2769637075297,
+        "step": 2
+      },
+      {
+        "concept": "wind_speed",
+        "simulated_value": 7.756401867277903,
+        "step": 2
+      },
+      {
+        "concept": "air_temperature",
+        "simulated_value": 18.849656495999653,
+        "step": 3
+      },
+      {
+        "concept": "air_pressure",
+        "simulated_value": 1019.0124682686494,
+        "step": 3
+      },
+      {
+        "concept": "wind_speed",
+        "simulated_value": 7.557169739634041,
+        "step": 3
+      },
+      {
+        "concept": "air_temperature",
+        "simulated_value": 19.350181874662066,
+        "step": 4
+      },
+      {
+        "concept": "air_pressure",
+        "simulated_value": 1018.8076570134267,
+        "step": 4
+      },
+      {
+        "concept": "wind_speed",
+        "simulated_value": 7.396890730425247,
+        "step": 4
+      },
+      {
+        "concept": "air_temperature",
+        "simulated_value": 19.80486480016617,
+        "step": 5
+      },
+      {
+        "concept": "air_pressure",
+        "simulated_value": 1018.6464491317965,
+        "step": 5
+      },
+      {
+        "concept": "wind_speed",
+        "simulated_value": 7.265614578331123,
+        "step": 5
+      },
+      {
+        "concept": "air_temperature",
+        "simulated_value": 20.21999623093189,
+        "step": 6
+      },
+      {
+        "concept": "air_pressure",
+        "simulated_value": 1018.5173323222323,
+        "step": 6
+      },
+      {
+        "concept": "wind_speed",
+        "simulated_value": 7.156175632452838,
+        "step": 6
+      },
+      {
+        "concept": "air_temperature",
+        "simulated_value": 20.600538104623705,
+        "step": 7
+      },
+      {
+        "concept": "air_pressure",
+        "simulated_value": 1018.4120471227313,
+        "step": 7
+      },
+      {
+        "concept": "wind_speed",
+        "simulated_value": 7.0633943383913715,
+        "step": 7
+      }
+    ],
+    "self_ar_alphas": [
+      0.1,
+      0.1,
+      0.1
+    ],
+    "test_end": "2025-12-31",
+    "test_pairs": 74,
+    "test_start": "2025-10-19",
+    "train_end": "2025-08-07",
+    "train_pairs": 218,
+    "train_start": "2025-01-02",
+    "validation_end": "2025-10-18",
+    "validation_pairs": 72,
+    "validation_start": "2025-08-08"
+  },
+  "residual": {
+    "residual_bounded": {
+      "active": [
+        0,
+        1,
+        2
+      ],
+      "alpha": 50.0,
+      "bounded": true,
+      "concepts": [
+        "air_temperature",
+        "air_pressure",
+        "wind_speed"
+      ],
+      "delta_scales": [
+        1.337847657943086,
+        1.7296137968334289,
+        1.9002710933266982
+      ],
+      "means": [
+        25.061795586897805,
+        1017.5713773675793,
+        6.189609332395966
+      ],
+      "persistence_weights": [
+        1.0,
+        1.0,
+        0.25
+      ],
+      "scales": [
+        3.4294371300422597,
+        2.37130146071911,
+        2.2063708905321207
+      ],
+      "targets": [
+        0,
+        1,
+        2
+      ],
+      "train_end": "2025-08-07",
+      "train_pairs": 218,
+      "validation_end": "2025-10-18",
+      "validation_pairs": 72,
+      "weights": {
+        "0": [
+          0.018865312670871943,
+          -0.13228759248134486,
+          0.18265260467874225,
+          -0.08443154949773105
+        ],
+        "1": [
+          0.0022745675079182655,
+          -0.047994020793233186,
+          -0.2944311501357415,
+          -0.06565478103427928
+        ],
+        "2": [
+          0.002734131594003271,
+          -0.057058137226885276,
+          0.043436250822355936,
+          -0.37442834202793907
+        ]
+      }
+    },
+    "residual_no_conductance": {
+      "active": [
+        0,
+        1,
+        2
+      ],
+      "alpha": 50.0,
+      "bounded": true,
+      "concepts": [
+        "air_temperature",
+        "air_pressure",
+        "wind_speed"
+      ],
+      "delta_scales": [
+        1.337847657943086,
+        1.7296137968334289,
+        1.9002710933266982
+      ],
+      "means": [
+        25.061795586897805,
+        1017.5713773675793,
+        6.189609332395966
+      ],
+      "persistence_weights": [
+        1.0,
+        1.0,
+        0.25
+      ],
+      "scales": [
+        3.4294371300422597,
+        2.37130146071911,
+        2.2063708905321207
+      ],
+      "targets": [
+        0,
+        1,
+        2
+      ],
+      "train_end": "2025-08-07",
+      "train_pairs": 218,
+      "validation_end": "2025-10-18",
+      "validation_pairs": 72,
+      "weights": {
+        "0": [
+          0.018865312670871943,
+          -0.13228759248134486,
+          0.18265260467874225,
+          -0.08443154949773105
+        ],
+        "1": [
+          0.0022745675079182655,
+          -0.047994020793233186,
+          -0.2944311501357415,
+          -0.06565478103427928
+        ],
+        "2": [
+          0.002734131594003271,
+          -0.057058137226885276,
+          0.043436250822355936,
+          -0.37442834202793907
+        ]
+      }
+    },
+    "residual_unbounded": {
+      "active": [
+        0,
+        1,
+        2
+      ],
+      "alpha": 50.0,
+      "bounded": false,
+      "concepts": [
+        "air_temperature",
+        "air_pressure",
+        "wind_speed"
+      ],
+      "delta_scales": [
+        1.337847657943086,
+        1.7296137968334289,
+        1.9002710933266982
+      ],
+      "means": [
+        25.061795586897805,
+        1017.5713773675793,
+        6.189609332395966
+      ],
+      "persistence_weights": [
+        1.0,
+        1.0,
+        0.25
+      ],
+      "scales": [
+        3.4294371300422597,
+        2.37130146071911,
+        2.2063708905321207
+      ],
+      "targets": [
+        0,
+        1,
+        2
+      ],
+      "train_end": "2025-08-07",
+      "train_pairs": 218,
+      "validation_end": "2025-10-18",
+      "validation_pairs": 72,
+      "weights": {
+        "0": [
+          0.018865312670871943,
+          -0.13228759248134486,
+          0.18265260467874225,
+          -0.08443154949773105
+        ],
+        "1": [
+          0.0022745675079182655,
+          -0.047994020793233186,
+          -0.2944311501357415,
+          -0.06565478103427928
+        ],
+        "2": [
+          0.002734131594003271,
+          -0.057058137226885276,
+          0.043436250822355936,
+          -0.37442834202793907
+        ]
+      }
+    }
+  }
+}

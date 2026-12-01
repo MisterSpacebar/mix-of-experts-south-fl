@@ -1,0 +1,18 @@
+{
+  "coral_health_inferred": false,
+  "doi": "10.5066/F71C1TZK",
+  "metadata": "https://cmgds.marine.usgs.gov/catalog/spcmsc/FL_coral_underwater_temps_metadata_v9.html",
+  "raw_namespace": "recovery",
+  "raw_records": [
+    {
+      "bytes": 34309917,
+      "cache_key": "b7ea0a471d861a5ac58622f7d25e54bbf24a85be2963500c8ff66b25ca0a31e6",
+      "retrieved_at_utc": "2026-12-01T19:51:29.513862+00:00",
+      "sha256": "de8c8209f7d273be900cedfb087b7c27bc5b167e06d213a53a7449124de0cfd0",
+      "url": "https://coastal.er.usgs.gov/data-release/doi-F71C1TZK/data/FL_coral_underwater_temps_to_Jul2024.zip"
+    }
+  ],
+  "source": "https://coastal.er.usgs.gov/data-release/doi-F71C1TZK/data/FL_coral_underwater_temps_to_Jul2024.zip",
+  "thermal_counts_only": true,
+  "time_basis": "fixed GMT-04 converted to UTC"
+}

@@ -1,0 +1,1034 @@
+{
+  "original": {
+    "concepts": [
+      "salinity",
+      "water_temperature"
+    ],
+    "edges": [
+      {
+        "edge_kind": "self_memory",
+        "interpretation": "held-out predictive association; NOT demonstrated causality",
+        "sign": "positive",
+        "source_concept": "salinity",
+        "target_concept": "salinity",
+        "weight": 0.904587
+      },
+      {
+        "edge_kind": "cross_concept",
+        "interpretation": "held-out predictive association; NOT demonstrated causality",
+        "sign": "positive",
+        "source_concept": "water_temperature",
+        "target_concept": "salinity",
+        "weight": 0.087727
+      },
+      {
+        "edge_kind": "cross_concept",
+        "interpretation": "held-out predictive association; NOT demonstrated causality",
+        "sign": "positive",
+        "source_concept": "salinity",
+        "target_concept": "water_temperature",
+        "weight": 0.020266
+      },
+      {
+        "edge_kind": "self_memory",
+        "interpretation": "held-out predictive association; NOT demonstrated causality",
+        "sign": "positive",
+        "source_concept": "water_temperature",
+        "target_concept": "water_temperature",
+        "weight": 0.970652
+      }
+    ],
+    "evaluation": [
+      {
+        "concept": "salinity",
+        "fcm_mae": 0.512041,
+        "fcm_rmse": 0.640607,
+        "fcm_vs_persistence_mae_delta": 0.18204,
+        "fcm_vs_self_ar_mae_delta": 0.186491,
+        "n_test_pairs": 44,
+        "persistence_mae": 0.330001,
+        "self_ar_mae": 0.325551,
+        "test_target_mean": 24.852455,
+        "train_climatology_mae": 2.793945,
+        "unit_note": "native source unit; verify in panel plan"
+      },
+      {
+        "concept": "water_temperature",
+        "fcm_mae": 0.676231,
+        "fcm_rmse": 0.951666,
+        "fcm_vs_persistence_mae_delta": -0.063496,
+        "fcm_vs_self_ar_mae_delta": -0.045036,
+        "n_test_pairs": 44,
+        "persistence_mae": 0.739728,
+        "self_ar_mae": 0.721267,
+        "test_target_mean": 24.116612,
+        "train_climatology_mae": 2.993213,
+        "unit_note": "native source unit; verify in panel plan"
+      }
+    ],
+    "forecast_type": "one-day-ahead prediction conditioned on observed previous-day state",
+    "intercepts": [
+      -0.00013674944811144316,
+      0.0047292655827704975
+    ],
+    "limitations": "predictive associations not causal effects; daily mean and one site only; test result not an operational risk estimate",
+    "matrix_source_to_target": [
+      [
+        0.9045873817045061,
+        0.02026563894496347
+      ],
+      [
+        0.08772733848314548,
+        0.9706519963833613
+      ]
+    ],
+    "method": "train-standardized ridge, signed clipped FCM weights, bounded linear-threshold activation, chronological holdout",
+    "n_pairs": 213,
+    "normalization_mean": [
+      22.058916084111086,
+      25.736254085756475
+    ],
+    "normalization_scale": [
+      2.9700174114126123,
+      4.421965936933815
+    ],
+    "predictions": [
+      {
+        "actual": 24.83333312140571,
+        "concept": "salinity",
+        "date": "2024-10-02",
+        "fcm": 25.312307982350642,
+        "persistence": 25.316666920979817,
+        "self_ar": 25.257717483552966
+      },
+      {
+        "actual": 24.85555511050754,
+        "concept": "salinity",
+        "date": "2024-10-03",
+        "fcm": 24.897022454498238,
+        "persistence": 24.83333312140571,
+        "self_ar": 24.783069415889692
+      },
+      {
+        "actual": 24.888888359069824,
+        "concept": "salinity",
+        "date": "2024-10-04",
+        "fcm": 24.910904620580702,
+        "persistence": 24.85555511050754,
+        "self_ar": 24.804892065570126
+      },
+      {
+        "actual": 24.366666158040363,
+        "concept": "salinity",
+        "date": "2024-10-08",
+        "fcm": 24.809000315491943,
+        "persistence": 24.961111386617024,
+        "self_ar": 24.908551446580198
+      },
+      {
+        "actual": 25.183333079020183,
+        "concept": "salinity",
+        "date": "2024-10-15",
+        "fcm": 25.0836864707648,
+        "persistence": 25.294443978203667,
+        "self_ar": 25.235893897336183
+      },
+      {
+        "actual": 24.888888676961262,
+        "concept": "salinity",
+        "date": "2024-10-16",
+        "fcm": 25.022785730596265,
+        "persistence": 25.183333079020183,
+        "self_ar": 25.12677971239766
+      },
+      {
+        "actual": 22.67894764950401,
+        "concept": "salinity",
+        "date": "2024-10-27",
+        "fcm": 22.59680016907308,
+        "persistence": 22.605263559441816,
+        "self_ar": 22.595039294393146
+      },
+      {
+        "actual": 22.88499994277954,
+        "concept": "salinity",
+        "date": "2024-11-06",
+        "fcm": 22.52292206180569,
+        "persistence": 22.57499990463257,
+        "self_ar": 22.565319491457174
+      },
+      {
+        "actual": 23.655000305175783,
+        "concept": "salinity",
+        "date": "2024-11-07",
+        "fcm": 22.85107110832954,
+        "persistence": 22.88499994277954,
+        "self_ar": 22.869748685549652
+      },
+      {
+        "actual": 23.49499979019165,
+        "concept": "salinity",
+        "date": "2024-11-08",
+        "fcm": 23.559977401074963,
+        "persistence": 23.655000305175783,
+        "self_ar": 23.625911785323435
+      },
+      {
+        "actual": 22.679999828338623,
+        "concept": "salinity",
+        "date": "2024-11-09",
+        "fcm": 23.397566304720677,
+        "persistence": 23.49499979019165,
+        "self_ar": 23.468786553590697
+      },
+      {
+        "actual": 22.660000228881835,
+        "concept": "salinity",
+        "date": "2024-11-10",
+        "fcm": 22.67505814841207,
+        "persistence": 22.679999828338623,
+        "self_ar": 22.668432517973805
+      },
+      {
+        "actual": 23.220000076293946,
+        "concept": "salinity",
+        "date": "2024-11-11",
+        "fcm": 22.63604941137221,
+        "persistence": 22.660000228881835,
+        "self_ar": 22.64879232056868
+      },
+      {
+        "actual": 23.130000019073485,
+        "concept": "salinity",
+        "date": "2024-11-12",
+        "fcm": 23.146448149962275,
+        "persistence": 23.220000076293946,
+        "self_ar": 23.198728711733754
+      },
+      {
+        "actual": 22.764999675750733,
+        "concept": "salinity",
+        "date": "2024-11-13",
+        "fcm": 23.111289109504224,
+        "persistence": 23.130000019073485,
+        "self_ar": 23.11034599716482
+      },
+      {
+        "actual": 23.369999885559082,
+        "concept": "salinity",
+        "date": "2024-11-16",
+        "fcm": 23.024291734872868,
+        "persistence": 23.139999866485596,
+        "self_ar": 23.120166142694202
+      },
+      {
+        "actual": 23.59000015258789,
+        "concept": "salinity",
+        "date": "2024-11-17",
+        "fcm": 23.236471415875755,
+        "persistence": 23.369999885559082,
+        "self_ar": 23.3460329550544
+      },
+      {
+        "actual": 23.894736942492035,
+        "concept": "salinity",
+        "date": "2024-11-18",
+        "fcm": 23.385986275350422,
+        "persistence": 23.59000015258789,
+        "self_ar": 23.562079715538857
+      },
+      {
+        "actual": 24.616666475931805,
+        "concept": "salinity",
+        "date": "2024-11-21",
+        "fcm": 24.03019454069516,
+        "persistence": 24.327777756585014,
+        "self_ar": 24.28659911478435
+      },
+      {
+        "actual": 25.136841924566973,
+        "concept": "salinity",
+        "date": "2024-11-22",
+        "fcm": 24.311815039291194,
+        "persistence": 24.616666475931805,
+        "self_ar": 24.570296370239063
+      },
+      {
+        "actual": 24.699999809265137,
+        "concept": "salinity",
+        "date": "2024-11-23",
+        "fcm": 24.67223334744529,
+        "persistence": 25.136841924566973,
+        "self_ar": 25.081124025491228
+      },
+      {
+        "actual": 25.395000171661376,
+        "concept": "salinity",
+        "date": "2024-11-24",
+        "fcm": 24.174422907315734,
+        "persistence": 24.699999809265137,
+        "self_ar": 24.652132165032352
+      },
+      {
+        "actual": 25.531578967445775,
+        "concept": "salinity",
+        "date": "2024-11-25",
+        "fcm": 24.749786927742104,
+        "persistence": 25.395000171661376,
+        "self_ar": 25.334643049492172
+      },
+      {
+        "actual": 25.410000133514405,
+        "concept": "salinity",
+        "date": "2024-11-26",
+        "fcm": 24.89006516801649,
+        "persistence": 25.531578967445775,
+        "self_ar": 25.468767461151288
+      },
+      {
+        "actual": 25.220000076293946,
+        "concept": "salinity",
+        "date": "2024-11-27",
+        "fcm": 24.839659876348442,
+        "persistence": 25.410000133514405,
+        "self_ar": 25.349373455093513
+      },
+      {
+        "actual": 25.354999923706053,
+        "concept": "salinity",
+        "date": "2024-11-28",
+        "fcm": 24.72906725732434,
+        "persistence": 25.220000076293946,
+        "self_ar": 25.16278778677264
+      },
+      {
+        "actual": 25.17000017166138,
+        "concept": "salinity",
+        "date": "2024-11-29",
+        "fcm": 24.887423522158194,
+        "persistence": 25.354999923706053,
+        "self_ar": 25.295361624491946
+      },
+      {
+        "actual": 24.98500003814697,
+        "concept": "salinity",
+        "date": "2024-11-30",
+        "fcm": 24.76249903048952,
+        "persistence": 25.17000017166138,
+        "self_ar": 25.1136864035503
+      },
+      {
+        "actual": 24.914999961853027,
+        "concept": "salinity",
+        "date": "2024-12-01",
+        "fcm": 24.607523897016353,
+        "persistence": 24.98500003814697,
+        "self_ar": 24.932010807994114
+      },
+      {
+        "actual": 25.56500005722046,
+        "concept": "salinity",
+        "date": "2024-12-02",
+        "fcm": 24.48292368726035,
+        "persistence": 24.914999961853027,
+        "self_ar": 24.863268665444846
+      },
+      {
+        "actual": 26.590000247955324,
+        "concept": "salinity",
+        "date": "2024-12-03",
+        "fcm": 24.95276666206868,
+        "persistence": 25.56500005722046,
+        "self_ar": 25.50158795848612
+      },
+      {
+        "actual": 27.13500032424927,
+        "concept": "salinity",
+        "date": "2024-12-04",
+        "fcm": 25.755643170444824,
+        "persistence": 26.590000247955324,
+        "self_ar": 26.508168421750817
+      },
+      {
+        "actual": 26.80999994277954,
+        "concept": "salinity",
+        "date": "2024-12-05",
+        "fcm": 26.139932004155057,
+        "persistence": 27.13500032424927,
+        "self_ar": 27.04337459462182
+      },
+      {
+        "actual": 26.170000267028808,
+        "concept": "salinity",
+        "date": "2024-12-06",
+        "fcm": 25.875696444906083,
+        "persistence": 26.80999994277954,
+        "self_ar": 26.72421462031346
+      },
+      {
+        "actual": 25.005000019073485,
+        "concept": "salinity",
+        "date": "2024-12-09",
+        "fcm": 24.23640381179518,
+        "persistence": 24.847368340743216,
+        "self_ar": 24.79685241584469
+      },
+      {
+        "actual": 24.838888592190212,
+        "concept": "salinity",
+        "date": "2024-12-10",
+        "fcm": 24.40878214005771,
+        "persistence": 25.005000019073485,
+        "self_ar": 24.951651380013775
+      },
+      {
+        "actual": 24.789473583823757,
+        "concept": "salinity",
+        "date": "2024-12-11",
+        "fcm": 24.304642802619796,
+        "persistence": 24.838888592190212,
+        "self_ar": 24.7885250522949
+      },
+      {
+        "actual": 26.18499994277954,
+        "concept": "salinity",
+        "date": "2024-12-18",
+        "fcm": 25.286675574044974,
+        "persistence": 25.784210405851667,
+        "self_ar": 25.716858995771897
+      },
+      {
+        "actual": 25.980000019073486,
+        "concept": "salinity",
+        "date": "2024-12-19",
+        "fcm": 25.71011609451883,
+        "persistence": 26.18499994277954,
+        "self_ar": 26.11044615936381
+      },
+      {
+        "actual": 25.795000076293945,
+        "concept": "salinity",
+        "date": "2024-12-20",
+        "fcm": 25.557966760552922,
+        "persistence": 25.980000019073486,
+        "self_ar": 25.909130179095232
+      },
+      {
+        "actual": 26.38999996185303,
+        "concept": "salinity",
+        "date": "2024-12-21",
+        "fcm": 25.413008568939542,
+        "persistence": 25.795000076293945,
+        "self_ar": 25.727454770846315
+      },
+      {
+        "actual": 26.585000038146973,
+        "concept": "salinity",
+        "date": "2024-12-27",
+        "fcm": 25.533238747211186,
+        "persistence": 26.173684069984837,
+        "self_ar": 26.099333638036597
+      },
+      {
+        "actual": 26.210000038146973,
+        "concept": "salinity",
+        "date": "2024-12-28",
+        "fcm": 25.96500744064081,
+        "persistence": 26.585000038146973,
+        "self_ar": 26.50325806802522
+      },
+      {
+        "actual": 25.984210566470498,
+        "concept": "salinity",
+        "date": "2024-12-31",
+        "fcm": 25.079123312692715,
+        "persistence": 25.61578941345215,
+        "self_ar": 25.551464606497234
+      },
+      {
+        "actual": 31.316666497124565,
+        "concept": "water_temperature",
+        "date": "2024-10-02",
+        "fcm": 30.91080271330282,
+        "persistence": 30.944444338480633,
+        "self_ar": 30.905679905312674
+      },
+      {
+        "actual": 31.21111085679796,
+        "concept": "water_temperature",
+        "date": "2024-10-03",
+        "fcm": 31.257517324207715,
+        "persistence": 31.316666497124565,
+        "self_ar": 31.27363702521388
+      },
+      {
+        "actual": 30.57222228580051,
+        "concept": "water_temperature",
+        "date": "2024-10-04",
+        "fcm": 31.155730032502092,
+        "persistence": 31.21111085679796,
+        "self_ar": 31.169290874663883
+      },
+      {
+        "actual": 27.62777805328369,
+        "concept": "water_temperature",
+        "date": "2024-10-08",
+        "fcm": 27.907230924973558,
+        "persistence": 27.861111005147297,
+        "self_ar": 27.85767637655441
+      },
+      {
+        "actual": 28.077777862548828,
+        "concept": "water_temperature",
+        "date": "2024-10-15",
+        "fcm": 27.475102782808285,
+        "persistence": 27.405555619133843,
+        "self_ar": 27.40734088765262
+      },
+      {
+        "actual": 28.03333314259847,
+        "concept": "water_temperature",
+        "date": "2024-10-16",
+        "fcm": 28.12424411008264,
+        "persistence": 28.077777862548828,
+        "self_ar": 28.071860596854354
+      },
+      {
+        "actual": 26.042105323389958,
+        "concept": "water_temperature",
+        "date": "2024-10-27",
+        "fcm": 26.499657062547264,
+        "persistence": 26.484210566470498,
+        "self_ar": 26.496552896823914
+      },
+      {
+        "actual": 26.50499963760376,
+        "concept": "water_temperature",
+        "date": "2024-11-06",
+        "fcm": 25.732694998069707,
+        "persistence": 25.69499988555908,
+        "self_ar": 25.71638524049363
+      },
+      {
+        "actual": 26.71500015258789,
+        "concept": "water_temperature",
+        "date": "2024-11-07",
+        "fcm": 26.52827646696754,
+        "persistence": 26.50499963760376,
+        "self_ar": 26.51710376023163
+      },
+      {
+        "actual": 26.41500005722046,
+        "concept": "water_temperature",
+        "date": "2024-11-08",
+        "fcm": 26.75534701102285,
+        "persistence": 26.71500015258789,
+        "self_ar": 26.724698023165473
+      },
+      {
+        "actual": 26.664999866485594,
+        "concept": "water_temperature",
+        "date": "2024-11-09",
+        "fcm": 26.4593236439467,
+        "persistence": 26.41500005722046,
+        "self_ar": 26.42813542338999
+      },
+      {
+        "actual": 26.310000038146974,
+        "concept": "water_temperature",
+        "date": "2024-11-10",
+        "fcm": 26.677395565656283,
+        "persistence": 26.664999866485594,
+        "self_ar": 26.675270656091293
+      },
+      {
+        "actual": 26.375000095367433,
+        "concept": "water_temperature",
+        "date": "2024-11-11",
+        "fcm": 26.33221082814244,
+        "persistence": 26.310000038146974,
+        "self_ar": 26.324338527609772
+      },
+      {
+        "actual": 27.159999942779542,
+        "concept": "water_temperature",
+        "date": "2024-11-12",
+        "fcm": 26.41220006903351,
+        "persistence": 26.375000095367433,
+        "self_ar": 26.388593793699755
+      },
+      {
+        "actual": 27.09000015258789,
+        "concept": "water_temperature",
+        "date": "2024-11-13",
+        "fcm": 27.171446177577824,
+        "persistence": 27.159999942779542,
+        "self_ar": 27.16459886558737
+      },
+      {
+        "actual": 25.6,
+        "concept": "water_temperature",
+        "date": "2024-11-16",
+        "fcm": 25.58958494397141,
+        "persistence": 25.52999973297119,
+        "self_ar": 25.553275711628697
+      },
+      {
+        "actual": 24.75999994277954,
+        "concept": "water_temperature",
+        "date": "2024-11-17",
+        "fcm": 25.664470604813427,
+        "persistence": 25.6,
+        "self_ar": 25.622473893547994
+      },
+      {
+        "actual": 24.13684212534051,
+        "concept": "water_temperature",
+        "date": "2024-11-18",
+        "fcm": 24.85576091294153,
+        "persistence": 24.75999994277954,
+        "self_ar": 24.792098821580932
+      },
+      {
+        "actual": 24.711111068725586,
+        "concept": "water_temperature",
+        "date": "2024-11-21",
+        "fcm": 24.49623197262759,
+        "persistence": 24.366666581895615,
+        "self_ar": 24.40327239824497
+      },
+      {
+        "actual": 22.842105162771123,
+        "concept": "water_temperature",
+        "date": "2024-11-22",
+        "fcm": 24.839284304727613,
+        "persistence": 24.711111068725586,
+        "self_ar": 24.743770131645753
+      },
+      {
+        "actual": 21.1,
+        "concept": "water_temperature",
+        "date": "2024-11-23",
+        "fcm": 23.04082517982593,
+        "persistence": 22.842105162771123,
+        "self_ar": 22.896179884093566
+      },
+      {
+        "actual": 20.195000076293944,
+        "concept": "water_temperature",
+        "date": "2024-11-24",
+        "fcm": 21.3366665429852,
+        "persistence": 21.1,
+        "self_ar": 21.174036311035934
+      },
+      {
+        "actual": 20.47894738849841,
+        "concept": "water_temperature",
+        "date": "2024-11-25",
+        "fcm": 20.479196719607238,
+        "persistence": 20.195000076293944,
+        "self_ar": 20.27940616152825
+      },
+      {
+        "actual": 21.489999961853027,
+        "concept": "water_temperature",
+        "date": "2024-11-26",
+        "fcm": 20.758931720045144,
+        "persistence": 20.47894738849841,
+        "self_ar": 20.560099915986832
+      },
+      {
+        "actual": 22.530000019073487,
+        "concept": "water_temperature",
+        "date": "2024-11-27",
+        "fcm": 21.73664353582045,
+        "persistence": 21.489999961853027,
+        "self_ar": 21.559567530477104
+      },
+      {
+        "actual": 23.14499979019165,
+        "concept": "water_temperature",
+        "date": "2024-11-28",
+        "fcm": 22.740388819559662,
+        "persistence": 22.530000019073487,
+        "self_ar": 22.587650939444703
+      },
+      {
+        "actual": 23.864999866485597,
+        "concept": "water_temperature",
+        "date": "2024-11-29",
+        "fcm": 23.341412908737368,
+        "persistence": 23.14499979019165,
+        "self_ar": 23.195603849462117
+      },
+      {
+        "actual": 24.07499990463257,
+        "concept": "water_temperature",
+        "date": "2024-11-30",
+        "fcm": 24.03470044573234,
+        "persistence": 23.864999866485597,
+        "self_ar": 23.90735393808379
+      },
+      {
+        "actual": 23.035000038146972,
+        "concept": "water_temperature",
+        "date": "2024-12-01",
+        "fcm": 24.23295541603433,
+        "persistence": 24.07499990463257,
+        "self_ar": 24.114947729644225
+      },
+      {
+        "actual": 21.029999923706054,
+        "concept": "water_temperature",
+        "date": "2024-12-02",
+        "fcm": 23.22136536581602,
+        "persistence": 23.035000038146972,
+        "self_ar": 23.08686450922599
+      },
+      {
+        "actual": 18.919999885559083,
+        "concept": "water_temperature",
+        "date": "2024-12-03",
+        "fcm": 21.294820373831975,
+        "persistence": 21.029999923706054,
+        "self_ar": 21.104838317665997
+      },
+      {
+        "actual": 17.07499990463257,
+        "concept": "water_temperature",
+        "date": "2024-12-04",
+        "fcm": 19.27767182741163,
+        "persistence": 18.919999885559083,
+        "self_ar": 19.01901532460047
+      },
+      {
+        "actual": 17.579999923706055,
+        "concept": "water_temperature",
+        "date": "2024-12-05",
+        "fcm": 17.503263131959002,
+        "persistence": 17.07499990463257,
+        "self_ar": 17.19515593462546
+      },
+      {
+        "actual": 18.435000133514404,
+        "concept": "water_temperature",
+        "date": "2024-12-06",
+        "fcm": 17.983636212651582,
+        "persistence": 17.579999923706055,
+        "self_ar": 17.69436950440675
+      },
+      {
+        "actual": 20.395000076293947,
+        "concept": "water_temperature",
+        "date": "2024-12-09",
+        "fcm": 20.16611327073039,
+        "persistence": 19.889473664133174,
+        "self_ar": 19.97738056723802
+      },
+      {
+        "actual": 21.17777813805474,
+        "concept": "water_temperature",
+        "date": "2024-12-10",
+        "fcm": 20.661559692898265,
+        "persistence": 20.395000076293947,
+        "self_ar": 20.47711449852879
+      },
+      {
+        "actual": 22.110526335866826,
+        "concept": "water_temperature",
+        "date": "2024-12-11",
+        "fcm": 21.41635272189599,
+        "persistence": 21.17777813805474,
+        "self_ar": 21.250923242684937
+      },
+      {
+        "actual": 24.364999961853027,
+        "concept": "water_temperature",
+        "date": "2024-12-18",
+        "fcm": 23.535467205292093,
+        "persistence": 23.331579308760794,
+        "self_ar": 23.380045481135443
+      },
+      {
+        "actual": 24.929999923706056,
+        "concept": "water_temperature",
+        "date": "2024-12-19",
+        "fcm": 24.55065199805417,
+        "persistence": 24.364999961853027,
+        "self_ar": 24.40162487485981
+      },
+      {
+        "actual": 25.310000038146974,
+        "concept": "water_temperature",
+        "date": "2024-12-20",
+        "fcm": 25.092884901841153,
+        "persistence": 24.929999923706056,
+        "self_ar": 24.960150889176454
+      },
+      {
+        "actual": 23.094999980926513,
+        "concept": "water_temperature",
+        "date": "2024-12-21",
+        "fcm": 25.4561507913382,
+        "persistence": 25.310000038146974,
+        "self_ar": 25.335796842607092
+      },
+      {
+        "actual": 22.55,
+        "concept": "water_temperature",
+        "date": "2024-12-27",
+        "fcm": 21.80515314526253,
+        "persistence": 21.536841743870784,
+        "self_ar": 21.605872584601467
+      },
+      {
+        "actual": 22.825,
+        "concept": "water_temperature",
+        "date": "2024-12-28",
+        "fcm": 22.800987814658328,
+        "persistence": 22.55,
+        "self_ar": 22.60742175428982
+      },
+      {
+        "actual": 23.252631839952972,
+        "concept": "water_temperature",
+        "date": "2024-12-31",
+        "fcm": 22.621037644009533,
+        "persistence": 22.394737042878802,
+        "self_ar": 22.45393784903873
+      }
+    ],
+    "ridge_alpha": 0.1,
+    "rollout": [
+      {
+        "concept": "salinity",
+        "simulated_value": 25.46294144139249,
+        "step": 1
+      },
+      {
+        "concept": "water_temperature",
+        "simulated_value": 23.464871266998202,
+        "step": 1
+      },
+      {
+        "concept": "salinity",
+        "simulated_value": 25.003913570892113,
+        "step": 2
+      },
+      {
+        "concept": "water_temperature",
+        "simulated_value": 23.655153702242636,
+        "step": 2
+      },
+      {
+        "concept": "salinity",
+        "simulated_value": 24.599894600826474,
+        "step": 3
+      },
+      {
+        "concept": "water_temperature",
+        "simulated_value": 23.82600153717628,
+        "step": 3
+      },
+      {
+        "concept": "salinity",
+        "simulated_value": 24.244490859617656,
+        "step": 4
+      },
+      {
+        "concept": "water_temperature",
+        "simulated_value": 23.979644915214607,
+        "step": 4
+      },
+      {
+        "concept": "salinity",
+        "simulated_value": 23.932050117469547,
+        "step": 5
+      },
+      {
+        "concept": "water_temperature",
+        "simulated_value": 24.118055614060612,
+        "step": 5
+      },
+      {
+        "concept": "salinity",
+        "simulated_value": 23.657575620003882,
+        "step": 6
+      },
+      {
+        "concept": "water_temperature",
+        "simulated_value": 24.242976999653106,
+        "step": 6
+      },
+      {
+        "concept": "salinity",
+        "simulated_value": 23.416650089123053,
+        "step": 7
+      },
+      {
+        "concept": "water_temperature",
+        "simulated_value": 24.35595050717407,
+        "step": 7
+      }
+    ],
+    "self_ar_alphas": [
+      0.1,
+      0.1
+    ],
+    "test_end": "2024-12-31",
+    "test_pairs": 44,
+    "test_start": "2024-10-02",
+    "train_end": "2024-07-13",
+    "train_pairs": 127,
+    "train_start": "2024-01-02",
+    "validation_end": "2024-10-01",
+    "validation_pairs": 42,
+    "validation_start": "2024-07-14"
+  },
+  "residual": {
+    "residual_bounded": {
+      "active": [
+        0,
+        1
+      ],
+      "alpha": 10.0,
+      "bounded": true,
+      "concepts": [
+        "salinity",
+        "water_temperature"
+      ],
+      "delta_scales": [
+        0.45335250030493984,
+        0.8290344256852259
+      ],
+      "means": [
+        22.058916084111086,
+        25.736254085756475
+      ],
+      "persistence_weights": [
+        0.5,
+        1.0
+      ],
+      "scales": [
+        2.9700174114126123,
+        4.421965936933815
+      ],
+      "targets": [
+        0,
+        1
+      ],
+      "train_end": "2024-07-13",
+      "train_pairs": 127,
+      "validation_end": "2024-10-01",
+      "validation_pairs": 42,
+      "weights": {
+        "0": [
+          -0.0008958773616976718,
+          -0.3700855341410839,
+          0.32436659490610886
+        ],
+        "1": [
+          0.025225311115928774,
+          0.046556397367727015,
+          -0.09093562621878318
+        ]
+      }
+    },
+    "residual_no_conductance": {
+      "active": [
+        0,
+        1
+      ],
+      "alpha": 10.0,
+      "bounded": true,
+      "concepts": [
+        "salinity",
+        "water_temperature"
+      ],
+      "delta_scales": [
+        0.45335250030493984,
+        0.8290344256852259
+      ],
+      "means": [
+        22.058916084111086,
+        25.736254085756475
+      ],
+      "persistence_weights": [
+        0.5,
+        1.0
+      ],
+      "scales": [
+        2.9700174114126123,
+        4.421965936933815
+      ],
+      "targets": [
+        0,
+        1
+      ],
+      "train_end": "2024-07-13",
+      "train_pairs": 127,
+      "validation_end": "2024-10-01",
+      "validation_pairs": 42,
+      "weights": {
+        "0": [
+          -0.0008958773616976718,
+          -0.3700855341410839,
+          0.32436659490610886
+        ],
+        "1": [
+          0.025225311115928774,
+          0.046556397367727015,
+          -0.09093562621878318
+        ]
+      }
+    },
+    "residual_unbounded": {
+      "active": [
+        0,
+        1
+      ],
+      "alpha": 10.0,
+      "bounded": false,
+      "concepts": [
+        "salinity",
+        "water_temperature"
+      ],
+      "delta_scales": [
+        0.45335250030493984,
+        0.8290344256852259
+      ],
+      "means": [
+        22.058916084111086,
+        25.736254085756475
+      ],
+      "persistence_weights": [
+        0.5,
+        1.0
+      ],
+      "scales": [
+        2.9700174114126123,
+        4.421965936933815
+      ],
+      "targets": [
+        0,
+        1
+      ],
+      "train_end": "2024-07-13",
+      "train_pairs": 127,
+      "validation_end": "2024-10-01",
+      "validation_pairs": 42,
+      "weights": {
+        "0": [
+          -0.0008958773616976718,
+          -0.3700855341410839,
+          0.32436659490610886
+        ],
+        "1": [
+          0.025225311115928774,
+          0.046556397367727015,
+          -0.09093562621878318
+        ]
+      }
+    }
+  }
+}

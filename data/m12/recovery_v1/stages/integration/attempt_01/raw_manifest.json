@@ -1,0 +1,86 @@
+{
+  "new_raw_bytes": 35899937,
+  "records": [
+    {
+      "bytes": 585836,
+      "cache_key": "b3250237dd43ecd117f9ea81e7b5e8fa59093473ed0acf046f99a00d6bf5f8d4",
+      "namespace": "m12",
+      "retrieved_at_utc": "2026-11-30T06:26:23.213259+00:00",
+      "sha256": "16c2ccf6204b28dcdee044440164a6e219fffd552059934ae161354695dd39d9",
+      "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/lonf1h2025.txt.gz"
+    },
+    {
+      "bytes": 606044,
+      "cache_key": "a4dee40b43c4e999c3f626875e8cd904579e318a81ec1ca21a61de6c0ab7d3d3",
+      "namespace": "m12",
+      "retrieved_at_utc": "2026-11-30T06:26:25.010952+00:00",
+      "sha256": "33e5ae640b5f4a2368cf9a5684ec550202d9649dd1e46daf36e7b722a0269239",
+      "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/sanf1h2025.txt.gz"
+    },
+    {
+      "bytes": 342532,
+      "cache_key": "8a65e4953f22a6562f41d137b12864fa4bf7f5e0b6ff43968c67ed68e340143f",
+      "namespace": "m12",
+      "retrieved_at_utc": "2026-11-30T06:26:23.959213+00:00",
+      "sha256": "74ebd6434d62d05fcf1692c107de847242692d580502e600bd6a28c0be7a45a2",
+      "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/smkf1h2025.txt.gz"
+    },
+    {
+      "bytes": 267596,
+      "cache_key": "8ff419ca61b669362e729860b6c84ef2315da3f713e757e7427816157c3078db",
+      "namespace": "recovery",
+      "retrieved_at_utc": "2026-12-01T19:51:15.654329+00:00",
+      "sha256": "2c699349e8c1d191099cce4e1f4fdd52f4aabb7b0f8cef2b91a3e39e3c7609e5",
+      "url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/bkyf1/bkyf1o2024.nc"
+    },
+    {
+      "bytes": 267516,
+      "cache_key": "54d0fb20088fa2ed73e578405e5a88c227eaf1c4cb316e7c99f4fac2696e2969",
+      "namespace": "recovery",
+      "retrieved_at_utc": "2026-12-01T19:51:17.826806+00:00",
+      "sha256": "cbfe6207cd9b6ca59ccc7e8b6ebb04b119e09e7bfb3126db69e96e3ddece8d26",
+      "url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/bnkf1/bnkf1o2024.nc"
+    },
+    {
+      "bytes": 267508,
+      "cache_key": "5ba125deb6f882e28d04da8c5d56ddd9b59b5054118cef20ebb85d7c4e147c30",
+      "namespace": "recovery",
+      "retrieved_at_utc": "2026-12-01T19:51:20.096993+00:00",
+      "sha256": "e06db9ed79b687aad1552c9205588fa829f0f13efc4b36abbb09a0be182ef2b8",
+      "url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/dkkf1/dkkf1o2024.nc"
+    },
+    {
+      "bytes": 267248,
+      "cache_key": "6676e8d37db5c223fadd2157f93f1b0944e7a3baa86e4f3c602b0b2df8ccac4e",
+      "namespace": "recovery",
+      "retrieved_at_utc": "2026-12-01T19:51:22.054279+00:00",
+      "sha256": "128b17ba26bfb851440f715c0fdd17040a573eeb894dc540095aa0a7a5507713",
+      "url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/mdkf1/mdkf1o2024.nc"
+    },
+    {
+      "bytes": 255192,
+      "cache_key": "40e3b4b3cb7978c9ef248be47a651fadfe9495b1e7acf02cffd6aeb531060aa7",
+      "namespace": "recovery",
+      "retrieved_at_utc": "2026-12-01T19:51:23.658358+00:00",
+      "sha256": "0b4c446b7172a9695a2c474ea0aa73167f4936f68da039bb9267260506275c50",
+      "url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/mukf1/mukf1o2024.nc"
+    },
+    {
+      "bytes": 264960,
+      "cache_key": "836c0818b1cbedd62863487a2f7420b8cbacedef0d7b2bd1a97ee3969a377d1b",
+      "namespace": "recovery",
+      "retrieved_at_utc": "2026-12-01T19:51:25.639350+00:00",
+      "sha256": "de19cbafc4d9ac63207b9a21c8e09fddbd89b86bb3a252bf2ec6d1dba6c582c4",
+      "url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/pkyf1/pkyf1o2024.nc"
+    },
+    {
+      "bytes": 34309917,
+      "cache_key": "b7ea0a471d861a5ac58622f7d25e54bbf24a85be2963500c8ff66b25ca0a31e6",
+      "namespace": "recovery",
+      "retrieved_at_utc": "2026-12-01T19:51:29.513862+00:00",
+      "sha256": "de8c8209f7d273be900cedfb087b7c27bc5b167e06d213a53a7449124de0cfd0",
+      "url": "https://coastal.er.usgs.gov/data-release/doi-F71C1TZK/data/FL_coral_underwater_temps_to_Jul2024.zip"
+    }
+  ],
+  "reused_raw_bytes": 1534412
+}

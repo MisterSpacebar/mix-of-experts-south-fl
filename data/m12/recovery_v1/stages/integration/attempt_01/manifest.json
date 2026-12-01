@@ -1,0 +1,49 @@
+{
+  "coral_health_inferred": false,
+  "exact_depth_reference_verified": false,
+  "n_bay_evaluated": 6,
+  "n_bay_predictions": 4356,
+  "n_met_evaluated": 3,
+  "n_new_raw_bytes": 35899937,
+  "n_new_registry_entries": 102,
+  "n_prior_registry_entries": 216,
+  "n_reef_evaluated": 4,
+  "n_reef_observed": 7,
+  "n_regional_folds": 6,
+  "n_registry_entries": 318,
+  "n_reused_raw_bytes": 1534412,
+  "n_station_metrics": 180,
+  "n_station_predictions": 9020,
+  "no_deployment": true,
+  "outputs_sha256": {
+    "atlas.html": "457bbf2e6888522e98e196c4ae5d4cee5e77bfbf6eae3aca5233c88773ad25c7",
+    "bay_cohort_audit.csv": "1f21f41a31dc8c9d8ee2fc7b9fda069ce4a62284021191970bbce1bc5cb66f79",
+    "bay_fold_models.json": "9aa014e80c77fa78f12b2680d6e1f84655ae312f1ceec66df4f290084993c113",
+    "bay_metrics.csv": "8201fc9bf53656006c35c407bc232056f64f9c7fc7b875b10689000913f89761",
+    "bay_paired_comparisons.csv": "537e09b8d0348906a13170b2ee1c08802dd26e844f8bca7c9b3946868ea9ed4c",
+    "bay_predictions.csv": "fde50411ad992bcb3b1486f1461d299cc13933a5f5d713f73ce768244a3a9d5c",
+    "expert_registry.csv": "28c337c89362614a62bfc1402ae74dcb3b86c0b5889de173d3f22b4fc308da34",
+    "metrics.csv": "786984f4760ddf7e0f720a846f7d535935fd3572fa8185ef6422d5db582c44de",
+    "paired_comparisons.csv": "3bb00c1bf96c957baf2eda09078fd244f381863d3d60c44b40b24b7d8547c7a1",
+    "predictions.csv": "9009b3e18513952556f79bb6738a456020a5a62c8c5b930ece9536e0c3ce88a8",
+    "raw_manifest.json": "c90d04d45c0c0418e2825404a10d02d613d2f8a1c1c3fb5700d4355630d7717a",
+    "reef_inventory.csv": "7cdd252c715b184531649afa9299d03956ca6122437216b48e45eb92be4d0ca3",
+    "station_inventory.csv": "fcdcbe1675f096c6c2b4dc2a7edd63cc64eb9ff63230d93edddf8159b9131ebb"
+  },
+  "physical_connectivity_verified": false,
+  "prior_lineage": {
+    "bay_year": 2024,
+    "met_year": 2025,
+    "old_checkpoint_sha256": "521ab539ca6a5b1cc893b983d4c6ad31d7c0177fd68973ef453a46ff8a100587",
+    "old_raw_root": "data/raw/m12_noaa_v1",
+    "old_registry_sha256": "b1d2e8be27266b82fb690f9f1bf7bdc7e889c0459fcbb8f89679c94b81876518",
+    "protocol": "m12_7_recovery_v1",
+    "raw_root": "data/raw/m12_recovery_v1",
+    "reef_model_window": [
+      "2024-01-01",
+      "2024-05-31"
+    ],
+    "reef_version": 9
+  },
+  "test_based_selection": false
+}

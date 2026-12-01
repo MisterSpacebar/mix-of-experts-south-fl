@@ -1,0 +1,53 @@
+{
+  "complete_days": 365,
+  "concepts": [
+    "air_temperature",
+    "air_pressure",
+    "wind_speed"
+  ],
+  "coverage": {
+    "air_pressure": 365,
+    "air_temperature": 365,
+    "wind_speed": 365
+  },
+  "metadata": {
+    "latitude": 24.844,
+    "longitude": -80.864,
+    "platform_type": "fixed",
+    "source_name": "Long Key, FL"
+  },
+  "raw_namespace": "m12",
+  "raw_records": [
+    {
+      "bytes": 585836,
+      "cache_key": "b3250237dd43ecd117f9ea81e7b5e8fa59093473ed0acf046f99a00d6bf5f8d4",
+      "retrieved_at_utc": "2026-11-30T06:26:23.213259+00:00",
+      "sha256": "16c2ccf6204b28dcdee044440164a6e219fffd552059934ae161354695dd39d9",
+      "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/lonf1h2025.txt.gz"
+    }
+  ],
+  "regional_pooling_authorized": false,
+  "selection": "fixed meteorological concepts, full 2025 observed dates",
+  "site_id": "NOAA-NDBC-LONF1",
+  "station": {
+    "core": [
+      "WTMP",
+      "WSPD"
+    ],
+    "environment": "meteorological_platform",
+    "id": "LONF1",
+    "name": "Long Key",
+    "optional": [
+      "PRES",
+      "ATMP"
+    ],
+    "region": "middle_keys",
+    "source": "ndbc"
+  },
+  "status": "evaluated",
+  "units": {
+    "air_pressure": "hPa",
+    "air_temperature": "degC",
+    "wind_speed": "m/s"
+  }
+}

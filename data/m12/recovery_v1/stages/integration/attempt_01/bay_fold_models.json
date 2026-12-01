@@ -1,0 +1,2546 @@
+{
+  "NOAA-NDBC_OCEAN-BKYF1": {
+    "common_test_dates": [
+      "2024-10-27",
+      "2024-11-06",
+      "2024-11-07",
+      "2024-11-08",
+      "2024-11-09",
+      "2024-11-10",
+      "2024-11-11",
+      "2024-11-12",
+      "2024-11-13",
+      "2024-11-16",
+      "2024-11-17",
+      "2024-11-18",
+      "2024-11-21",
+      "2024-11-22",
+      "2024-11-23",
+      "2024-11-24",
+      "2024-11-25",
+      "2024-11-26",
+      "2024-11-27",
+      "2024-11-28",
+      "2024-11-29",
+      "2024-11-30",
+      "2024-12-01",
+      "2024-12-02",
+      "2024-12-03",
+      "2024-12-04",
+      "2024-12-05",
+      "2024-12-06",
+      "2024-12-09",
+      "2024-12-10",
+      "2024-12-18",
+      "2024-12-19",
+      "2024-12-20"
+    ],
+    "depth_m": 1.5,
+    "exact_depth_reference_verified": false,
+    "original": {
+      "pooled_ridge": {
+        "activation": "identity",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.0010562010514373146,
+            0.9837777784829654,
+            0.00878261319447489
+          ],
+          [
+            0.0077468186339804245,
+            0.002499707715164723,
+            0.9841648103282177
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "pooled_ridge",
+        "means": [
+          27.698621254017056,
+          26.38773372915148
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 152,
+        "scales": [
+          6.080188333305993,
+          4.522374978954766
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.0698462936899137,
+          0.10514534467435417
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "pooled_self_ar": {
+        "activation": "identity",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.0010562010514373187,
+            0.9870228397529687,
+            0.0
+          ],
+          [
+            0.007746818633980424,
+            0.0,
+            0.9850884197953764
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "pooled_self_ar",
+        "means": [
+          27.698621254017056,
+          26.38773372915148
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 152,
+        "scales": [
+          6.080188333305993,
+          4.522374978954766
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.07056339034983393,
+          0.10515310746627557
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "regional_fcm": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.0010562010514373146,
+            0.9837777784829654,
+            0.00878261319447489
+          ],
+          [
+            0.0077468186339804245,
+            0.002499707715164723,
+            0.9841648103282177
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "regional_fcm",
+        "means": [
+          27.698621254017056,
+          26.38773372915148
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 152,
+        "scales": [
+          6.080188333305993,
+          4.522374978954766
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.0698462936899137,
+          0.10514534467435417
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "target_local_fcm": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            0.007683970339366605,
+            0.8699215902166955,
+            0.12646512780170835
+          ],
+          [
+            0.016820832409363932,
+            0.10082932840142678,
+            0.8659534389497294
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1"
+        ],
+        "kind": "target_local_fcm",
+        "means": [
+          33.99651161893201,
+          26.545272140144515
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 143,
+        "n_validation_pairs": 32,
+        "scales": [
+          3.2721826035389308,
+          4.720074294839162
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.13846419414013142,
+          0.13436285300094028
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      }
+    },
+    "residual": {
+      "adapted_gate": [
+        [
+          0.0,
+          0.25,
+          0.75
+        ],
+        [
+          0.0,
+          0.25,
+          0.75
+        ]
+      ],
+      "forcing": {},
+      "gate_validation_counts": {
+        "adapted": 32,
+        "zero_shot": 152
+      },
+      "gate_validation_sites": {
+        "adapted": [
+          "NOAA-NDBC_OCEAN-BKYF1"
+        ],
+        "zero_shot": [
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ]
+      },
+      "level": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.0010562010514373146,
+            0.9837777784829654,
+            0.00878261319447489
+          ],
+          [
+            0.0077468186339804245,
+            0.002499707715164723,
+            0.9841648103282177
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "regional_fcm",
+        "means": [
+          27.698621254017056,
+          26.38773372915148
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 152,
+        "scales": [
+          6.080188333305993,
+          4.522374978954766
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.0698462936899137,
+          0.10514534467435417
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "residual_local": {
+        "alpha": 10.0,
+        "bounded": true,
+        "delta_scales": [
+          0.7764188620148909,
+          1.5793437560146641
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1"
+        ],
+        "means": [
+          33.99651161893201,
+          26.545272140144515
+        ],
+        "scales": [
+          3.2721826035389308,
+          4.720074294839162
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 143,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 32,
+        "validation_scaled_mae": 0.4849591012504683,
+        "weights": [
+          [
+            0.0323837496751881,
+            -0.40704904915344786,
+            0.39396981794885877
+          ],
+          [
+            0.05027124612413943,
+            0.2124800998243898,
+            -0.3069410647662374
+          ]
+        ]
+      },
+      "residual_regional": {
+        "alpha": 50.0,
+        "bounded": true,
+        "delta_scales": [
+          0.7886056702384812,
+          0.8852555291512638
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "means": [
+          27.698621254017056,
+          26.38773372915148
+        ],
+        "scales": [
+          6.080188333305993,
+          4.522374978954766
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 702,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 152,
+        "validation_scaled_mae": 0.5368033317974392,
+        "weights": [
+          [
+            -0.008143361825733683,
+            -0.11273038982921241,
+            0.058962889534300435
+          ],
+          [
+            0.03957503523350114,
+            0.009440172076119559,
+            -0.07369903667131147
+          ]
+        ]
+      },
+      "residual_unbounded": {
+        "alpha": 50.0,
+        "bounded": false,
+        "delta_scales": [
+          0.7886056702384812,
+          0.8852555291512638
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "means": [
+          27.698621254017056,
+          26.38773372915148
+        ],
+        "scales": [
+          6.080188333305993,
+          4.522374978954766
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 702,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 152,
+        "validation_scaled_mae": 0.5368033317974392,
+        "weights": [
+          [
+            -0.008143361825733683,
+            -0.11273038982921241,
+            0.058962889534300435
+          ],
+          [
+            0.03957503523350114,
+            0.009440172076119559,
+            -0.07369903667131147
+          ]
+        ]
+      },
+      "zero_shot_gate": [
+        [
+          0.75,
+          0.25,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "NOAA-NDBC_OCEAN-BNKF1": {
+    "common_test_dates": [
+      "2024-10-27",
+      "2024-11-06",
+      "2024-11-07",
+      "2024-11-08",
+      "2024-11-09",
+      "2024-11-10",
+      "2024-11-11",
+      "2024-11-12",
+      "2024-11-13",
+      "2024-11-16",
+      "2024-11-17",
+      "2024-11-18",
+      "2024-11-21",
+      "2024-11-22",
+      "2024-11-23",
+      "2024-11-24",
+      "2024-11-25",
+      "2024-11-26",
+      "2024-11-27",
+      "2024-11-28",
+      "2024-11-29",
+      "2024-11-30",
+      "2024-12-01",
+      "2024-12-02",
+      "2024-12-03",
+      "2024-12-04",
+      "2024-12-05",
+      "2024-12-06",
+      "2024-12-09",
+      "2024-12-10",
+      "2024-12-18",
+      "2024-12-19",
+      "2024-12-20"
+    ],
+    "depth_m": 1.5,
+    "exact_depth_reference_verified": false,
+    "original": {
+      "pooled_ridge": {
+        "activation": "identity",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.001009743908122494,
+            0.9838331502828647,
+            0.010586181906687609
+          ],
+          [
+            0.009732441171703415,
+            0.007173918036312232,
+            0.9732171676024663
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "pooled_ridge",
+        "means": [
+          29.751478719493143,
+          26.428217310965657
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 152,
+        "scales": [
+          6.082624941515727,
+          4.541576500676521
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.07855933718739712,
+          0.1136783741262497
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "pooled_self_ar": {
+        "activation": "identity",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.001009743908122498,
+            0.9875494346563769,
+            0.0
+          ],
+          [
+            0.009732441171703415,
+            0.0,
+            0.975735575063268
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "pooled_self_ar",
+        "means": [
+          29.751478719493143,
+          26.428217310965657
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 152,
+        "scales": [
+          6.082624941515727,
+          4.541576500676521
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.07871736650094853,
+          0.11328512175186994
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "regional_fcm": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.001009743908122494,
+            0.9838331502828647,
+            0.010586181906687609
+          ],
+          [
+            0.009732441171703415,
+            0.007173918036312232,
+            0.9732171676024663
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "regional_fcm",
+        "means": [
+          29.751478719493143,
+          26.428217310965657
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 152,
+        "scales": [
+          6.082624941515727,
+          4.541576500676521
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.07855933718739712,
+          0.1136783741262497
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "target_local_fcm": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            0.006481586250900653,
+            0.9486207587491516,
+            0.049635364284811856
+          ],
+          [
+            0.007251195364119952,
+            0.026805736357056187,
+            0.9658641274749596
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BNKF1"
+        ],
+        "kind": "target_local_fcm",
+        "means": [
+          23.732224291551578,
+          26.34285423107363
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 143,
+        "n_validation_pairs": 32,
+        "scales": [
+          3.6631950882169906,
+          4.6285529728311445
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.06590595014535727,
+          0.09030110581319274
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      }
+    },
+    "residual": {
+      "adapted_gate": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "forcing": {},
+      "gate_validation_counts": {
+        "adapted": 32,
+        "zero_shot": 152
+      },
+      "gate_validation_sites": {
+        "adapted": [
+          "NOAA-NDBC_OCEAN-BNKF1"
+        ],
+        "zero_shot": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ]
+      },
+      "level": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.001009743908122494,
+            0.9838331502828647,
+            0.010586181906687609
+          ],
+          [
+            0.009732441171703415,
+            0.007173918036312232,
+            0.9732171676024663
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "regional_fcm",
+        "means": [
+          29.751478719493143,
+          26.428217310965657
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 152,
+        "scales": [
+          6.082624941515727,
+          4.541576500676521
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.07855933718739712,
+          0.1136783741262497
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "residual_local": {
+        "alpha": 50.0,
+        "bounded": true,
+        "delta_scales": [
+          0.5089478296642969,
+          0.8007831636030696
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BNKF1"
+        ],
+        "means": [
+          23.732224291551578,
+          26.34285423107363
+        ],
+        "scales": [
+          3.6631950882169906,
+          4.6285529728311445
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 143,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 32,
+        "validation_scaled_mae": 0.4811823002823156,
+        "weights": [
+          [
+            0.04665176572972986,
+            -0.09137059513136475,
+            0.08303794501256707
+          ],
+          [
+            0.041912147238666736,
+            0.02357088139971556,
+            -0.05750117058251845
+          ]
+        ]
+      },
+      "residual_regional": {
+        "alpha": 50.0,
+        "bounded": true,
+        "delta_scales": [
+          0.8310587069075109,
+          1.0743798010030519
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "means": [
+          29.751478719493143,
+          26.428217310965657
+        ],
+        "scales": [
+          6.082624941515727,
+          4.541576500676521
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 702,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 152,
+        "validation_scaled_mae": 0.5263512376864893,
+        "weights": [
+          [
+            -0.007390444777295868,
+            -0.10655212954119037,
+            0.06848085521182694
+          ],
+          [
+            0.04114059672227504,
+            0.025105803014995647,
+            -0.1034299397120539
+          ]
+        ]
+      },
+      "residual_unbounded": {
+        "alpha": 50.0,
+        "bounded": false,
+        "delta_scales": [
+          0.8310587069075109,
+          1.0743798010030519
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "means": [
+          29.751478719493143,
+          26.428217310965657
+        ],
+        "scales": [
+          6.082624941515727,
+          4.541576500676521
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 702,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 152,
+        "validation_scaled_mae": 0.5263512376864893,
+        "weights": [
+          [
+            -0.007390444777295868,
+            -0.10655212954119037,
+            0.06848085521182694
+          ],
+          [
+            0.04114059672227504,
+            0.025105803014995647,
+            -0.1034299397120539
+          ]
+        ]
+      },
+      "zero_shot_gate": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    }
+  },
+  "NOAA-NDBC_OCEAN-DKKF1": {
+    "common_test_dates": [
+      "2024-10-27",
+      "2024-11-06",
+      "2024-11-07",
+      "2024-11-08",
+      "2024-11-09",
+      "2024-11-10",
+      "2024-11-11",
+      "2024-11-12",
+      "2024-11-13",
+      "2024-11-16",
+      "2024-11-17",
+      "2024-11-18",
+      "2024-11-21",
+      "2024-11-22",
+      "2024-11-23",
+      "2024-11-24",
+      "2024-11-25",
+      "2024-11-26",
+      "2024-11-27",
+      "2024-11-28",
+      "2024-11-29",
+      "2024-11-30",
+      "2024-12-01",
+      "2024-12-02",
+      "2024-12-03",
+      "2024-12-04",
+      "2024-12-05",
+      "2024-12-06",
+      "2024-12-09",
+      "2024-12-10",
+      "2024-12-18",
+      "2024-12-19",
+      "2024-12-20"
+    ],
+    "depth_m": 1.5,
+    "exact_depth_reference_verified": false,
+    "original": {
+      "pooled_ridge": {
+        "activation": "identity",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.0005607208373484874,
+            0.9819667424103463,
+            0.011615572098822061
+          ],
+          [
+            0.010204453060500628,
+            0.007211993722283816,
+            0.9732447333719931
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "pooled_ridge",
+        "means": [
+          29.975540388232965,
+          26.434234851034006
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 152,
+        "scales": [
+          5.8830703441962315,
+          4.569226974822882
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.07843039745211253,
+          0.11398960974806938
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "pooled_self_ar": {
+        "activation": "identity",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.0005607208373484822,
+            0.9863147480610284,
+            0.0
+          ],
+          [
+            0.010204453060500626,
+            0.0,
+            0.9759443670353539
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "pooled_self_ar",
+        "means": [
+          29.975540388232965,
+          26.434234851034006
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 152,
+        "scales": [
+          5.8830703441962315,
+          4.569226974822882
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.07925921746150869,
+          0.11354684414062474
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "regional_fcm": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.0005607208373484874,
+            0.9819667424103463,
+            0.011615572098822061
+          ],
+          [
+            0.010204453060500628,
+            0.007211993722283816,
+            0.9732447333719931
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "regional_fcm",
+        "means": [
+          29.975540388232965,
+          26.434234851034006
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 152,
+        "scales": [
+          5.8830703441962315,
+          4.569226974822882
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.07843039745211253,
+          0.11398960974806938
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "target_local_fcm": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          1.0,
+          1.0
+        ],
+        "coefficients_target_rows": [
+          [
+            0.0029593686549451654,
+            0.9016331424819151,
+            0.09325740297268698
+          ],
+          [
+            0.0047738626012796105,
+            0.0394812910435246,
+            0.9482807173840746
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-DKKF1"
+        ],
+        "kind": "target_local_fcm",
+        "means": [
+          22.611915947852463,
+          26.31276653073187
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 143,
+        "n_validation_pairs": 32,
+        "scales": [
+          3.2194867475082916,
+          4.489731546691218
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.07543074965988067,
+          0.08994168299382942
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      }
+    },
+    "residual": {
+      "adapted_gate": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "forcing": {},
+      "gate_validation_counts": {
+        "adapted": 32,
+        "zero_shot": 152
+      },
+      "gate_validation_sites": {
+        "adapted": [
+          "NOAA-NDBC_OCEAN-DKKF1"
+        ],
+        "zero_shot": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ]
+      },
+      "level": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.0005607208373484874,
+            0.9819667424103463,
+            0.011615572098822061
+          ],
+          [
+            0.010204453060500628,
+            0.007211993722283816,
+            0.9732447333719931
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "regional_fcm",
+        "means": [
+          29.975540388232965,
+          26.434234851034006
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 152,
+        "scales": [
+          5.8830703441962315,
+          4.569226974822882
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.07843039745211253,
+          0.11398960974806938
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "residual_local": {
+        "alpha": 0.1,
+        "bounded": true,
+        "delta_scales": [
+          0.43415171746336667,
+          0.8185064358854583
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-DKKF1"
+        ],
+        "means": [
+          22.611915947852463,
+          26.31276653073187
+        ],
+        "scales": [
+          3.2194867475082916,
+          4.489731546691218
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 143,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 32,
+        "validation_scaled_mae": 0.5361620985451168,
+        "weights": [
+          [
+            0.02194543470023537,
+            -0.5288928707093947,
+            0.5183643371771632
+          ],
+          [
+            0.02618594134491778,
+            0.07329296748345134,
+            -0.12031329969977039
+          ]
+        ]
+      },
+      "residual_regional": {
+        "alpha": 50.0,
+        "bounded": true,
+        "delta_scales": [
+          0.839503788100748,
+          1.071705246188616
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "means": [
+          29.975540388232965,
+          26.434234851034006
+        ],
+        "scales": [
+          5.8830703441962315,
+          4.569226974822882
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 702,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 152,
+        "validation_scaled_mae": 0.516526137013935,
+        "weights": [
+          [
+            -0.003929416610544029,
+            -0.11360904605023461,
+            0.07153720590332784
+          ],
+          [
+            0.04350679662451446,
+            0.025185004806758574,
+            -0.10399071324077938
+          ]
+        ]
+      },
+      "residual_unbounded": {
+        "alpha": 50.0,
+        "bounded": false,
+        "delta_scales": [
+          0.839503788100748,
+          1.071705246188616
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "means": [
+          29.975540388232965,
+          26.434234851034006
+        ],
+        "scales": [
+          5.8830703441962315,
+          4.569226974822882
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 702,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 152,
+        "validation_scaled_mae": 0.516526137013935,
+        "weights": [
+          [
+            -0.003929416610544029,
+            -0.11360904605023461,
+            0.07153720590332784
+          ],
+          [
+            0.04350679662451446,
+            0.025185004806758574,
+            -0.10399071324077938
+          ]
+        ]
+      },
+      "zero_shot_gate": [
+        [
+          0.75,
+          0.25,
+          0.0
+        ],
+        [
+          0.25,
+          0.75,
+          0.0
+        ]
+      ]
+    }
+  },
+  "NOAA-NDBC_OCEAN-MDKF1": {
+    "common_test_dates": [
+      "2024-10-27",
+      "2024-11-06",
+      "2024-11-07",
+      "2024-11-08",
+      "2024-11-09",
+      "2024-11-10",
+      "2024-11-11",
+      "2024-11-12",
+      "2024-11-13",
+      "2024-11-16",
+      "2024-11-17",
+      "2024-11-18",
+      "2024-11-21",
+      "2024-11-22",
+      "2024-11-23",
+      "2024-11-24",
+      "2024-11-25",
+      "2024-11-26",
+      "2024-11-27",
+      "2024-11-28",
+      "2024-11-29",
+      "2024-11-30",
+      "2024-12-01",
+      "2024-12-02",
+      "2024-12-03",
+      "2024-12-04",
+      "2024-12-05",
+      "2024-12-06",
+      "2024-12-09",
+      "2024-12-10",
+      "2024-12-18",
+      "2024-12-19",
+      "2024-12-20"
+    ],
+    "depth_m": 1.5,
+    "exact_depth_reference_verified": false,
+    "original": {
+      "pooled_ridge": {
+        "activation": "identity",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            4.167992867037152e-05,
+            0.9898329042272453,
+            0.00944155607863926
+          ],
+          [
+            0.010403184067416612,
+            0.009756597631236597,
+            0.972829167488619
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "pooled_ridge",
+        "means": [
+          29.61871485367628,
+          26.339615213411818
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 154,
+        "scales": [
+          6.2012729429658116,
+          4.576988774232002
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.05418285829984048,
+          0.10550115233023218
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "pooled_self_ar": {
+        "activation": "identity",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            4.167992867036162e-05,
+            0.9940560981409392,
+            0.0
+          ],
+          [
+            0.010403184067416619,
+            0.0,
+            0.9771932790176305
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "pooled_self_ar",
+        "means": [
+          29.61871485367628,
+          26.339615213411818
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 154,
+        "scales": [
+          6.2012729429658116,
+          4.576988774232002
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.055588801223630316,
+          0.10475790386047519
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "regional_fcm": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            4.167992867037152e-05,
+            0.9898329042272453,
+            0.00944155607863926
+          ],
+          [
+            0.010403184067416612,
+            0.009756597631236597,
+            0.972829167488619
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "regional_fcm",
+        "means": [
+          29.61871485367628,
+          26.339615213411818
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 154,
+        "scales": [
+          6.2012729429658116,
+          4.576988774232002
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.05418285829984048,
+          0.10550115233023218
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "target_local_fcm": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.0022398679542625015,
+            0.8905808110464908,
+            0.01915784033354752
+          ],
+          [
+            0.003719918690901006,
+            -0.004154740925410627,
+            0.9840207941861734
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-MDKF1"
+        ],
+        "kind": "target_local_fcm",
+        "means": [
+          24.39604362063587,
+          26.785864718842838
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 143,
+        "n_validation_pairs": 30,
+        "scales": [
+          3.6870457190238803,
+          4.432728337170443
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-08",
+        "validation_standardized_mae": [
+          0.24305431197516972,
+          0.1368252085375066
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      }
+    },
+    "residual": {
+      "adapted_gate": [
+        [
+          0.75,
+          0.0,
+          0.25
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "forcing": {},
+      "gate_validation_counts": {
+        "adapted": 30,
+        "zero_shot": 154
+      },
+      "gate_validation_sites": {
+        "adapted": [
+          "NOAA-NDBC_OCEAN-MDKF1"
+        ],
+        "zero_shot": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ]
+      },
+      "level": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            4.167992867037152e-05,
+            0.9898329042272453,
+            0.00944155607863926
+          ],
+          [
+            0.010403184067416612,
+            0.009756597631236597,
+            0.972829167488619
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "regional_fcm",
+        "means": [
+          29.61871485367628,
+          26.339615213411818
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 702,
+        "n_validation_pairs": 154,
+        "scales": [
+          6.2012729429658116,
+          4.576988774232002
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.05418285829984048,
+          0.10550115233023218
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "residual_local": {
+        "alpha": 50.0,
+        "bounded": true,
+        "delta_scales": [
+          1.4615268928793153,
+          1.0109067113637231
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-MDKF1"
+        ],
+        "means": [
+          24.39604362063587,
+          26.785864718842838
+        ],
+        "scales": [
+          3.6870457190238803,
+          4.432728337170443
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 143,
+        "validation_end": "2024-10-08",
+        "validation_pairs": 30,
+        "validation_scaled_mae": 0.5997113619354454,
+        "weights": [
+          [
+            -0.005650594314876044,
+            -0.20121345645228475,
+            0.02795340216105851
+          ],
+          [
+            0.016311484341499764,
+            -0.01562655140619207,
+            -0.04995243689998597
+          ]
+        ]
+      },
+      "residual_regional": {
+        "alpha": 50.0,
+        "bounded": true,
+        "delta_scales": [
+          0.5614730458970322,
+          1.038343014619611
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "means": [
+          29.61871485367628,
+          26.339615213411818
+        ],
+        "scales": [
+          6.2012729429658116,
+          4.576988774232002
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 702,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 154,
+        "validation_scaled_mae": 0.5309032781383205,
+        "weights": [
+          [
+            0.0004603401994397645,
+            -0.09798752297252064,
+            0.0913853190528548
+          ],
+          [
+            0.045856962508943375,
+            0.035233602791211606,
+            -0.10798852461154211
+          ]
+        ]
+      },
+      "residual_unbounded": {
+        "alpha": 50.0,
+        "bounded": false,
+        "delta_scales": [
+          0.5614730458970322,
+          1.038343014619611
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MUKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "means": [
+          29.61871485367628,
+          26.339615213411818
+        ],
+        "scales": [
+          6.2012729429658116,
+          4.576988774232002
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 702,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 154,
+        "validation_scaled_mae": 0.5309032781383205,
+        "weights": [
+          [
+            0.0004603401994397645,
+            -0.09798752297252064,
+            0.0913853190528548
+          ],
+          [
+            0.045856962508943375,
+            0.035233602791211606,
+            -0.10798852461154211
+          ]
+        ]
+      },
+      "zero_shot_gate": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.75,
+          0.0
+        ]
+      ]
+    }
+  },
+  "NOAA-NDBC_OCEAN-MUKF1": {
+    "common_test_dates": [
+      "2024-10-27",
+      "2024-11-06",
+      "2024-11-07",
+      "2024-11-08",
+      "2024-11-09",
+      "2024-11-10",
+      "2024-11-11",
+      "2024-11-12",
+      "2024-11-13",
+      "2024-11-16",
+      "2024-11-17",
+      "2024-11-18",
+      "2024-11-21",
+      "2024-11-22",
+      "2024-11-23",
+      "2024-11-24",
+      "2024-11-25",
+      "2024-11-26",
+      "2024-11-27",
+      "2024-11-28",
+      "2024-11-29",
+      "2024-11-30",
+      "2024-12-01",
+      "2024-12-02",
+      "2024-12-03",
+      "2024-12-04",
+      "2024-12-05",
+      "2024-12-06",
+      "2024-12-09",
+      "2024-12-10",
+      "2024-12-18",
+      "2024-12-19",
+      "2024-12-20"
+    ],
+    "depth_m": 1.5,
+    "exact_depth_reference_verified": false,
+    "original": {
+      "pooled_ridge": {
+        "activation": "identity",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            0.000776233417141694,
+            0.9841130746437653,
+            0.010487456872820898
+          ],
+          [
+            0.00973367118999814,
+            0.009536357197565626,
+            0.974941799809332
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "pooled_ridge",
+        "means": [
+          27.754055824116374,
+          26.468866487238717
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 708,
+        "n_validation_pairs": 158,
+        "scales": [
+          6.171730854597398,
+          4.541348788802319
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.06636187199906966,
+          0.11008107916873303
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "pooled_self_ar": {
+        "activation": "identity",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            0.0007762334171416988,
+            0.9881567475098314,
+            0.0
+          ],
+          [
+            0.009733671189998136,
+            0.0,
+            0.9786187549862203
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "pooled_self_ar",
+        "means": [
+          27.754055824116374,
+          26.468866487238717
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 708,
+        "n_validation_pairs": 158,
+        "scales": [
+          6.171730854597398,
+          4.541348788802319
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.0667528829419765,
+          0.1096272823923483
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "regional_fcm": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            0.000776233417141694,
+            0.9841130746437653,
+            0.010487456872820898
+          ],
+          [
+            0.00973367118999814,
+            0.009536357197565626,
+            0.974941799809332
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "regional_fcm",
+        "means": [
+          27.754055824116374,
+          26.468866487238717
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 708,
+        "n_validation_pairs": 158,
+        "scales": [
+          6.171730854597398,
+          4.541348788802319
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.06636187199906966,
+          0.11008107916873303
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "target_local_fcm": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.010606395547637709,
+            0.9193827882462458,
+            0.07816124127122644
+          ],
+          [
+            0.007260092641994243,
+            0.011505598547860152,
+            0.9656014193555452
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-MUKF1"
+        ],
+        "kind": "target_local_fcm",
+        "means": [
+          33.719338768435414,
+          26.139608349708315
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 137,
+        "n_validation_pairs": 26,
+        "scales": [
+          2.9151912162945437,
+          4.620559924645575
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-08",
+        "validation_standardized_mae": [
+          0.17788032579114,
+          0.11356346458863459
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      }
+    },
+    "residual": {
+      "adapted_gate": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "forcing": {},
+      "gate_validation_counts": {
+        "adapted": 26,
+        "zero_shot": 158
+      },
+      "gate_validation_sites": {
+        "adapted": [
+          "NOAA-NDBC_OCEAN-MUKF1"
+        ],
+        "zero_shot": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ]
+      },
+      "level": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            0.000776233417141694,
+            0.9841130746437653,
+            0.010487456872820898
+          ],
+          [
+            0.00973367118999814,
+            0.009536357197565626,
+            0.974941799809332
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "regional_fcm",
+        "means": [
+          27.754055824116374,
+          26.468866487238717
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 708,
+        "n_validation_pairs": 158,
+        "scales": [
+          6.171730854597398,
+          4.541348788802319
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.06636187199906966,
+          0.11008107916873303
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "residual_local": {
+        "alpha": 50.0,
+        "bounded": true,
+        "delta_scales": [
+          0.46868024684924237,
+          1.0279155835817753
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-MUKF1"
+        ],
+        "means": [
+          33.719338768435414,
+          26.139608349708315
+        ],
+        "scales": [
+          2.9151912162945437,
+          4.620559924645575
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 137,
+        "validation_end": "2024-10-08",
+        "validation_pairs": 26,
+        "validation_scaled_mae": 0.8059518720238841,
+        "weights": [
+          [
+            -0.06597178213692453,
+            -0.14473457147979119,
+            0.13401799139886833
+          ],
+          [
+            0.032634677055797624,
+            -0.015404901720637104,
+            -0.0691065120787209
+          ]
+        ]
+      },
+      "residual_regional": {
+        "alpha": 50.0,
+        "bounded": true,
+        "delta_scales": [
+          0.8357822193810122,
+          1.034997875568512
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "means": [
+          27.754055824116374,
+          26.468866487238717
+        ],
+        "scales": [
+          6.171730854597398,
+          4.541348788802319
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 708,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 158,
+        "validation_scaled_mae": 0.4856579799956322,
+        "weights": [
+          [
+            0.005732000059167862,
+            -0.10521125189116629,
+            0.06798549070361283
+          ],
+          [
+            0.04270926241758404,
+            0.03544289334475017,
+            -0.09982758392170428
+          ]
+        ]
+      },
+      "residual_unbounded": {
+        "alpha": 50.0,
+        "bounded": false,
+        "delta_scales": [
+          0.8357822193810122,
+          1.034997875568512
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "means": [
+          27.754055824116374,
+          26.468866487238717
+        ],
+        "scales": [
+          6.171730854597398,
+          4.541348788802319
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 708,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 158,
+        "validation_scaled_mae": 0.4856579799956322,
+        "weights": [
+          [
+            0.005732000059167862,
+            -0.10521125189116629,
+            0.06798549070361283
+          ],
+          [
+            0.04270926241758404,
+            0.03544289334475017,
+            -0.09982758392170428
+          ]
+        ]
+      },
+      "zero_shot_gate": [
+        [
+          0.5,
+          0.5,
+          0.0
+        ],
+        [
+          0.25,
+          0.75,
+          0.0
+        ]
+      ]
+    }
+  },
+  "NOAA-NDBC_OCEAN-PKYF1": {
+    "common_test_dates": [
+      "2024-10-27",
+      "2024-11-06",
+      "2024-11-07",
+      "2024-11-08",
+      "2024-11-09",
+      "2024-11-10",
+      "2024-11-11",
+      "2024-11-12",
+      "2024-11-13",
+      "2024-11-16",
+      "2024-11-17",
+      "2024-11-18",
+      "2024-11-21",
+      "2024-11-22",
+      "2024-11-23",
+      "2024-11-24",
+      "2024-11-25",
+      "2024-11-26",
+      "2024-11-27",
+      "2024-11-28",
+      "2024-11-29",
+      "2024-11-30",
+      "2024-12-01",
+      "2024-12-02",
+      "2024-12-03",
+      "2024-12-04",
+      "2024-12-05",
+      "2024-12-06",
+      "2024-12-09",
+      "2024-12-10",
+      "2024-12-18",
+      "2024-12-19",
+      "2024-12-20"
+    ],
+    "depth_m": 1.5,
+    "exact_depth_reference_verified": false,
+    "original": {
+      "pooled_ridge": {
+        "activation": "identity",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            0.0006324636370743866,
+            0.9836618363446102,
+            0.011382295285011597
+          ],
+          [
+            0.008045035502138555,
+            0.00884599855199647,
+            0.9734173377840758
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1"
+        ],
+        "kind": "pooled_ridge",
+        "means": [
+          27.691206849481468,
+          26.42527319410023
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 709,
+        "n_validation_pairs": 152,
+        "scales": [
+          6.08292693453443,
+          4.58485395391636
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.07884594199252026,
+          0.11426126872944735
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "pooled_self_ar": {
+        "activation": "identity",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            0.0006324636370743949,
+            0.9879480336257558,
+            0.0
+          ],
+          [
+            0.00804503550213855,
+            0.0,
+            0.9767484493036049
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1"
+        ],
+        "kind": "pooled_self_ar",
+        "means": [
+          27.691206849481468,
+          26.42527319410023
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 709,
+        "n_validation_pairs": 152,
+        "scales": [
+          6.08292693453443,
+          4.58485395391636
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.07972634223984136,
+          0.11345088450959746
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "regional_fcm": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            0.0006324636370743866,
+            0.9836618363446102,
+            0.011382295285011597
+          ],
+          [
+            0.008045035502138555,
+            0.00884599855199647,
+            0.9734173377840758
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1"
+        ],
+        "kind": "regional_fcm",
+        "means": [
+          27.691206849481468,
+          26.42527319410023
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 709,
+        "n_validation_pairs": 152,
+        "scales": [
+          6.08292693453443,
+          4.58485395391636
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.07884594199252026,
+          0.11426126872944735
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "target_local_fcm": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          1.0,
+          1.0
+        ],
+        "coefficients_target_rows": [
+          [
+            -0.008256214688177747,
+            0.9226948425583501,
+            0.06557417738465587
+          ],
+          [
+            0.015903409830206054,
+            -0.01790845688924847,
+            0.993961113048794
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "kind": "target_local_fcm",
+        "means": [
+          34.03358364160995,
+          26.35757481540074
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 136,
+        "n_validation_pairs": 32,
+        "scales": [
+          3.1736460275416705,
+          4.41031885924204
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.06798433350172987,
+          0.09167627676207288
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      }
+    },
+    "residual": {
+      "adapted_gate": [
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.5,
+          0.5
+        ]
+      ],
+      "forcing": {},
+      "gate_validation_counts": {
+        "adapted": 32,
+        "zero_shot": 152
+      },
+      "gate_validation_sites": {
+        "adapted": [
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "zero_shot": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1"
+        ]
+      },
+      "level": {
+        "activation": "clip[-3,3]",
+        "alphas": [
+          0.1,
+          0.1
+        ],
+        "coefficients_target_rows": [
+          [
+            0.0006324636370743866,
+            0.9836618363446102,
+            0.011382295285011597
+          ],
+          [
+            0.008045035502138555,
+            0.00884599855199647,
+            0.9734173377840758
+          ]
+        ],
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1"
+        ],
+        "kind": "regional_fcm",
+        "means": [
+          27.691206849481468,
+          26.42527319410023
+        ],
+        "n_edge_coefficients_clipped": 0,
+        "n_train_pairs": 709,
+        "n_validation_pairs": 152,
+        "scales": [
+          6.08292693453443,
+          4.58485395391636
+        ],
+        "train_end": "2024-08-07",
+        "validation_end": "2024-10-16",
+        "validation_standardized_mae": [
+          0.07884594199252026,
+          0.11426126872944735
+        ],
+        "weighting": "equal total station weight; normalized to row count"
+      },
+      "residual_local": {
+        "alpha": 50.0,
+        "bounded": true,
+        "delta_scales": [
+          0.5534048031675364,
+          0.7270745991422636
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-PKYF1"
+        ],
+        "means": [
+          34.03358364160995,
+          26.35757481540074
+        ],
+        "scales": [
+          3.1736460275416705,
+          4.41031885924204
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 136,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 32,
+        "validation_scaled_mae": 0.4616378359934191,
+        "weights": [
+          [
+            -0.04734744403679069,
+            -0.11066061872057226,
+            0.07351390059342386
+          ],
+          [
+            0.09646755420029497,
+            -0.10420668624748103,
+            0.0029258325540991673
+          ]
+        ]
+      },
+      "residual_regional": {
+        "alpha": 50.0,
+        "bounded": true,
+        "delta_scales": [
+          0.8253561520683079,
+          1.08481113438322
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1"
+        ],
+        "means": [
+          27.691206849481468,
+          26.42527319410023
+        ],
+        "scales": [
+          6.08292693453443,
+          4.58485395391636
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 709,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 152,
+        "validation_scaled_mae": 0.5302022386036799,
+        "weights": [
+          [
+            0.0046612969242816596,
+            -0.10805601618269461,
+            0.07402563949836931
+          ],
+          [
+            0.03400159867675851,
+            0.031392411973697014,
+            -0.10229711346987726
+          ]
+        ]
+      },
+      "residual_unbounded": {
+        "alpha": 50.0,
+        "bounded": false,
+        "delta_scales": [
+          0.8253561520683079,
+          1.08481113438322
+        ],
+        "edge_clips": 0,
+        "fit_sites": [
+          "NOAA-NDBC_OCEAN-BKYF1",
+          "NOAA-NDBC_OCEAN-BNKF1",
+          "NOAA-NDBC_OCEAN-DKKF1",
+          "NOAA-NDBC_OCEAN-MDKF1",
+          "NOAA-NDBC_OCEAN-MUKF1"
+        ],
+        "means": [
+          27.691206849481468,
+          26.42527319410023
+        ],
+        "scales": [
+          6.08292693453443,
+          4.58485395391636
+        ],
+        "train_end": "2024-08-07",
+        "train_pairs": 709,
+        "validation_end": "2024-10-16",
+        "validation_pairs": 152,
+        "validation_scaled_mae": 0.5302022386036799,
+        "weights": [
+          [
+            0.0046612969242816596,
+            -0.10805601618269461,
+            0.07402563949836931
+          ],
+          [
+            0.03400159867675851,
+            0.031392411973697014,
+            -0.10229711346987726
+          ]
+        ]
+      },
+      "zero_shot_gate": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.25,
+          0.75,
+          0.0
+        ]
+      ]
+    }
+  }
+}

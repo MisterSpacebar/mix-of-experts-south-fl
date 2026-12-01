@@ -1,0 +1,10 @@
+site_id,region,environment,status,complete_days,concepts,reported_depth_m,regional_pooling
+NOAA-NDBC-LONF1,middle_keys,meteorological_platform,evaluated,365,air_temperature;air_pressure;wind_speed,,not_authorized
+NOAA-NDBC-SANF1,lower_keys,meteorological_platform,evaluated,365,air_temperature;air_pressure;wind_speed,,not_authorized
+NOAA-NDBC-SMKF1,middle_keys,meteorological_platform,evaluated,202,air_temperature;air_pressure;wind_speed,,not_authorized
+NOAA-NDBC_OCEAN-BKYF1,florida_bay,nps_bay_monitoring,evaluated,257,salinity;water_temperature,1.5,same_program_reported_depth_research_fold
+NOAA-NDBC_OCEAN-BNKF1,florida_bay,nps_bay_monitoring,evaluated,257,salinity;water_temperature,1.5,same_program_reported_depth_research_fold
+NOAA-NDBC_OCEAN-DKKF1,florida_bay,nps_bay_monitoring,evaluated,257,salinity;water_temperature,1.5,same_program_reported_depth_research_fold
+NOAA-NDBC_OCEAN-MDKF1,florida_bay,nps_bay_monitoring,evaluated,255,salinity;water_temperature,1.5,same_program_reported_depth_research_fold
+NOAA-NDBC_OCEAN-MUKF1,florida_bay,nps_bay_monitoring,evaluated,239,salinity;water_temperature,1.5,same_program_reported_depth_research_fold
+NOAA-NDBC_OCEAN-PKYF1,florida_bay,nps_bay_monitoring,evaluated,250,salinity;water_temperature,1.5,same_program_reported_depth_research_fold

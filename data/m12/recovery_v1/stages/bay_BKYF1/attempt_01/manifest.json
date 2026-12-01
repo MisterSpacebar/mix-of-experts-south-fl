@@ -1,0 +1,67 @@
+{
+  "complete_days": 257,
+  "concepts": [
+    "salinity",
+    "water_temperature"
+  ],
+  "depth_coverage": [
+    {
+      "complete_days": 257,
+      "depth_m": 1.5,
+      "train_days": 164
+    }
+  ],
+  "metadata": {
+    "archive_reported_depth_m": 1.5,
+    "archive_time_units": "seconds since 1970-01-01 00:00:00 UTC",
+    "depth_labels": [
+      "1.5"
+    ],
+    "depth_reference_verified": false,
+    "latitude": 25.118999481201172,
+    "longitude": -80.83399963378906,
+    "n_archive_times": 6009,
+    "source_name": "Buoy Key, FL",
+    "source_quality": "Automated QC checks with periodic manual QC",
+    "source_units": {
+      "depth": "meters",
+      "salinity": "psu",
+      "water_temperature": "degree_celsius"
+    },
+    "station": "BKYF1"
+  },
+  "raw_namespace": "recovery",
+  "raw_records": [
+    {
+      "bytes": 267596,
+      "cache_key": "8ff419ca61b669362e729860b6c84ef2315da3f713e757e7427816157c3078db",
+      "retrieved_at_utc": "2026-12-01T19:51:15.654329+00:00",
+      "sha256": "2c699349e8c1d191099cce4e1f4fdd52f4aabb7b0f8cef2b91a3e39e3c7609e5",
+      "url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/bkyf1/bkyf1o2024.nc"
+    }
+  ],
+  "regional_pooling_authorized": false,
+  "selection": "fixed training-window joint coverage; unknown depth is local only",
+  "site_id": "NOAA-NDBC_OCEAN-BKYF1",
+  "source_url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/bkyf1/bkyf1o2024.nc",
+  "station": {
+    "core": [
+      "SAL",
+      "OTMP"
+    ],
+    "environment": "nps_bay_monitoring",
+    "id": "BKYF1",
+    "name": "Buoy Key",
+    "optional": [],
+    "program": "Everglades National Park",
+    "program_source": "https://www.ndbc.noaa.gov/station_page.php?station=BKYF1",
+    "region": "florida_bay",
+    "source": "ndbc_ocean",
+    "year": 2024
+  },
+  "status": "evaluated",
+  "units": {
+    "salinity": "psu",
+    "water_temperature": "degC"
+  }
+}

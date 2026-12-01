@@ -1,0 +1,67 @@
+{
+  "complete_days": 257,
+  "concepts": [
+    "salinity",
+    "water_temperature"
+  ],
+  "depth_coverage": [
+    {
+      "complete_days": 257,
+      "depth_m": 1.5,
+      "train_days": 164
+    }
+  ],
+  "metadata": {
+    "archive_reported_depth_m": 1.5,
+    "archive_time_units": "seconds since 1970-01-01 00:00:00 UTC",
+    "depth_labels": [
+      "1.5"
+    ],
+    "depth_reference_verified": false,
+    "latitude": 25.18000030517578,
+    "longitude": -80.48999786376953,
+    "n_archive_times": 6007,
+    "source_name": "Duck Key, FL",
+    "source_quality": "Automated QC checks with periodic manual QC",
+    "source_units": {
+      "depth": "meters",
+      "salinity": "psu",
+      "water_temperature": "degree_celsius"
+    },
+    "station": "DKKF1"
+  },
+  "raw_namespace": "recovery",
+  "raw_records": [
+    {
+      "bytes": 267508,
+      "cache_key": "5ba125deb6f882e28d04da8c5d56ddd9b59b5054118cef20ebb85d7c4e147c30",
+      "retrieved_at_utc": "2026-12-01T19:51:20.096993+00:00",
+      "sha256": "e06db9ed79b687aad1552c9205588fa829f0f13efc4b36abbb09a0be182ef2b8",
+      "url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/dkkf1/dkkf1o2024.nc"
+    }
+  ],
+  "regional_pooling_authorized": false,
+  "selection": "fixed training-window joint coverage; unknown depth is local only",
+  "site_id": "NOAA-NDBC_OCEAN-DKKF1",
+  "source_url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/dkkf1/dkkf1o2024.nc",
+  "station": {
+    "core": [
+      "SAL",
+      "OTMP"
+    ],
+    "environment": "nps_bay_monitoring",
+    "id": "DKKF1",
+    "name": "Duck Key",
+    "optional": [],
+    "program": "Everglades National Park",
+    "program_source": "https://www.ndbc.noaa.gov/station_page.php?station=DKKF1",
+    "region": "florida_bay",
+    "source": "ndbc_ocean",
+    "year": 2024
+  },
+  "status": "evaluated",
+  "units": {
+    "salinity": "psu",
+    "water_temperature": "degC"
+  }
+}

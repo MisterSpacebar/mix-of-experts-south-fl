@@ -1,0 +1,67 @@
+{
+  "complete_days": 250,
+  "concepts": [
+    "salinity",
+    "water_temperature"
+  ],
+  "depth_coverage": [
+    {
+      "complete_days": 250,
+      "depth_m": 1.5,
+      "train_days": 157
+    }
+  ],
+  "metadata": {
+    "archive_reported_depth_m": 1.5,
+    "archive_time_units": "seconds since 1970-01-01 00:00:00 UTC",
+    "depth_labels": [
+      "1.5"
+    ],
+    "depth_reference_verified": false,
+    "latitude": 24.917999267578125,
+    "longitude": -80.74700164794922,
+    "n_archive_times": 5949,
+    "source_name": "Peterson Key, FL",
+    "source_quality": "Automated QC checks with periodic manual QC",
+    "source_units": {
+      "depth": "meters",
+      "salinity": "psu",
+      "water_temperature": "degree_celsius"
+    },
+    "station": "PKYF1"
+  },
+  "raw_namespace": "recovery",
+  "raw_records": [
+    {
+      "bytes": 264960,
+      "cache_key": "836c0818b1cbedd62863487a2f7420b8cbacedef0d7b2bd1a97ee3969a377d1b",
+      "retrieved_at_utc": "2026-12-01T19:51:25.639350+00:00",
+      "sha256": "de19cbafc4d9ac63207b9a21c8e09fddbd89b86bb3a252bf2ec6d1dba6c582c4",
+      "url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/pkyf1/pkyf1o2024.nc"
+    }
+  ],
+  "regional_pooling_authorized": false,
+  "selection": "fixed training-window joint coverage; unknown depth is local only",
+  "site_id": "NOAA-NDBC_OCEAN-PKYF1",
+  "source_url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/pkyf1/pkyf1o2024.nc",
+  "station": {
+    "core": [
+      "SAL",
+      "OTMP"
+    ],
+    "environment": "nps_bay_monitoring",
+    "id": "PKYF1",
+    "name": "Peterson Key",
+    "optional": [],
+    "program": "Everglades National Park",
+    "program_source": "https://www.ndbc.noaa.gov/station_page.php?station=PKYF1",
+    "region": "florida_bay",
+    "source": "ndbc_ocean",
+    "year": 2024
+  },
+  "status": "evaluated",
+  "units": {
+    "salinity": "psu",
+    "water_temperature": "degC"
+  }
+}

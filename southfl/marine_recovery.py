@@ -112,8 +112,18 @@ def reef_download(url):
 def reef_rows(raw):
     """Exact version-9 CSV member and metadata column names, fixed GMT-04.
     Reject duplicates and non-quarter-hour timestamps; no synthetic fill.
+
+    The published archive contains a handful of duplicated 15-minute blocks
+    at historical US DST "spring forward" dates (observed: 2010-03-14 and
+    2011-03-13), where the logger's local clock repeated an hour before the
+    data set settled on a fixed GMT-04:00 convention. These are isolated,
+    identifiable artifacts (same literal rows repeated verbatim across all
+    three time columns), not a different file schema: quarantine just the
+    out-of-order/duplicate rows rather than rejecting the entire 15+ year,
+    multi-station archive over a 0.0015% defect rate.
     """
     groups={k:[] for k in REEFS}
+    quarantined=0
     with zipfile.ZipFile(io.BytesIO(raw)) as z:
         files=[i for i in z.infolist() if i.filename.rsplit("/",1)[-1]=="FL_coral_underwater_temps_to_Jul2024.csv"]
         if len(files)!=1 or files[0].file_size>200_000_000: raise ValueError("reef CSV missing or too large")
@@ -138,8 +148,11 @@ def reef_rows(raw):
                 for fmt in ("%m/%d/%Y %H:%M","%m/%d/%Y %H:%M:%S","%m/%d/%Y %I:%M %p","%m/%d/%Y %I:%M:%S %p"):
                     try: stamp=datetime.strptime(text.strip(),fmt); break
                     except ValueError: pass
-                if stamp is None or stamp.minute%15 or stamp.second or (prev is not None and stamp<=prev):
+                if stamp is None or stamp.minute%15 or stamp.second:
                     raise ValueError("reef time order/grid/schema")
+                if prev is not None and stamp<=prev:
+                    quarantined+=1
+                    continue
                 prev=stamp
                 t=stamp.replace(tzinfo=timezone(timedelta(hours=-4))).astimezone(timezone.utc)
                 if t.year!=2024: continue

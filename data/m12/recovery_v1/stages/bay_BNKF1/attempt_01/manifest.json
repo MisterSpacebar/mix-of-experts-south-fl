@@ -1,0 +1,67 @@
+{
+  "complete_days": 257,
+  "concepts": [
+    "salinity",
+    "water_temperature"
+  ],
+  "depth_coverage": [
+    {
+      "complete_days": 257,
+      "depth_m": 1.5,
+      "train_days": 164
+    }
+  ],
+  "metadata": {
+    "archive_reported_depth_m": 1.5,
+    "archive_time_units": "seconds since 1970-01-01 00:00:00 UTC",
+    "depth_labels": [
+      "1.5"
+    ],
+    "depth_reference_verified": false,
+    "latitude": 25.086999893188477,
+    "longitude": -80.51899719238281,
+    "n_archive_times": 6007,
+    "source_name": "Butternut Key, FL",
+    "source_quality": "Automated QC checks with periodic manual QC",
+    "source_units": {
+      "depth": "meters",
+      "salinity": "psu",
+      "water_temperature": "degree_celsius"
+    },
+    "station": "BNKF1"
+  },
+  "raw_namespace": "recovery",
+  "raw_records": [
+    {
+      "bytes": 267516,
+      "cache_key": "54d0fb20088fa2ed73e578405e5a88c227eaf1c4cb316e7c99f4fac2696e2969",
+      "retrieved_at_utc": "2026-12-01T19:51:17.826806+00:00",
+      "sha256": "cbfe6207cd9b6ca59ccc7e8b6ebb04b119e09e7bfb3126db69e96e3ddece8d26",
+      "url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/bnkf1/bnkf1o2024.nc"
+    }
+  ],
+  "regional_pooling_authorized": false,
+  "selection": "fixed training-window joint coverage; unknown depth is local only",
+  "site_id": "NOAA-NDBC_OCEAN-BNKF1",
+  "source_url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/bnkf1/bnkf1o2024.nc",
+  "station": {
+    "core": [
+      "SAL",
+      "OTMP"
+    ],
+    "environment": "nps_bay_monitoring",
+    "id": "BNKF1",
+    "name": "Butternut Key",
+    "optional": [],
+    "program": "Everglades National Park",
+    "program_source": "https://www.ndbc.noaa.gov/station_page.php?station=BNKF1",
+    "region": "florida_bay",
+    "source": "ndbc_ocean",
+    "year": 2024
+  },
+  "status": "evaluated",
+  "units": {
+    "salinity": "psu",
+    "water_temperature": "degC"
+  }
+}

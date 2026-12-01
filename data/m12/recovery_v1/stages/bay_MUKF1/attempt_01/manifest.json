@@ -1,0 +1,67 @@
+{
+  "complete_days": 239,
+  "concepts": [
+    "salinity",
+    "water_temperature"
+  ],
+  "depth_coverage": [
+    {
+      "complete_days": 239,
+      "depth_m": 1.5,
+      "train_days": 161
+    }
+  ],
+  "metadata": {
+    "archive_reported_depth_m": 1.5,
+    "archive_time_units": "seconds since 1970-01-01 00:00:00 UTC",
+    "depth_labels": [
+      "1.5"
+    ],
+    "depth_reference_verified": false,
+    "latitude": 25.106000900268555,
+    "longitude": -80.94200134277344,
+    "n_archive_times": 5727,
+    "source_name": "Murray Key, FL",
+    "source_quality": "Automated QC checks with periodic manual QC",
+    "source_units": {
+      "depth": "meters",
+      "salinity": "psu",
+      "water_temperature": "degree_celsius"
+    },
+    "station": "MUKF1"
+  },
+  "raw_namespace": "recovery",
+  "raw_records": [
+    {
+      "bytes": 255192,
+      "cache_key": "40e3b4b3cb7978c9ef248be47a651fadfe9495b1e7acf02cffd6aeb531060aa7",
+      "retrieved_at_utc": "2026-12-01T19:51:23.658358+00:00",
+      "sha256": "0b4c446b7172a9695a2c474ea0aa73167f4936f68da039bb9267260506275c50",
+      "url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/mukf1/mukf1o2024.nc"
+    }
+  ],
+  "regional_pooling_authorized": false,
+  "selection": "fixed training-window joint coverage; unknown depth is local only",
+  "site_id": "NOAA-NDBC_OCEAN-MUKF1",
+  "source_url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/mukf1/mukf1o2024.nc",
+  "station": {
+    "core": [
+      "SAL",
+      "OTMP"
+    ],
+    "environment": "nps_bay_monitoring",
+    "id": "MUKF1",
+    "name": "Murray Key",
+    "optional": [],
+    "program": "Everglades National Park",
+    "program_source": "https://www.ndbc.noaa.gov/station_page.php?station=MUKF1",
+    "region": "florida_bay",
+    "source": "ndbc_ocean",
+    "year": 2024
+  },
+  "status": "evaluated",
+  "units": {
+    "salinity": "psu",
+    "water_temperature": "degC"
+  }
+}

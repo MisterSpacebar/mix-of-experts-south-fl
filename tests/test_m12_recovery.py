@@ -106,6 +106,39 @@ class RecoveryTests(unittest.TestCase):
         changed=[dict(r,water_temperature=35) if r["date"]>="2024-05-01" else r for r in rows]
         self.assertEqual(reef_experiment(changed)[0],model)
 
+    def test_reef_duplicate_dst_block_quarantined_not_fatal(self):
+        # Regression: the official V9 archive repeats a 15-minute block at
+        # historical US DST "spring forward" dates (e.g. one hour logged
+        # twice); a single out-of-order block must be skipped, not treated
+        # as a whole-file schema failure.
+        lines=["Date,Time,"+",".join(REEFS)]
+        start=datetime(2023,12,31,20)
+        for i in range(10):
+            t=start+timedelta(minutes=15*i)
+            x=25+i*.001
+            lines.append(t.strftime("%m/%d/%Y,%H:%M")+","+",".join([str(x)]*len(REEFS)))
+        # Repeat the last two timestamps verbatim (duplicate block).
+        for i in (8,9):
+            t=start+timedelta(minutes=15*i)
+            x=25+i*.001
+            lines.append(t.strftime("%m/%d/%Y,%H:%M")+","+",".join([str(x)]*len(REEFS)))
+        for i in range(10,20):
+            t=start+timedelta(minutes=15*i)
+            x=25+i*.001
+            lines.append(t.strftime("%m/%d/%Y,%H:%M")+","+",".join([str(x)]*len(REEFS)))
+        b=io.BytesIO()
+        with zipfile.ZipFile(b,"w",zipfile.ZIP_DEFLATED) as z:
+            z.writestr("FL_coral_underwater_temps_to_Jul2024.csv","\n".join(lines))
+        g=reef_rows(b.getvalue())
+        # 20 genuine quarter-hour instants; the 2 duplicated rows are dropped.
+        self.assertEqual(len(g["Fowey"]),20)
+        with self.assertRaisesRegex(ValueError,"reef time order/grid/schema"):
+            bad=io.BytesIO()
+            with zipfile.ZipFile(bad,"w",zipfile.ZIP_DEFLATED) as z:
+                z.writestr("FL_coral_underwater_temps_to_Jul2024.csv",
+                           "Date,Time,"+",".join(REEFS)+"\n12/31/2023,20:07,"+",".join(["25"]*len(REEFS)))
+            reef_rows(bad.getvalue())
+
     def test_usgs_url_and_thredds_path(self):
         q=parse_qs(urlparse(location_url("USGS-12345678")).query)
         self.assertEqual(q["id"],["USGS-12345678"])
