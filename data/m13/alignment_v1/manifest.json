@@ -1,0 +1,435 @@
+{
+  "cross_scope_pairs": 5120,
+  "eligible_directed_lags": 12020,
+  "lags": [
+    1,
+    2,
+    3,
+    7
+  ],
+  "lineage": {
+    "data/m10/cohort_expanded_v1/manifest.json": {
+      "expected_sha256": null,
+      "match": "snapshot_recorded",
+      "sha256": "f9f0b299c47794c3febbc6ae7f335220a923b32da5548f3e33941652119d8f05"
+    },
+    "data/m10/cohort_expanded_v1/station_cohort.csv": {
+      "expected_sha256": null,
+      "match": "snapshot_recorded",
+      "sha256": "a5d5f1065b84f4b35a3726bdbeb17040b994d97baf5128248a3291f51ba7a90a"
+    },
+    "data/m10/daily_01_recovered/panel_01_USGS_255432081303900.csv": {
+      "expected_sha256": "61ca9868ffacf24eec008c289f334e1c5cb1cbe198802723a1e6f4c23993f234",
+      "match": "recorded_exact",
+      "sha256": "61ca9868ffacf24eec008c289f334e1c5cb1cbe198802723a1e6f4c23993f234"
+    },
+    "data/m10/daily_01_recovered/panel_readiness.csv": {
+      "expected_sha256": "44552f6a046dac2e892c69879e53af373d5d0c5967872e4f7bcdac18e905905b",
+      "match": "recorded_exact",
+      "sha256": "44552f6a046dac2e892c69879e53af373d5d0c5967872e4f7bcdac18e905905b"
+    },
+    "data/m10/daily_02/panel_01_USGS_255327081275900.csv": {
+      "expected_sha256": "b3a236119080563cae10062da8de32387d3c0402adf51a6fdcd9b252ff6ce1e8",
+      "match": "recorded_exact",
+      "sha256": "b3a236119080563cae10062da8de32387d3c0402adf51a6fdcd9b252ff6ce1e8"
+    },
+    "data/m10/daily_02/panel_readiness.csv": {
+      "expected_sha256": "6b8fc13c86cb8ec9305a78b3c427ece709d65e75b3285eb271965aae2ea7e6e2",
+      "match": "recorded_exact",
+      "sha256": "6b8fc13c86cb8ec9305a78b3c427ece709d65e75b3285eb271965aae2ea7e6e2"
+    },
+    "data/m10/daily_03/panel_05_USGS_255726081303700.csv": {
+      "expected_sha256": "76c8f1511a3169cae2ef855231ed041d855accda70cf7cff6b0412ebc41ed427",
+      "match": "recorded_exact",
+      "sha256": "76c8f1511a3169cae2ef855231ed041d855accda70cf7cff6b0412ebc41ed427"
+    },
+    "data/m10/daily_03/panel_readiness.csv": {
+      "expected_sha256": "2835fa5ac5ba6ac4df80dae10822e30b0a6a2937864e7cc99b3fbc92df92c8cd",
+      "match": "recorded_exact",
+      "sha256": "2835fa5ac5ba6ac4df80dae10822e30b0a6a2937864e7cc99b3fbc92df92c8cd"
+    },
+    "data/m10/daily_04/panel_04_USGS_255654081350200.csv": {
+      "expected_sha256": "86d5978f800ba2b6d778c74fee42db51d022554ffbc6cebe3ee13ea755c159e2",
+      "match": "recorded_exact",
+      "sha256": "86d5978f800ba2b6d778c74fee42db51d022554ffbc6cebe3ee13ea755c159e2"
+    },
+    "data/m10/daily_04/panel_readiness.csv": {
+      "expected_sha256": "19d830e0590a9f8dbc49735bc3a3aaf600fa94e05024f4dcc00104eb2d8051ec",
+      "match": "recorded_exact",
+      "sha256": "19d830e0590a9f8dbc49735bc3a3aaf600fa94e05024f4dcc00104eb2d8051ec"
+    },
+    "data/m10/daily_05/panel_03_USGS_255138081321701.csv": {
+      "expected_sha256": "e3ca0b74ed041d5142498edbe92a54a2943cdb42d8c97fbfc7a4d1f168dfd452",
+      "match": "recorded_exact",
+      "sha256": "e3ca0b74ed041d5142498edbe92a54a2943cdb42d8c97fbfc7a4d1f168dfd452"
+    },
+    "data/m10/daily_05/panel_readiness.csv": {
+      "expected_sha256": "26362a45a53fe648cff4e98b1b5efda152f65a555ba76cd1af0574ac9055545a",
+      "match": "recorded_exact",
+      "sha256": "26362a45a53fe648cff4e98b1b5efda152f65a555ba76cd1af0574ac9055545a"
+    },
+    "data/m10/daily_06/panel_02_USGS_02290930.csv": {
+      "expected_sha256": "9c2266de06d87f5aa411d5093c973ffe4b460cb3673e573ca6fab214b7524eb1",
+      "match": "recorded_exact",
+      "sha256": "9c2266de06d87f5aa411d5093c973ffe4b460cb3673e573ca6fab214b7524eb1"
+    },
+    "data/m10/daily_06/panel_readiness.csv": {
+      "expected_sha256": "d97cf5b13ae3cad9279093dd32b9e990b87f9d3100ac33a0c0efb054104dbe64",
+      "match": "recorded_exact",
+      "sha256": "d97cf5b13ae3cad9279093dd32b9e990b87f9d3100ac33a0c0efb054104dbe64"
+    },
+    "data/m10/daily_m8_recovered/panel_02_USGS_255534081324000.csv": {
+      "expected_sha256": "284fa0802ae73b9b002cbb1051d6cc26dd9ad7a2c1204593f3ce57805d0789db",
+      "match": "recorded_exact",
+      "sha256": "284fa0802ae73b9b002cbb1051d6cc26dd9ad7a2c1204593f3ce57805d0789db"
+    },
+    "data/m10/daily_m8_recovered/panel_04_USGS_0229070854.csv": {
+      "expected_sha256": "46dce62ae6ea21ce24536c98996195fec71c286fc76c25a27124a660ae8d17a9",
+      "match": "recorded_exact",
+      "sha256": "46dce62ae6ea21ce24536c98996195fec71c286fc76c25a27124a660ae8d17a9"
+    },
+    "data/m10/daily_m8_recovered/panel_readiness.csv": {
+      "expected_sha256": "d5db35fb803ca9e68efde60c24074f8d4be3abefb0981a35c357da4dc4f41c6f",
+      "match": "recorded_exact",
+      "sha256": "d5db35fb803ca9e68efde60c24074f8d4be3abefb0981a35c357da4dc4f41c6f"
+    },
+    "data/m11/biscayne_v1/checkpoint.json": {
+      "expected_sha256": null,
+      "match": "snapshot_recorded",
+      "sha256": "960e9a80b3efeeaea3fe561407bc2765cef1c4b66eff567aae2e4d3ac00d1fcc"
+    },
+    "data/m11/biscayne_v1/stages/USGS_02286328_daily/attempt_01/m11_USGS_02286328.csv": {
+      "expected_sha256": "74821d6142cb6e64385cd611854640556efd075533199108b7b9b53172f19e5f",
+      "match": "recorded_exact",
+      "sha256": "74821d6142cb6e64385cd611854640556efd075533199108b7b9b53172f19e5f"
+    },
+    "data/m11/biscayne_v1/stages/USGS_02286328_daily/attempt_01/panel_readiness.csv": {
+      "expected_sha256": "4b0cf1abf70d811a4441e40f5a873e6523101755aa955792e48b58c03a1b98fa",
+      "match": "recorded_exact",
+      "sha256": "4b0cf1abf70d811a4441e40f5a873e6523101755aa955792e48b58c03a1b98fa"
+    },
+    "data/m11/biscayne_v1/stages/USGS_02286328_history/attempt_01/history_plan_used.csv": {
+      "expected_sha256": "e2baed073cae367cd3685a8154400586859557d00283a04cc57825d247fb5ee7",
+      "match": "recorded_exact",
+      "sha256": "e2baed073cae367cd3685a8154400586859557d00283a04cc57825d247fb5ee7"
+    },
+    "data/m11/biscayne_v1/stages/USGS_02290709_daily/attempt_01/m11_USGS_02290709.csv": {
+      "expected_sha256": "46d6430a42c694fe10e99f2d1f1b52e96936efbe0d188504dc27435dbb735405",
+      "match": "recorded_exact",
+      "sha256": "46d6430a42c694fe10e99f2d1f1b52e96936efbe0d188504dc27435dbb735405"
+    },
+    "data/m11/biscayne_v1/stages/USGS_02290709_daily/attempt_01/panel_readiness.csv": {
+      "expected_sha256": "def13b33f4eb722dd6eecc573934fca438c3351eff0c77d99433747d5d7b4e34",
+      "match": "recorded_exact",
+      "sha256": "def13b33f4eb722dd6eecc573934fca438c3351eff0c77d99433747d5d7b4e34"
+    },
+    "data/m11/biscayne_v1/stages/USGS_02290709_history/attempt_01/history_plan_used.csv": {
+      "expected_sha256": "6beb1ba53bdbc7024123c01d049ca7089ca6e1c0979cdb0f1df09e5c0a187c56",
+      "match": "recorded_exact",
+      "sha256": "6beb1ba53bdbc7024123c01d049ca7089ca6e1c0979cdb0f1df09e5c0a187c56"
+    },
+    "data/m11/biscayne_v1/stages/USGS_252653080273001_daily/attempt_01/m11_USGS_252653080273001.csv": {
+      "expected_sha256": "8d4fdf59c2106d3ee853f6d9e28b5dc8c9ab9d57deb582c9f5948947488f2f84",
+      "match": "recorded_exact",
+      "sha256": "8d4fdf59c2106d3ee853f6d9e28b5dc8c9ab9d57deb582c9f5948947488f2f84"
+    },
+    "data/m11/biscayne_v1/stages/USGS_252653080273001_daily/attempt_01/panel_readiness.csv": {
+      "expected_sha256": "22ce287c6c3158d81c881524abdeca3455c2da5d30ff9104b3a4ea47fea49bcc",
+      "match": "recorded_exact",
+      "sha256": "22ce287c6c3158d81c881524abdeca3455c2da5d30ff9104b3a4ea47fea49bcc"
+    },
+    "data/m11/biscayne_v1/stages/USGS_252653080273001_history/attempt_01/history_plan_used.csv": {
+      "expected_sha256": "0d8a083b740207aa595347b915e99dafbfed9ff5e4b12fb6c55aa094a96c92fa",
+      "match": "recorded_exact",
+      "sha256": "0d8a083b740207aa595347b915e99dafbfed9ff5e4b12fb6c55aa094a96c92fa"
+    },
+    "data/m11/biscayne_v1/stages/USGS_252654080220201_daily/attempt_01/m11_USGS_252654080220201.csv": {
+      "expected_sha256": "2204d3bb9efac7ff4e4659804a066af82e2df0e3fc4358e88fb072957b671483",
+      "match": "recorded_exact",
+      "sha256": "2204d3bb9efac7ff4e4659804a066af82e2df0e3fc4358e88fb072957b671483"
+    },
+    "data/m11/biscayne_v1/stages/USGS_252654080220201_daily/attempt_01/panel_readiness.csv": {
+      "expected_sha256": "1df1619cb10111271ef4ed631324e41e60d03d62abfacb62b52b0a65b963d957",
+      "match": "recorded_exact",
+      "sha256": "1df1619cb10111271ef4ed631324e41e60d03d62abfacb62b52b0a65b963d957"
+    },
+    "data/m11/biscayne_v1/stages/USGS_252654080220201_history/attempt_01/history_plan_used.csv": {
+      "expected_sha256": "a30150ee46e51cec4bb48d2ed617ecf7ec8190e27568c256b80ba9c5dd682514",
+      "match": "recorded_exact",
+      "sha256": "a30150ee46e51cec4bb48d2ed617ecf7ec8190e27568c256b80ba9c5dd682514"
+    },
+    "data/m11/biscayne_v1/stages/USGS_253256080205103_daily/attempt_01/m11_USGS_253256080205103.csv": {
+      "expected_sha256": "f21df5ba2175f0d163c5f09df0645f9a64e3c069456454f1d295442a4a091e54",
+      "match": "recorded_exact",
+      "sha256": "f21df5ba2175f0d163c5f09df0645f9a64e3c069456454f1d295442a4a091e54"
+    },
+    "data/m11/biscayne_v1/stages/USGS_253256080205103_daily/attempt_01/panel_readiness.csv": {
+      "expected_sha256": "15ce0c40b2b9794842f0467282aced9d8cdfaaeec15bd47e4d03b48b9cb88ae4",
+      "match": "recorded_exact",
+      "sha256": "15ce0c40b2b9794842f0467282aced9d8cdfaaeec15bd47e4d03b48b9cb88ae4"
+    },
+    "data/m11/biscayne_v1/stages/USGS_253256080205103_history/attempt_01/history_plan_used.csv": {
+      "expected_sha256": "2788b944b6f0261729f462ee4eb3422519bc4e62cc935af023964f86d9cc1891",
+      "match": "recorded_exact",
+      "sha256": "2788b944b6f0261729f462ee4eb3422519bc4e62cc935af023964f86d9cc1891"
+    },
+    "data/m11/biscayne_v1/stages/USGS_253335080213501_daily/attempt_01/m11_USGS_253335080213501.csv": {
+      "expected_sha256": "9a1ce69a1659312db71bbed262102b92d4807796d21f4da56a5707cf1052fae4",
+      "match": "recorded_exact",
+      "sha256": "9a1ce69a1659312db71bbed262102b92d4807796d21f4da56a5707cf1052fae4"
+    },
+    "data/m11/biscayne_v1/stages/USGS_253335080213501_daily/attempt_01/panel_readiness.csv": {
+      "expected_sha256": "a3751639f623ed1267fd3a95b8ba69e35a653aaa65760d049775509fc43183da",
+      "match": "recorded_exact",
+      "sha256": "a3751639f623ed1267fd3a95b8ba69e35a653aaa65760d049775509fc43183da"
+    },
+    "data/m11/biscayne_v1/stages/USGS_253335080213501_history/attempt_01/history_plan_used.csv": {
+      "expected_sha256": "1e4d6ca50929bb491bff46f5490dc640c644d4ce34fe38181bdf41594ebdeff0",
+      "match": "recorded_exact",
+      "sha256": "1e4d6ca50929bb491bff46f5490dc640c644d4ce34fe38181bdf41594ebdeff0"
+    },
+    "data/m11/biscayne_v1/stages/USGS_254157080213800_daily/attempt_01/m11_USGS_254157080213800.csv": {
+      "expected_sha256": "f5f69770e8c11fc4f73a8388a8f7d1e5724a692a128061cd43972346c42f0ff4",
+      "match": "recorded_exact",
+      "sha256": "f5f69770e8c11fc4f73a8388a8f7d1e5724a692a128061cd43972346c42f0ff4"
+    },
+    "data/m11/biscayne_v1/stages/USGS_254157080213800_daily/attempt_01/panel_readiness.csv": {
+      "expected_sha256": "466b08958a54f3b0474ee59ce9e12e5c8085b98ff57ce6ebf2c96f34030272d6",
+      "match": "recorded_exact",
+      "sha256": "466b08958a54f3b0474ee59ce9e12e5c8085b98ff57ce6ebf2c96f34030272d6"
+    },
+    "data/m11/biscayne_v1/stages/USGS_254157080213800_history/attempt_04/history_plan_used.csv": {
+      "expected_sha256": "99a58ae28b58ff79f7887644041ba175a939e5a9cf3a316f23f55262d691d5c9",
+      "match": "recorded_exact",
+      "sha256": "99a58ae28b58ff79f7887644041ba175a939e5a9cf3a316f23f55262d691d5c9"
+    },
+    "data/m11/biscayne_v1/stages/USGS_254838080155301_daily/attempt_01/m11_USGS_254838080155301.csv": {
+      "expected_sha256": "f5d73b7a158569d7912a805d5cc1f69f3ca89a367b9a5bd943cc10a3aaf86d8a",
+      "match": "recorded_exact",
+      "sha256": "f5d73b7a158569d7912a805d5cc1f69f3ca89a367b9a5bd943cc10a3aaf86d8a"
+    },
+    "data/m11/biscayne_v1/stages/USGS_254838080155301_daily/attempt_01/panel_readiness.csv": {
+      "expected_sha256": "c318a4820d0466fe43d9e6b961dedf7d96aa2fb05f05f2b062e683efaf344d4d",
+      "match": "recorded_exact",
+      "sha256": "c318a4820d0466fe43d9e6b961dedf7d96aa2fb05f05f2b062e683efaf344d4d"
+    },
+    "data/m11/biscayne_v1/stages/USGS_254838080155301_history/attempt_01/history_plan_used.csv": {
+      "expected_sha256": "b573483a2530200633f44311392a5cf12e411b3df65988588dfc1cc04b56b2b6",
+      "match": "recorded_exact",
+      "sha256": "b573483a2530200633f44311392a5cf12e411b3df65988588dfc1cc04b56b2b6"
+    },
+    "data/m11/biscayne_v1/stages/USGS_254929080170101_daily/attempt_01/m11_USGS_254929080170101.csv": {
+      "expected_sha256": "38b941e59a2aa5b267ff458cba59f5979f39835508f82d2904105a315aa8275c",
+      "match": "recorded_exact",
+      "sha256": "38b941e59a2aa5b267ff458cba59f5979f39835508f82d2904105a315aa8275c"
+    },
+    "data/m11/biscayne_v1/stages/USGS_254929080170101_daily/attempt_01/panel_readiness.csv": {
+      "expected_sha256": "edf4140d62b93f733fbc294c181692a78f49d02aa94101125e2c8276a28e40ba",
+      "match": "recorded_exact",
+      "sha256": "edf4140d62b93f733fbc294c181692a78f49d02aa94101125e2c8276a28e40ba"
+    },
+    "data/m11/biscayne_v1/stages/USGS_254929080170101_history/attempt_01/history_plan_used.csv": {
+      "expected_sha256": "b216e9c30e6402b664cca366c03f2f94213aa16dbfd1e51283455fb40e976c4b",
+      "match": "recorded_exact",
+      "sha256": "b216e9c30e6402b664cca366c03f2f94213aa16dbfd1e51283455fb40e976c4b"
+    },
+    "data/m11/biscayne_v1/stages/USGS_255242080110901_daily/attempt_01/m11_USGS_255242080110901.csv": {
+      "expected_sha256": "6e542e3ad66ffbf279647fec715f56c18827dd82a47b0cb5a6a67fa32ea827d4",
+      "match": "recorded_exact",
+      "sha256": "6e542e3ad66ffbf279647fec715f56c18827dd82a47b0cb5a6a67fa32ea827d4"
+    },
+    "data/m11/biscayne_v1/stages/USGS_255242080110901_daily/attempt_01/panel_readiness.csv": {
+      "expected_sha256": "3e7a63a6f38b2217543586d389f13e208ae5fec49145cf61c6895c0a42a253c5",
+      "match": "recorded_exact",
+      "sha256": "3e7a63a6f38b2217543586d389f13e208ae5fec49145cf61c6895c0a42a253c5"
+    },
+    "data/m11/biscayne_v1/stages/USGS_255242080110901_history/attempt_01/history_plan_used.csv": {
+      "expected_sha256": "cedcc7bee9e97aa674f5facee779f94b7a8658bddb2e43e71e03c7692a7d215e",
+      "match": "recorded_exact",
+      "sha256": "cedcc7bee9e97aa674f5facee779f94b7a8658bddb2e43e71e03c7692a7d215e"
+    },
+    "data/m11/biscayne_v1/stages/USGS_255358080114102_daily/attempt_01/m11_USGS_255358080114102.csv": {
+      "expected_sha256": "ece556955445ef05586bbbbc605b69fe06b2955a7260db45089a2738d87c1099",
+      "match": "recorded_exact",
+      "sha256": "ece556955445ef05586bbbbc605b69fe06b2955a7260db45089a2738d87c1099"
+    },
+    "data/m11/biscayne_v1/stages/USGS_255358080114102_daily/attempt_01/panel_readiness.csv": {
+      "expected_sha256": "36ed97083ecfa90025069b2530024655a160c21af82abdff2437456608aff3d4",
+      "match": "recorded_exact",
+      "sha256": "36ed97083ecfa90025069b2530024655a160c21af82abdff2437456608aff3d4"
+    },
+    "data/m11/biscayne_v1/stages/USGS_255358080114102_history/attempt_01/history_plan_used.csv": {
+      "expected_sha256": "e10a9b9d84fd75a8656f532559def6751859eef9963222d024c97472b5187a46",
+      "match": "recorded_exact",
+      "sha256": "e10a9b9d84fd75a8656f532559def6751859eef9963222d024c97472b5187a46"
+    },
+    "data/m11/biscayne_v1/stages/plan/attempt_01/shortlist.csv": {
+      "expected_sha256": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654",
+      "match": "recorded_exact",
+      "sha256": "eb1d15a7c922ab8c3bf8077712d63884b105bf0c4400cfa8d2cd6311cb710654"
+    },
+    "data/m12/marine_v1/checkpoint.json": {
+      "expected_sha256": null,
+      "match": "snapshot_recorded",
+      "sha256": "521ab539ca6a5b1cc893b983d4c6ad31d7c0177fd68973ef453a46ff8a100587"
+    },
+    "data/m12/marine_v1/stages/coops_8723214/attempt_01/daily.csv": {
+      "expected_sha256": "97acb26c17c6860dd95d9ef92e8797df0b6f786a3cf9b1f36fe8ccbcf4874645",
+      "match": "recorded_exact",
+      "sha256": "97acb26c17c6860dd95d9ef92e8797df0b6f786a3cf9b1f36fe8ccbcf4874645"
+    },
+    "data/m12/marine_v1/stages/coops_8723214/attempt_01/manifest.json": {
+      "expected_sha256": "35abda942192507bbd8c73621b8cddc0c69fd2f5c9083a31e98943868c05169d",
+      "match": "recorded_exact",
+      "sha256": "35abda942192507bbd8c73621b8cddc0c69fd2f5c9083a31e98943868c05169d"
+    },
+    "data/m12/marine_v1/stages/coops_8723970/attempt_01/daily.csv": {
+      "expected_sha256": "b537cb12b509b5efaf35e92c980cfa9e1f781951dd407f6f84ceab921601067d",
+      "match": "recorded_exact",
+      "sha256": "b537cb12b509b5efaf35e92c980cfa9e1f781951dd407f6f84ceab921601067d"
+    },
+    "data/m12/marine_v1/stages/coops_8723970/attempt_01/manifest.json": {
+      "expected_sha256": "72b1cacd63e020555dfc2cd481ed58c2025935d557dcf1fb844851a5c6e15abf",
+      "match": "recorded_exact",
+      "sha256": "72b1cacd63e020555dfc2cd481ed58c2025935d557dcf1fb844851a5c6e15abf"
+    },
+    "data/m12/marine_v1/stages/coops_8724580/attempt_01/daily.csv": {
+      "expected_sha256": "6b6173aabd1abbbaf51b29845e52665a40f5b2acae9a7b122310ad547ba940e3",
+      "match": "recorded_exact",
+      "sha256": "6b6173aabd1abbbaf51b29845e52665a40f5b2acae9a7b122310ad547ba940e3"
+    },
+    "data/m12/marine_v1/stages/coops_8724580/attempt_01/manifest.json": {
+      "expected_sha256": "345d35988c230c87dcbb3afa708a571ab3d6a92e64d16949c7f4359309c13bd0",
+      "match": "recorded_exact",
+      "sha256": "345d35988c230c87dcbb3afa708a571ab3d6a92e64d16949c7f4359309c13bd0"
+    },
+    "data/m12/marine_v1/stages/ndbc_42095/attempt_01/daily.csv": {
+      "expected_sha256": "afdf6def9e031eb93513fba9bfd4a0d4beadca76df1fa380ed6d9c3486f31b7e",
+      "match": "recorded_exact",
+      "sha256": "afdf6def9e031eb93513fba9bfd4a0d4beadca76df1fa380ed6d9c3486f31b7e"
+    },
+    "data/m12/marine_v1/stages/ndbc_42095/attempt_01/manifest.json": {
+      "expected_sha256": "353329d9b28548bb21c8fb28202ae1bad70bf44df389a0e1c2c5339c930736e4",
+      "match": "recorded_exact",
+      "sha256": "353329d9b28548bb21c8fb28202ae1bad70bf44df389a0e1c2c5339c930736e4"
+    },
+    "data/m12/recovery_v1/checkpoint.json": {
+      "expected_sha256": null,
+      "match": "snapshot_recorded",
+      "sha256": "6a0965ad8a527431e65dc902d0d26c5bc3f22cc6411029d01dc57359c20d2945"
+    },
+    "data/m12/recovery_v1/stages/bay_BKYF1/attempt_01/daily.csv": {
+      "expected_sha256": "6bf8a4d006932ec3d726475002c1645f238d030b93d50f607fd4d501fa56c068",
+      "match": "recorded_exact",
+      "sha256": "6bf8a4d006932ec3d726475002c1645f238d030b93d50f607fd4d501fa56c068"
+    },
+    "data/m12/recovery_v1/stages/bay_BKYF1/attempt_01/manifest.json": {
+      "expected_sha256": "e7119d62d133ee56bbd1943df5602b3f5739404b8988ae7c4b8c50a3d2f92c9b",
+      "match": "recorded_exact",
+      "sha256": "e7119d62d133ee56bbd1943df5602b3f5739404b8988ae7c4b8c50a3d2f92c9b"
+    },
+    "data/m12/recovery_v1/stages/bay_BNKF1/attempt_01/daily.csv": {
+      "expected_sha256": "b05b9682e5b10bbd2e096293dee5f8cded8f72068349842e86d56acc401a8a97",
+      "match": "recorded_exact",
+      "sha256": "b05b9682e5b10bbd2e096293dee5f8cded8f72068349842e86d56acc401a8a97"
+    },
+    "data/m12/recovery_v1/stages/bay_BNKF1/attempt_01/manifest.json": {
+      "expected_sha256": "5948df89749116b6e3edd385bdc233cc29b59c885dfef6b6e2a6dfb2d5f3949f",
+      "match": "recorded_exact",
+      "sha256": "5948df89749116b6e3edd385bdc233cc29b59c885dfef6b6e2a6dfb2d5f3949f"
+    },
+    "data/m12/recovery_v1/stages/bay_DKKF1/attempt_01/daily.csv": {
+      "expected_sha256": "17fc7cbaca18cdfa745a6241cb7ad95fcba16f8db36488393b2841b1e47c4a0c",
+      "match": "recorded_exact",
+      "sha256": "17fc7cbaca18cdfa745a6241cb7ad95fcba16f8db36488393b2841b1e47c4a0c"
+    },
+    "data/m12/recovery_v1/stages/bay_DKKF1/attempt_01/manifest.json": {
+      "expected_sha256": "7ee980998a8bcc4dd834acf30ad906cfdeffc4cd705882bd27bc051a5431865e",
+      "match": "recorded_exact",
+      "sha256": "7ee980998a8bcc4dd834acf30ad906cfdeffc4cd705882bd27bc051a5431865e"
+    },
+    "data/m12/recovery_v1/stages/bay_MDKF1/attempt_01/daily.csv": {
+      "expected_sha256": "4f93f0efadc2bf46c196a9f5d84f5c8d12e1a3810feedbb4dbcbbd441163d92d",
+      "match": "recorded_exact",
+      "sha256": "4f93f0efadc2bf46c196a9f5d84f5c8d12e1a3810feedbb4dbcbbd441163d92d"
+    },
+    "data/m12/recovery_v1/stages/bay_MDKF1/attempt_01/manifest.json": {
+      "expected_sha256": "3761f1b5f832e2faa7c5d0502bcce9bb6a1804b5f358ed76cdc383b7ccf6054b",
+      "match": "recorded_exact",
+      "sha256": "3761f1b5f832e2faa7c5d0502bcce9bb6a1804b5f358ed76cdc383b7ccf6054b"
+    },
+    "data/m12/recovery_v1/stages/bay_MUKF1/attempt_01/daily.csv": {
+      "expected_sha256": "70f48acfe65d2700617d90140dcc795dd078524daad7fa3f645b0b6f12689846",
+      "match": "recorded_exact",
+      "sha256": "70f48acfe65d2700617d90140dcc795dd078524daad7fa3f645b0b6f12689846"
+    },
+    "data/m12/recovery_v1/stages/bay_MUKF1/attempt_01/manifest.json": {
+      "expected_sha256": "0580becdd0a0216e784de6d47d7d0259335a470fd1d84a0904b1e99219562fac",
+      "match": "recorded_exact",
+      "sha256": "0580becdd0a0216e784de6d47d7d0259335a470fd1d84a0904b1e99219562fac"
+    },
+    "data/m12/recovery_v1/stages/bay_PKYF1/attempt_01/daily.csv": {
+      "expected_sha256": "d709e05fe5045328688d4f628a5d59cb53baa8d21b52c5b7010ae4b5cbe21bf7",
+      "match": "recorded_exact",
+      "sha256": "d709e05fe5045328688d4f628a5d59cb53baa8d21b52c5b7010ae4b5cbe21bf7"
+    },
+    "data/m12/recovery_v1/stages/bay_PKYF1/attempt_01/manifest.json": {
+      "expected_sha256": "50f85ca9d0ef5b7b91a018b1cffb984b4b2c806c1876ac84694b94e85d05341c",
+      "match": "recorded_exact",
+      "sha256": "50f85ca9d0ef5b7b91a018b1cffb984b4b2c806c1876ac84694b94e85d05341c"
+    },
+    "data/m12/recovery_v1/stages/met_LONF1/attempt_01/daily.csv": {
+      "expected_sha256": "1be2d02afe8bf3715a3e69ed5d98e71dbd0a3e1c2c16bb780ac6b7b1ecb093c2",
+      "match": "recorded_exact",
+      "sha256": "1be2d02afe8bf3715a3e69ed5d98e71dbd0a3e1c2c16bb780ac6b7b1ecb093c2"
+    },
+    "data/m12/recovery_v1/stages/met_LONF1/attempt_01/manifest.json": {
+      "expected_sha256": "6f44731f2c0a4bb04469344686f6359995bc14354df242e07dc57f8c22f460f0",
+      "match": "recorded_exact",
+      "sha256": "6f44731f2c0a4bb04469344686f6359995bc14354df242e07dc57f8c22f460f0"
+    },
+    "data/m12/recovery_v1/stages/met_SANF1/attempt_01/daily.csv": {
+      "expected_sha256": "60e2b5b7047ce2789ef85bc2ca8092c2fe8d4542b855db221dd5627a81eb7cdb",
+      "match": "recorded_exact",
+      "sha256": "60e2b5b7047ce2789ef85bc2ca8092c2fe8d4542b855db221dd5627a81eb7cdb"
+    },
+    "data/m12/recovery_v1/stages/met_SANF1/attempt_01/manifest.json": {
+      "expected_sha256": "5a49c5b413050090f5ae2abf02eea992461e9d901ef8026c77fbec1d4e338289",
+      "match": "recorded_exact",
+      "sha256": "5a49c5b413050090f5ae2abf02eea992461e9d901ef8026c77fbec1d4e338289"
+    },
+    "data/m12/recovery_v1/stages/met_SMKF1/attempt_01/daily.csv": {
+      "expected_sha256": "bf74a163aee6920ae890bc93d993aef98ce9ec032d81be9f47f1a24031252e68",
+      "match": "recorded_exact",
+      "sha256": "bf74a163aee6920ae890bc93d993aef98ce9ec032d81be9f47f1a24031252e68"
+    },
+    "data/m12/recovery_v1/stages/met_SMKF1/attempt_01/manifest.json": {
+      "expected_sha256": "d524d27325e7cfda745b535f0654387600bd0fdd59c6c462d9684a0626ed5b01",
+      "match": "recorded_exact",
+      "sha256": "d524d27325e7cfda745b535f0654387600bd0fdd59c6c462d9684a0626ed5b01"
+    },
+    "data/m12/recovery_v1/stages/reef/attempt_02/daily.csv": {
+      "expected_sha256": "966e35e9fbd55a3602e8975a658834bbba5cdd781f874eb63ffe98dede91324c",
+      "match": "recorded_exact",
+      "sha256": "966e35e9fbd55a3602e8975a658834bbba5cdd781f874eb63ffe98dede91324c"
+    },
+    "data/m12/recovery_v1/stages/reef/attempt_02/inventory.csv": {
+      "expected_sha256": "7cdd252c715b184531649afa9299d03956ca6122437216b48e45eb92be4d0ca3",
+      "match": "recorded_exact",
+      "sha256": "7cdd252c715b184531649afa9299d03956ca6122437216b48e45eb92be4d0ca3"
+    }
+  },
+  "min_split_counts": [
+    35,
+    15,
+    15
+  ],
+  "models_trained": 0,
+  "observed_series": 104,
+  "observed_values": 28518,
+  "pairs_with_overlap": 2611,
+  "protocol": "m13_alignment_v1",
+  "raw_bytes_reverified": false,
+  "series": 107,
+  "sites": 39
+}
