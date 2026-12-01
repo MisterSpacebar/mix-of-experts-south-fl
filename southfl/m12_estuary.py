@@ -33,6 +33,10 @@ def official_location(raw,site):
     return dict(site_id=site,site_name=p.get("monitoring_location_name",site),latitude=float(coords[1]),
                 longitude=float(coords[0]),location_type=str(kind))
 
+def location_url(site):
+    return url_with_params("https://api.waterdata.usgs.gov/ogcapi/v1/collections/monitoring-locations/items",
+                           {"id":site,"limit":2,"f":"json"})
+
 def prepare(out,raw,m11,excluded,offline=False):
     out,raw,m11=map(Path,(out,raw,m11))
     cp=json_at(m11/"checkpoint.json")
@@ -52,8 +56,7 @@ def prepare(out,raw,m11,excluded,offline=False):
         site=c["site_id"]
         # The OGC collection's queryable feature identity filter is "id", not
         # "monitoring_location_id" (which is a non-filterable response property).
-        url=url_with_params("https://api.waterdata.usgs.gov/ogcapi/v1/collections/monitoring-locations/items",
-                            {"id":site,"limit":2,"f":"json"})
+        url=location_url(site)
         m=arc.read(url,lambda raw:official_location(raw,site))
         env,proof=environment(m)
         member=bool(set(REGIONS)&set(regions_for(m["latitude"],m["longitude"])))
