@@ -38,15 +38,50 @@ def render(p,cal,prob,prior,cp,b,root):
     prior_det=prior/cp["stages"]["deterministic"]["path"]
     prior_closure=prior/cp["stages"]["closure"]["path"]
     # Verify each inherited file before copying, including the actual resumed attempt.
-    from .regional_pipeline import sha
-    for path,h in cp["stages"]["visuals"]["files"].items():
-        if sha(prior_vis/path)!=h:raise ValueError("inherited visual drift "+path)
+    import hashlib
+    from html.parser import HTMLParser
+    def verified(path,h):
+        raw=path.read_bytes()
+        candidates=[raw]
+        if path.suffix in (".svg",".html"):
+            lf=raw.replace(b"\r\n",b"\n");candidates.extend([lf,lf.replace(b"\n",b"\r\n")])
+        for x in candidates:
+            if hashlib.sha256(x).hexdigest()==h:return x
+        raise ValueError("inherited visual drift "+str(path))
+    certified={path:verified(prior_vis/path,h) for path,h in cp["stages"]["visuals"]["files"].items()}
+    # Recover original captions and title rather than inventing replacements.
+    class Captions(HTMLParser):
+        def __init__(self):
+            super().__init__();self.items={};self.active=False;self.field=None
+        def handle_starttag(self,tag,attrs):
+            if tag=="figure":self.active=True;self.name=None;self.title="";self.caption=""
+            if self.active and tag in ("h2","figcaption"):self.field=tag
+            if self.active and tag=="img":self.name=Path(dict(attrs)["src"]).stem
+        def handle_data(self,data):
+            if self.active and self.field=="h2":self.title+=data
+            if self.active and self.field=="figcaption":self.caption+=data
+        def handle_endtag(self,tag):
+            if tag in ("h2","figcaption"):self.field=None
+            if tag=="figure" and self.active:
+                self.items[self.name]=(self.title,self.caption.split(" · PNG")[0]);self.active=False
+    parser=Captions();parser.feed(certified["atlas.html"].decode("utf-8"))
+    def inherited_evidence(name):
+        if name in ("dynamic_network","coefficient_heatmap"):return prior_closure/"closure_edges.csv"
+        if name=="station_locations":return prior_closure/"state_inventory.csv"
+        if name=="coverage":return prior_closure/"state_inventory.csv"
+        if name.startswith("stress_"):return prior_det/"stress_tests.csv"
+        if name=="jacobian_stability":return prior_det/"jacobian_stability.csv"
+        if name=="paired_intervals":return prior_det/"paired_intervals.csv"
+        if name=="forcing_skill":return prior_det/"forcing_metrics.csv"
+        if name.startswith("daily_paths_") or name.endswith(("_trajectories","_parity")) or name=="error_distribution":return prior_det/"predictions.csv"
+        return prior_det/"metrics.csv"
     for svg in sorted((prior_vis/"figures").glob("*.svg")):
         cat=category(svg.stem);dest=figroot/cat/svg.stem
-        for ext in (".svg",".png"):shutil.copyfile(svg.with_suffix(ext),dest.with_suffix(ext))
-        catalog.append(dict(category=cat,title=svg.stem.replace("_"," "),svg=relative(dest.with_suffix(".svg"),p),
-             png=relative(dest.with_suffix(".png"),p),source="M15.1-2 inherited",evidence=relative(prior_det/"metrics.csv",p),
-             caption="Original deterministic figure; exposed development. See original atlas for detailed caption."))
+        for ext in (".svg",".png"):dest.with_suffix(ext).write_bytes(certified["figures/"+svg.stem+ext])
+        title,caption=parser.items.get(svg.stem,(svg.stem.replace("_"," "),"Original deterministic figure; exposed development."))
+        catalog.append(dict(category=cat,title=title,svg=relative(dest.with_suffix(".svg"),p),
+             png=relative(dest.with_suffix(".png"),p),source="M15.1-2 inherited",evidence=relative(inherited_evidence(svg.stem),p),
+             caption=caption))
     def save(fig,cat,name,title,evidence,caption):
         dest=figroot/cat/name
         fig.tight_layout();fig.savefig(dest.with_suffix(".svg"),bbox_inches="tight")
@@ -116,6 +151,22 @@ def render(p,cal,prob,prior,cp,b,root):
         axes[0].legend(fontsize=7);fig.suptitle(LABEL[k])
         save(fig,"06_probability","scores_"+k.split("|")[0].rsplit("-",1)[-1],LABEL[k]+" probability scores",prob/"probability_metrics.csv",
              "CRPS lower is better; nominal 80% coverage is a reference, not proof of calibration.")
+    fig,axes=plt.subplots(1,3,figsize=(12,4),sharey=True)
+    for ax,k in zip(axes,TARGETS):
+        for m,c in zip(METHODS,COLORS):
+            rr=sorted([x for x in metrics if x["target"]==k and x["policy"]==m],key=lambda x:int(x["horizon"]))
+            if rr:ax.plot([int(x["horizon"]) for x in rr],[float(x["width_80"]) for x in rr],marker="o",color=c,label=m)
+        ax.set_xticks(HORIZONS);ax.set_xlabel("Days");ax.set_title(LABEL[k])
+    axes[0].set_ylabel("Mean 80% interval width (°C)");axes[-1].legend(fontsize=7)
+    save(fig,"06_probability","interval_width","Prediction interval width",prob/"probability_metrics.csv","Pointwise empirical intervals; narrower is not better unless coverage is adequate.")
+    fig,axes=plt.subplots(1,3,figsize=(12,4),sharex=True,sharey=True)
+    for ax,k in zip(axes,TARGETS):
+        for m,c in zip(METHODS,COLORS):
+            rr=[x for x in metrics if x["target"]==k and x["policy"]==m and x["horizon"]=="14"]
+            if rr:ax.plot([.5,.8,.95],[float(rr[0]["coverage_"+str(i)]) for i in (50,80,95)],marker="o",color=c,label=m)
+        ax.plot([.45,1],[.45,1],ls=":",color="black");ax.set_xlim(.45,1);ax.set_ylim(0,1.02);ax.set_title(LABEL[k]);ax.set_xlabel("Nominal coverage")
+    axes[0].set_ylabel("Observed coverage");axes[-1].legend(fontsize=7)
+    save(fig,"06_probability","calibration_14d","14-day coverage calibration",prob/"probability_metrics.csv","Reliability of central intervals on exposed evaluation; not independent validation.")
     fig,axes=plt.subplots(2,3,figsize=(11,6),sharex=True,sharey=True)
     for ax,h in zip(axes.flat,HORIZONS):
         for m,c in zip(METHODS,COLORS):
@@ -185,9 +236,17 @@ def render(p,cal,prob,prior,cp,b,root):
         save(fig,"08_scenarios","scenario_"+o,"Scenario sensitivity "+o,prob/"scenario_sensitivity.csv","Paired common-random-number differences versus baseline; prescribed forcing offsets are not causal interventions.")
     from .m15_dynamics import table
     table(p/"figure_catalog.csv",catalog)
+    # Optional links to the earlier full cross-system and temporal atlases.
+    earlier=[("M13 cross-system atlas",root/"data/m13/coupling_v1/atlas.html")]
+    temporal=root/"data/m14/temporal_v1"
+    if (temporal/"checkpoint.json").exists():
+        from .regional_pipeline import json_at
+        earlier.append(("M14 temporal atlas",temporal/json_at(temporal/"checkpoint.json")["stages"]["integration"]["path"]/"atlas.html"))
+    earlier=[(label,path) for label,path in earlier if path.is_file()]
     esc=html.escape
     h=['<!doctype html><html><head><meta charset="utf-8"><title>M15 visual evidence atlas</title><style>body{font:15px system-ui;max-width:1180px;margin:auto;padding:28px;color:#20344a}nav{display:flex;flex-wrap:wrap;gap:12px}a{color:#1768a5}section{margin-top:36px;border-top:1px solid #ccd5dc}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}figure{margin:0;padding:12px;border:1px solid #d7dfe5;border-radius:6px}img{width:100%;height:auto}figcaption{font-size:13px;color:#536474}</style></head><body>',
        '<h1>M15 — coastal thermal visual evidence atlas</h1><p>2026 exposed retrospective development. Historical partly in-sample residual library; no independent, causal or operational claim.</p><p><a href="figure_catalog.csv">Figure catalog</a> | <a href="'+esc(relative(prior_vis/"atlas.html",p))+'">Original deterministic atlas</a></p><nav>']
+    for label,path in earlier:h.append(f'<a href="{esc(relative(path,p))}">{esc(label)}</a>')
     for cat,title in CATEGORIES.items():h.append(f'<a href="#{cat}">{esc(title)}</a>')
     h.append("</nav>")
     for cat,title in CATEGORIES.items():

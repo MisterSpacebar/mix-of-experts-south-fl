@@ -9,7 +9,7 @@ from .m13_coupling import predict
 from .m14_temporal import source
 from .regional_pipeline import Stages,save,sha,json_at
 from .m15_dynamics import (DAY,TARGETS,HORIZONS,LOW,HIGH,table,load_inputs,initial,
-    rollout,climatology,direct_predict,forcing_value)
+    rollout,climatology,direct_predict,forcing_value,centered_blocks)
 
 PROTOCOL="m15_probability_v1"
 DRAWS=400
@@ -255,6 +255,25 @@ def probability_metrics(rows):
         out.append(result)
     return out
 
+def paired_scores(rows,field,baseline,policies):
+    by=defaultdict(dict)
+    for r in rows:
+        key=(r["target"],r["horizon"],r["policy"])
+        if r["origin"] in by[key]:raise ValueError("duplicate score origin")
+        by[key][r["origin"]]=r
+    result=[]
+    for i,((k,h,m),aa) in enumerate(sorted(by.items())):
+        if m not in policies or m==baseline:continue
+        bb=by[k,h,baseline]
+        if set(aa)!=set(bb):raise ValueError("unmatched paired scores")
+        ds=sorted(aa)
+        if len(ds)<30:continue
+        diff=[aa[o][field]-bb[o][field] for o in ds]
+        for block in (7,14,28):
+            result.append(dict(target=k,horizon=h,policy=m,reference=baseline,score=field,
+                block_at_least_horizon=block>=h,**centered_blocks([date.fromisoformat(o) for o in ds],diff,block,15300+i+block)))
+    return result
+
 def state_metrics(rows):
     groups=defaultdict(list)
     for r in rows:groups[r["target"],r["horizon"],r["policy"]].append(r)
@@ -273,6 +292,7 @@ def run(root,out,resume=False):
     if cp["config"]["protocol"]!="m15_thermal_dynamics_v1":raise ValueError("wrong deterministic protocol")
     b=a.json(*source(a,prior,cp,"closure","dynamic_bundle.json"))
     origins=a.rows(*source(a,prior,cp,"deterministic","origins.csv"))
+    deterministic=a.rows(*source(a,prior,cp,"deterministic","metrics.csv"))
     m=a.json(*source(a,prior,cp,"deterministic","manifest.json"))
     if m["frozen_bundle_sha256"]!=cp["stages"]["closure"]["files"]["dynamic_bundle.json"]:raise ValueError("bundle lineage")
     models,closure,dev,ev,replay,lineage=load_inputs(root)
@@ -299,13 +319,17 @@ def run(root,out,resume=False):
         end={int(h):[(date.fromisoformat(d),x) for d,x in rr] for h,rr in f["endpoints"].items()}
         rr,ss,paths,sc,draws=evaluate(b,ev,origins,lib,end,f["thresholds"],f["matrices"])
         mm=probability_metrics(rr);sm=state_metrics(ss)
-        for name,rows in (("probability_predictions",rr),("probability_metrics",mm),("state_predictions",ss),("state_metrics",sm),
+        expected={(x["target"],int(x["horizon"])):int(x["n"]) for x in deterministic if x["scope"]=="origin_safe" and x["policy"]=="persistence"}
+        actual={(x["target"],x["horizon"]):x["n"] for x in mm if x["policy"]=="coupled_joint"}
+        if expected!=actual:raise ValueError("deterministic/probability coverage mismatch")
+        comparisons=paired_scores(rr,"crps","coupled_joint",METHODS[1:])+paired_scores(ss,"brier","markov",("coupled_joint","local_joint","state_persistence"))
+        for name,rows in (("probability_predictions",rr),("probability_metrics",mm),("state_predictions",ss),("state_metrics",sm),("paired_score_intervals",comparisons),
                           ("fan_quantiles",paths),("scenario_sensitivity",sc),("sample_paths",draws)):
             table(q/(name+".csv"),rows)
         save(q/"manifest.json",dict(protocol=PROTOCOL,forecast_distribution_rows=len(rr),state_prediction_rows=len(ss),
             scenarios=len(SCENARIOS),simulation_draws_per_origin=DRAWS,forecast_origins=sum(x["status"]=="initialized" for x in origins),
             recursive_ensemble_paths=2*DRAWS*sum(x["status"]=="initialized" for x in origins),
-            scenario_rows=len(sc),innovation_days=f["innovation_days"],eligible_block_starts=f["eligible_block_starts"],
+            scenario_rows=len(sc),paired_score_rows=len(comparisons),innovation_days=f["innovation_days"],eligible_block_starts=f["eligible_block_starts"],
             calibration_sha256=sha(p/"probability_bundle.json"),network_requests=0,independent_validation=False,causal_or_operational_claim=False))
     q=stages.run("probability",evaluate_stage,dependencies=("calibration",))
     def visuals(z):

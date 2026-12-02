@@ -38,7 +38,10 @@ jointly across stations at each horizon, not coherent across horizons.
 No direct/climatology endpoint paths are implied. Same origin/target
 mask for all five policies. Evaluate CRPS, median MAE, bias, 50/80/95%
 coverage/width, PIT midrank and diagnostic range fractions. Descriptive
-scores, no significance or calibrated deployment claims. No new model
+scores, paired CRPS differences against the coupled ensemble and Brier
+differences against Markov using 7/14/28-day centered block multiplier
+diagnostics, with horizon/block-count flags. No significance or
+calibrated deployment claims. No new model
 selection on 2026. Retain original M15 deterministic metrics separately.
 
 ## Markov state layer
@@ -72,9 +75,17 @@ network maps use actual coordinates with directed predictive links,
 target-specific signed coefficient diagrams, residual correlation,
 CRPS and coverage curves, PIT, actual fan charts and sampled trajectories,
 state transition matrices/networks, spell durations, state forecast
-skill and paired scenario sensitivities. Eight numbered categories,
+skill, interval width/reliability and paired scenario sensitivities.
+Eight numbered categories,
 portable HTML gallery and figure_catalog.csv with SVG/PNG and evidence
 links. New figures use 200 DPI PNG and SVG; inherited PNG unchanged.
 No external basemap or transport inference. All new figures derive from
 actual data, not schematic research results. No independent ecological
 or operational claims.
+
+The rendering regression test exercises both actual renderers against
+a single real committed forecast origin (reduced draws and test-only
+PNG DPI), validates XML and catalog links, and checks that daily paths
+are emitted. Historical figure copies retain original captions and
+specific evidence links. The new atlas links the earlier M13 and M14
+atlases when present. Earlier snapshots remain unchanged.
