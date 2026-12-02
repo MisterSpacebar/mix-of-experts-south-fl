@@ -1,0 +1,23 @@
+{
+  "frozen_sha256": "879e4d1245d9d7c5c0e6c2dedd930904a4f1c904f90459c5e903a9c1a192ee47",
+  "lineage": {
+    "data/m13/alignment_v1/series_inventory.csv": {
+      "expected_sha256": null,
+      "match": "snapshot_recorded",
+      "sha256": "ae0bb3c613349e2f74bb64b09422045c93fc4b43f107d54bea11e2ca6601a65a"
+    },
+    "data/m14/sync_v1/stages/integration/attempt_01/manifest.json": {
+      "expected_sha256": "9b9ef6c3d4a73488c6d8de6de6198c6c8a7d55dc7784c83bbde986aebcfcc168",
+      "match": "recorded_exact",
+      "sha256": "9b9ef6c3d4a73488c6d8de6de6198c6c8a7d55dc7784c83bbde986aebcfcc168"
+    },
+    "data/m14/sync_v1/stages/integration/attempt_01/reserved_marine_daily.csv": {
+      "expected_sha256": "6fd8d12d1ffda24a826c81707cb70f6aadbdae1bc426251c0d08105f1b92cc90",
+      "match": "recorded_exact",
+      "sha256": "6fd8d12d1ffda24a826c81707cb70f6aadbdae1bc426251c0d08105f1b92cc90"
+    }
+  },
+  "refits": 0,
+  "reserved_values": 8083,
+  "selection_uses_reserved": false
+}
