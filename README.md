@@ -391,6 +391,10 @@ python scripts/run_m14_sync.py --execute --resume
 
 See [M14 temporal runbook](docs/M14_TEMPORAL_REGIME_EXPERTS.md). Offline rolling development and frozen marine evaluation.
 
+## M15.1–2 — coastal thermal dynamics and visual atlas
+
+See [M15 runbook](docs/M15_COASTAL_DYNAMICS.md). Offline origin-safe recursive hindcasts and deterministic diagnostics.
+
 ## Documentation
 
 - [18-dataset source catalog](catalog/datasets.json)
