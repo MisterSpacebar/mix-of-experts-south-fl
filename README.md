@@ -378,6 +378,15 @@ See [combined M13 runbook](docs/M13_COUPLED_EXPERTS.md). Reuse the committed M13
 python scripts/run_m13_coupling.py --out data/m13/coupling_v1
 ```
 
+## M14.1–2 — scientific evidence and synchronized archive extensions
+
+See [M14 runbook](docs/M14_SYNCHRONIZED_ARCHIVES.md). Offline evidence/plan, then resumable opt-in archive acquisition.
+
+```powershell
+python scripts/run_m14_sync.py
+python scripts/run_m14_sync.py --execute --resume
+```
+
 ## Documentation
 
 - [18-dataset source catalog](catalog/datasets.json)
