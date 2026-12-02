@@ -2,7 +2,7 @@ import unittest
 from datetime import date
 import numpy as np
 from southfl.m15_dynamics import (TARGETS,DAY,initial,rollout,centered_blocks,seasonal_fit,
-    forcing_value,direct_fit,direct_predict,comparisons,HORIZONS)
+    forcing_value,direct_fit,direct_predict,comparisons,HORIZONS,replay_check)
 
 def fixture():
     d=date(2025,12,31);forcing="air";keys=list(TARGETS)+[forcing]
@@ -51,3 +51,14 @@ class M15DynamicsTests(unittest.TestCase):
         def r(p,o):
             return dict(scope="origin_safe",target=TARGETS[0],horizon=1,policy=p,origin=o,actual=20.,prediction=20.)
         with self.assertRaises(ValueError):comparisons([r("persistence","2026-01-01"),r("self_recursive","2026-01-02")])
+
+    def test_replay_detects_drift(self):
+        rows=[];old=[]
+        for k in TARGETS:
+            for p,q in (("coupled_seasonal_forcing","coupled"),("coupled_persistence_forcing","coupled"),("local_recursive","matched_local"),("self_recursive","matched_self")):
+                rows.append(dict(target=k,target_date="2026-01-03",scope="origin_safe",horizon=1,policy=p,actual=20.,prediction=21.))
+            for p in ("coupled","matched_local","matched_self"):
+                old.append(dict(target=k,date="2026-01-03",policy=p,actual="20",prediction="21"))
+        self.assertEqual(len(replay_check(rows,old)),12)
+        old[0]["prediction"]="22"
+        with self.assertRaises(ValueError):replay_check(rows,old)

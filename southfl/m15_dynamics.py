@@ -47,7 +47,10 @@ def load_inputs(root):
         hit=[x for x in evidence if x["fold"]=="m13_frozen_2026" and x["target"]==k]
         if len(hit)!=1 or hit[0]["all_three_baselines_all_block_configs"]!="True":
             raise ValueError("prior priority evidence changed")
-    return models,closure,dev,evaluation,a.lineage
+    replay=[x for x in a.rows(*source(a,temporal,tc,"reserved","reserved_predictions.csv"))
+            if x["fold"]=="m13_frozen_2026" and x["target"] in TARGETS]
+    if not replay:raise ValueError("missing M14 frozen replay")
+    return models,closure,dev,evaluation,replay,a.lineage
 
 
 def closure_audit(models,dev,db,ev,eb):
@@ -180,8 +183,9 @@ def evaluate(bundle,ev):
     keys=bundle["closure"]["states"]+bundle["closure"]["forcing"]
     values={k:ev[k].values for k in keys}
     predictions=[];forcing_rows=[];origins=[]
-    for origin in sorted(values[TARGETS[0]]):
-        if not date(2026,1,2)<=origin<=date(2026,10,30):continue
+    start=date(2026,1,2);last=date(2026,10,30)
+    for i in range((last-start).days+1):
+        origin=start+DAY*i
         hist=initial(values,keys,origin)
         if hist is None:
             origins.append(dict(origin=origin.isoformat(),status="missing_initial_history",max_horizon=0));continue
@@ -215,6 +219,26 @@ def evaluate(bundle,ev):
                     for policy in ("persistence","seasonal"):
                         forcing_rows.append(dict(origin=origin.isoformat(),target_date=d.isoformat(),source=k,unit=ev[k].unit,horizon=h,policy=policy,actual=values[k][d],prediction=forcing_value(bundle["seasonal"][k],hist[k][origin],origin,d,policy)))
     return predictions,forcing_rows,origins
+
+
+def replay_check(rows,replay):
+    """Verify exact one-step equivalence on the common stricter closure mask."""
+    mapping={"coupled_seasonal_forcing":"coupled","coupled_persistence_forcing":"coupled",
+             "local_recursive":"matched_local","self_recursive":"matched_self"}
+    lookup={(r["target"],r["date"],r["policy"]):r for r in replay}
+    if len(lookup)!=len(replay):raise ValueError("duplicate M14 replay")
+    groups=defaultdict(list)
+    for r in rows:
+        if r["scope"]!="origin_safe" or r["horizon"]!=1 or r["policy"] not in mapping:continue
+        old=lookup.get((r["target"],r["target_date"],mapping[r["policy"]]))
+        if old is None:raise ValueError("M15 closure origin absent from M14 matched replay")
+        if abs(float(old["actual"])-r["actual"])>1e-9:raise ValueError("M14 target drift")
+        diff=abs(float(old["prediction"])-r["prediction"])
+        if diff>1e-9:raise ValueError("frozen one-step replay drift")
+        groups[r["target"],r["policy"]].append(diff)
+    if len(groups)!=len(TARGETS)*len(mapping):raise ValueError("incomplete frozen replay coverage")
+    return [dict(target=k,policy=p,n=len(v),max_abs_prediction_difference=max(v))
+            for (k,p),v in sorted(groups.items())]
 
 
 def stability(bundle,ev,origins):
@@ -303,17 +327,17 @@ def comparisons(rows):
             dates=[date.fromisoformat(d) for d in ds]
             prefix=dict(scope=scope,target=target,horizon=h,policy=policy,reference=ref)
             for b in BLOCKS:
-                result.append(dict(**prefix,method="centered_block_multiplier",**centered_blocks(dates,dd,b,15000+i+b)))
+                result.append(dict(**prefix,method="centered_block_multiplier",block_at_least_horizon=b>=h,**centered_blocks(dates,dd,b,15000+i+b)))
             for row in paired(dates,dd,15000+i):
                 row["block_count"]="";row["adequate_blocks"]=""
-                result.append(dict(**prefix,method="legacy_moving_block",**{k:v for k,v in row.items() if k!="interval_contains_point"}))
+                result.append(dict(**prefix,method="legacy_moving_block",block_at_least_horizon=row["block_days"]>=h,**{k:v for k,v in row.items() if k!="interval_contains_point"}))
     return result
 
 
 def run(root,out,resume=False):
     root,out=Path(root).resolve(),Path(out).resolve()
     if out.parent!=root/"data/m15":raise ValueError("use a distinct data/m15 run directory")
-    models,closure,dev,ev,lineage=load_inputs(root)
+    models,closure,dev,ev,replay,lineage=load_inputs(root)
     config=dict(protocol=PROTOCOL,lineage={k:v["sha256"] for k,v in lineage.items()},horizons=list(HORIZONS),evaluation_role="m14_exposed_retrospective_development")
     stages=Stages(out,config,resume)
     def fit_stage(p):
@@ -327,13 +351,15 @@ def run(root,out,resume=False):
         p.mkdir(parents=True)
         rr,ff,oo=evaluate(b,ev)
         if not rr:raise ValueError("no matched evaluation")
+        checks=replay_check(rr,replay)
         ss,tt=stability(b,ev,oo)
+        table(p/"one_step_replay_check.csv",checks)
         table(p/"predictions.csv",rr);table(p/"forcing_predictions.csv",ff);table(p/"origins.csv",oo)
         table(p/"metrics.csv",scores(rr,("scope","target","horizon","policy")))
         table(p/"forcing_metrics.csv",scores(ff,("source","unit","horizon","policy")))
         table(p/"paired_intervals.csv",comparisons(rr))
         table(p/"jacobian_stability.csv",ss);table(p/"stress_tests.csv",tt)
-        save(p/"manifest.json",dict(protocol=PROTOCOL,forecast_rows=len(rr),forcing_rows=len(ff),eligible_origins=sum(x["status"]=="initialized" for x in oo),stress_rows=len(tt),states=len(TARGETS),forcing_series=len(closure["forcing"]),frozen_bundle_sha256=sha(prep/"dynamic_bundle.json"),independent_validation=False,network_requests=0,monte_carlo_trajectories=0,causal_or_operational_claim=False))
+        save(p/"manifest.json",dict(protocol=PROTOCOL,forecast_rows=len(rr),forcing_rows=len(ff),eligible_origins=sum(x["status"]=="initialized" for x in oo),replay_check_rows=len(checks),stress_rows=len(tt),states=len(TARGETS),forcing_series=len(closure["forcing"]),frozen_bundle_sha256=sha(prep/"dynamic_bundle.json"),independent_validation=False,network_requests=0,monte_carlo_trajectories=0,causal_or_operational_claim=False))
     e=stages.run("deterministic",eval_stage,dependencies=("closure",))
     def visuals_stage(p):
         from .m15_visuals import render

@@ -19,6 +19,8 @@ activation. Closure audit rejects unsupported lags/modes, missing
 dependencies, incompatible represented metadata, invalid dimensions.
 Previous and current day histories are required for all states/forcings.
 No new coefficients for those models. No claims of sensor continuity.
+One-step predictions must reproduce the M14 frozen replay within 1e-9
+on the stricter common closure initialization mask; every mismatch fails.
 
 All three target updates are simultaneous. Predicted state, not future
 observed target, feeds the next step. Exogenous air temperature/water
@@ -43,6 +45,7 @@ or ecological threshold. Nonfinite recursion fails rather than hides rows.
 Compare paired MAE deltas using legacy 3/7/14-day moving blocks and a
 centered block multiplier diagnostic (7/14/28-day nonoverlapping contiguous
 calendar blocks, 400 random sign draws, fewer than eight blocks flagged).
+All interval rows flag block lengths shorter than the forecast horizon.
 All observations contribute once per multiplier draw. These are
 exploratory paired error intervals, not stochastic forecast distributions;
 overlapping multi-horizon origins and shared station forcing imply
@@ -52,11 +55,12 @@ pending the deterministic evidence.
 
 Outputs: closure stage dynamic_bundle.json, closure_edges.csv and
 state_inventory.csv; deterministic stage predictions, forcing predictions,
-origins, metrics, forcing metrics, paired intervals, Jacobian stability,
+origins, one-step replay audit, metrics, forcing metrics, paired intervals, Jacobian stability,
 stress tests and manifest; visuals stage atlas.html with paired SVG/PNG
 figures of real model results: dependency graph, coefficient heatmap,
 station coordinates, observed coverage, station-level MAE/skill curves,
-predetermined forecast trajectories, skill heatmap, observed-forcing
+predetermined forecast trajectories (including full daily paths for first
+eligible monthly origins), 7/14-day forecast agreement plots, skill heatmap, observed-forcing
 diagnostics, stability/stress, paired intervals, forcing skill and error
 distribution. Figure design uses light backgrounds, readable labels,
 consistent colors, separate legends and explicit scientific scope.

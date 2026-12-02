@@ -6,7 +6,7 @@ import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from .m15_dynamics import TARGETS,NAMES,HORIZONS,DAY,POLICIES,ORACLE,LOW,HIGH
+from .m15_dynamics import TARGETS,NAMES,HORIZONS,DAY,POLICIES,ORACLE,LOW,HIGH,initial,rollout
 
 BLUE="#1966a4";TEAL="#0e887e";GRAY="#687887";ORANGE="#bd7330"
 LABELS=dict(zip(TARGETS,NAMES))
@@ -91,6 +91,42 @@ def render(p,prep,e,bundle,ev):
             ax.plot(xx,[initial]+[float(r["actual"]) for r in x],ls="--",marker=".",color=ax.lines[-1].get_color(),label=o+" observed")
         ax.set_xticks((0,*HORIZONS));ax.set_xlabel("Days after origin");ax.set_ylabel("Water temperature (°C)");ax.set_title(name+" — selected origin trajectories");ax.legend(fontsize=7,ncol=2)
         save(fig,target.split("|")[0].rsplit("-",1)[-1]+"_trajectories",name+" forecast trajectories","First available 14-day origin per calendar quarter, not best-performing cases; only scored horizons shown.")
+    # Full daily trajectories for a predetermined monthly origin; plotting
+    # actual targets never feeds them back to the simulator.
+    keys=bundle["closure"]["states"]+bundle["closure"]["forcing"]
+    values={k:ev[k].values for k in keys}
+    months={}
+    for x in origins:
+        o=date.fromisoformat(x["origin"])
+        if x["status"]=="initialized" and int(x["max_horizon"])>=14:months.setdefault(o.month,o)
+    for o in months.values():
+        hist=initial(values,keys,o)
+        cs=rollout(bundle,hist,o,14,"coupled","seasonal")
+        cp=rollout(bundle,hist,o,14,"coupled","persistence")
+        local=rollout(bundle,hist,o,14,"local_matched","seasonal")
+        fig,axes=plt.subplots(3,1,figsize=(9,7),sharex=True)
+        for ax,k in zip(axes,TARGETS):
+            days=list(range(15))
+            ax.plot(days,[values[k].get(o+DAY*i,np.nan) for i in days],color="black",marker=".",label="observed")
+            for run,policy in ((cs,"coupled_seasonal_forcing"),(cp,"coupled_persistence_forcing"),(local,"local_recursive")):
+                ax.plot(days,[run[k][o+DAY*i] for i in days],color=COLORS[policy],label=policy.replace("_"," "))
+            ax.axhline(hist[k][o],color=GRAY,ls=":",label="persistence")
+            ax.set_ylabel("°C");ax.set_title(LABELS[k],loc="left",fontsize=10)
+        axes[0].legend(fontsize=7,ncol=2);axes[-1].set_xlabel("Days after forecast origin")
+        fig.suptitle("Daily recursive paths — "+o.isoformat())
+        save(fig,"daily_paths_"+o.isoformat(),"Daily paths: "+o.isoformat(),"First eligible monthly origin with 14-day calendar horizon. Missing observations break the black line; predicted trajectories remain continuous.")
+    for k,name in LABELS.items():
+        fig,axes=plt.subplots(1,2,figsize=(9,4))
+        for ax,h in zip(axes,(7,14)):
+            rr=[x for x in rows if x["target"]==k and x["scope"]=="origin_safe" and x["policy"]=="coupled_seasonal_forcing" and int(x["horizon"])==h]
+            if rr:
+                x=np.asarray([float(r["actual"]) for r in rr]);y=np.asarray([float(r["prediction"]) for r in rr])
+                lo=min(x.min(),y.min());hi=max(x.max(),y.max())
+                ax.scatter(x,y,s=12,alpha=.45,color=BLUE);ax.plot([lo,hi],[lo,hi],ls="--",color=GRAY)
+                ax.set_aspect("equal",adjustable="box")
+            ax.set_xlabel("Observed °C");ax.set_ylabel("Predicted °C");ax.set_title(str(h)+"-day horizon")
+        fig.suptitle(name+" — forecast agreement")
+        save(fig,k.split("|")[0].rsplit("-",1)[-1]+"_parity",name+" forecast agreement","Origin-safe coupled seasonal forcing, identical temperature units; diagonal denotes perfect prediction.")
     fig,ax=plt.subplots(figsize=(10,5))
     policies=("local_recursive","coupled_persistence_forcing","coupled_seasonal_forcing","direct_ridge")
     matrix=np.full((len(TARGETS)*len(policies),len(HORIZONS)),np.nan)
@@ -152,8 +188,16 @@ def render(p,prep,e,bundle,ev):
     ax.axhline(0,color=GRAY,lw=.7);ax.set_xlabel("Horizon (days)");ax.set_ylabel("Error (°C)");ax.set_title("Descriptive pooled coastal temperature errors")
     save(fig,"error_distribution","Forecast error distributions","All three temperature stations share units; pooled errors are descriptive and dependent.")
     esc=html.escape
+    # Relative links remain portable even when a checkpoint needs attempt_02.
+    import os
+    evidence_links=[("Closure edges",prep/"closure_edges.csv"),("State inventory",prep/"state_inventory.csv"),
+                    ("Metrics",e/"metrics.csv"),("Predictions",e/"predictions.csv"),
+                    ("Forcing metrics",e/"forcing_metrics.csv"),("Paired intervals",e/"paired_intervals.csv"),
+                    ("One-step replay",e/"one_step_replay_check.csv"),("Stability",e/"jacobian_stability.csv"),
+                    ("Stress tests",e/"stress_tests.csv")]
     h=['<!doctype html><html><head><meta charset="utf-8"><title>M15 visual atlas</title><style>body{font:16px system-ui;color:#17314c;max-width:1120px;margin:auto;padding:25px}img{max-width:100%}figure{margin:28px 0;border-top:1px solid #ddd;padding-top:16px}figcaption{color:#485766}a{color:#1966a4}</style></head><body>',
        '<h1>M15: coastal thermal dynamics</h1><p>All results are retrospective development on M14-exposed 2026 observations. No independent validation, causal transport, probabilistic trajectories or operational forecast claims.</p>',
        '<p>Each figure is available as vector SVG and high-resolution PNG. Observed-forcing results are conditional diagnostics, not origin-safe forecasts.</p>']
+    h.append("<p>"+" | ".join(f'<a href="{esc(os.path.relpath(path,p).replace(chr(92),"/"))}">{esc(label)}</a>' for label,path in evidence_links)+"</p>")
     for name,title,caption in figures:h.append(f'<figure><h2>{esc(title)}</h2><img src="figures/{name}.svg" alt="{esc(title)}"><figcaption>{esc(caption)} · <a href="figures/{name}.png">PNG</a> · <a href="figures/{name}.svg">SVG</a></figcaption></figure>')
     h.append("</body></html>");(p/"atlas.html").write_text("\n".join(h),encoding="utf-8")
