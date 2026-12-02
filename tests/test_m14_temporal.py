@@ -54,6 +54,13 @@ class M14TemporalTests(unittest.TestCase):
         self.assertEqual(len(read_series([r],{},True)[0]),1);r["role"]="development"
         with self.assertRaises(ValueError):read_series([r],{},True)
         with self.assertRaises(ValueError):read_series([r],{},False)
+    def test_local_enhancement_matched_ablation(self):
+        s,b,x,y,z,bb=fixture();a=train_bundle(s,b,y,bb);rows,_=evaluate(a,s,b,"marine","rolling_1")
+        self.assertEqual(a["models"]["local_basic_matched"]["train_pairs"],a["models"]["local_enhanced"]["train_pairs"])
+        ds=lambda k:{r["date"] for r in rows if r["scope"]=="local_matched" and r["policy"]==k}
+        self.assertTrue(ds("local_enhanced"))
+        self.assertEqual(ds("local_enhanced"),ds("local_basic_matched"))
+        self.assertEqual(ds("local_enhanced"),ds("persistence"))
     def test_matched_comparison_guard(self):
         s,b,x,y,z,bb=fixture();a=train_bundle(s,b,y,bb);rows,st=evaluate(a,s,b,"marine","rolling_1")
         self.assertTrue(metrics(rows));self.assertTrue(compare(rows))

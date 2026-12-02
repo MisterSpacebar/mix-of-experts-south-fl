@@ -203,6 +203,10 @@ def train_bundle(ss,bs,target,bb):
     self_fs,simple,local,selected=select(ss,bs,target,days,b);models=info["models"]
     for k,fs,bounded in (("self_ar",self_fs,False),("local_basic",simple,True),("local_enhanced",local,True)):
         models[k]=fit(design(ss,bs,target,fs,days,b),fs,bounded)
+    # Compare the richer local feature representation with basic local
+    # levels on the exact same calibration and evaluation dates.
+    local_rows=design(ss,bs,target,local,days,b)
+    models["local_basic_matched"]=fit(project(local_rows,local,simple),simple)
     info["selected"]=selected;ext=[tuple(x["feature"]) for x in selected]
     if ext:
         all_fs=local+ext;rr=design(ss,bs,target,all_fs,days,b)
@@ -237,6 +241,11 @@ def evaluate(bundle,ss,bs,co,fold,start_override=None):
                 for dyn in (False,True):
                     p,w=gate_predict(gate,pp,aa,g,dyn)
                     rows.append(row(co,fold,target,t,"full",scope+("_regime" if dyn else "_static"),p,g,w,av))
+            if aa["local_enhanced"]:
+                basic=pred(bundle["models"]["local_basic_matched"],ss,bs,target,t,start)
+                if basic is None:raise ValueError("local matched feature absent")
+                for policy,p in (("persistence",pp["persistence"]),("local_basic_matched",basic),("local_enhanced",pp["local_enhanced"])):
+                    rows.append(row(co,fold,target,t,"local_matched",policy,p,g,0.,av))
             if av:
                 matched+=1;rows.append(row(co,fold,target,t,"matched","persistence",pp["persistence"],g,0.,True))
                 for k in ("matched_self","matched_local","external_only","coupled","coupled_linear","geography","subsystem"):
@@ -275,7 +284,7 @@ def metrics(rows):
         out.append(dict(cohort=co,fold=fold,target=target,scope=scope,policy=policy,stratum=strat,n=len(rr),mae=mae,rmse=float(np.sqrt(np.mean(err**2))),skill_vs_persistence=1-mae/float(base) if base>EPS else "",fallback_days=sum(float(r["fallback_weight"])>EPS for r in rr),mean_fallback_weight=float(np.mean([float(r["fallback_weight"]) for r in rr])),eligible=len(rr)>=(30 if fold in ("reserved_2026","m13_frozen_2026") else 15)))
     return out
 
-COMPS=(("full","full_static","local_static"),("full","full_regime","local_regime"),("full","full_regime","full_static"),("full","local_regime","local_static"),("full","full_regime","persistence"),("full","full_static","persistence"),("matched","coupled","matched_local"),("matched","coupled","matched_self"),("matched","coupled","persistence"),("matched","coupled","coupled_linear"),("matched","coupled","external_only"))
+COMPS=(("local_matched","local_enhanced","local_basic_matched"),("local_matched","local_enhanced","persistence"),("full","local_static","persistence"),("full","local_regime","persistence"),("full","full_static","local_static"),("full","full_regime","local_regime"),("full","full_regime","full_static"),("full","local_regime","local_static"),("full","full_regime","persistence"),("full","full_static","persistence"),("matched","coupled","matched_local"),("matched","coupled","matched_self"),("matched","coupled","persistence"),("matched","coupled","coupled_linear"),("matched","coupled","external_only"))
 def compare(rows):
     by=defaultdict(dict)
     for x in rows:
@@ -370,13 +379,34 @@ def integrate(p,prepared,evaluated,a,sync,cp):
                 for name,w in ww.items():weights.append(dict(cohort=co,fold=fold,target=b["target"],gate=scope,regime=label,policy=name,weight=w,threshold=b["regime_threshold"],calibration_n=sum(g["counts"].values()) if label=="global" else g["counts"][label]))
     table(p/"expert_registry.csv",registry);table(p/"feature_weights.csv",features);table(p/"mixture_weights.csv",weights)
     prior=a.rows(*source(a,sync,cp,"evidence","evidence_registry.csv"));table(p/"prior_evidence_registry.csv",prior)
+    # Separate test-level policy differences from robust interval support.
+    # Do not average native errors across concepts or different date masks.
+    lookup={(m["cohort"],m["fold"],m["target"],m["scope"],m["policy"],m["stratum"]):m for m in mm}
+    differences=[]
+    for s in status:
+        co,fold,key=s["cohort"],s["fold"],s["target"]
+        for scope,policy,ref in COMPS:
+            for strat in ("all","high_change","low_change","unknown","wet_calendar","dry_calendar"):
+                x=lookup.get((co,fold,key,scope,policy,strat));y=lookup.get((co,fold,key,scope,ref,strat))
+                if not x or not y:continue
+                if x["n"]!=y["n"]:raise ValueError("stratum count mismatch")
+                differences.append(dict(cohort=co,fold=fold,target=key,scope=scope,policy=policy,reference=ref,stratum=strat,
+                    n=x["n"],mae_delta=x["mae"]-y["mae"],
+                    skill_delta=x["skill_vs_persistence"]-y["skill_vs_persistence"] if x["skill_vs_persistence"]!="" and y["skill_vs_persistence"]!="" else "",
+                    eligible=x["eligible"] and y["eligible"]))
+    table(p/"skill_differences.csv",differences)
     evidence=[]
     for s in status:
         co,fold,key=s["cohort"],s["fold"],s["target"]
         if fold not in ("reserved_2026","m13_frozen_2026"):continue
         frozen=fold=="m13_frozen_2026"
-        ok=classify(ci,co,fold,key,"coupled",("persistence","matched_local","matched_self"),"matched") if frozen else classify(ci,co,fold,key,"full_regime",("persistence","local_regime","full_static"),"full")
-        evidence.append(dict(cohort=co,fold=fold,target=key,n=s["matched_test_pairs"] if frozen else s["test_pairs"],evidence_class="reserved_temporal_predictive_support_conditional" if ok else "reserved_evaluated_not_robust_or_insufficient",all_three_baselines_all_block_configs=ok,historical_sensor_continuity_verified=False,independent_station_replication=False,causal_or_operational_claim=False))
+        model,scope,refs=("coupled","matched",("persistence","matched_local","matched_self")) if frozen else ("full_regime","full",("persistence","local_regime","full_static"))
+        flags=[classify(ci,co,fold,key,model,(ref,),scope) for ref in refs]
+        ok=all(flags)
+        external_static=classify(ci,co,fold,key,"full_static",("local_static",),"full") if not frozen else None
+        evidence.append(dict(cohort=co,fold=fold,target=key,n=s["matched_test_pairs"] if frozen else s["test_pairs"],evidence_class="reserved_temporal_predictive_support_conditional" if ok else "reserved_evaluated_not_robust_or_insufficient",
+             candidate_policy=model,baseline_1=refs[0],baseline_1_all_blocks=flags[0],baseline_2=refs[1],baseline_2_all_blocks=flags[1],baseline_3=refs[2],baseline_3_all_blocks=flags[2],
+             static_external_increment_all_blocks=external_static,all_three_baselines_all_block_configs=ok,historical_sensor_continuity_verified=False,independent_station_replication=False,causal_or_operational_claim=False))
     table(p/"reserved_evidence.csv",evidence)
     render(p,rows,mm,status,evidence,weights)
     summary=dict(protocol=PROTOCOL,rolling_target_folds=sum(s["fold"].startswith("rolling") for s in status),frozen_m13_targets=len(PRIORITIES),reserved_redesigned_targets=sum(s["fold"]=="reserved_2026" for s in status),prediction_rows=len(rows),metric_rows=len(mm),paired_interval_rows=len(ci),model_artifacts=len(registry),prior_evidence_entries=len(prior),reserved_conditional_support=sum(x["all_three_baselines_all_block_configs"] for x in evidence),frozen_bundle_sha256=h,network_requests=0,holdout_refits=0,historical_sensor_continuity_verified=False,causal_or_operational_claim=False)

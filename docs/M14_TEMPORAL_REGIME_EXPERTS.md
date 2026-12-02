@@ -45,11 +45,15 @@ Both use .25 convex grid on separate gate dates. Regimes use training
 >=15 calibration days, fixed 50% shrink to global, unknown -> global.
 This is a volatility proxy, not identified physical storm/thermal regime.
 Equal-complexity local-only vs full gates and static vs regime tests.
+A separate matched local-only ablation fits local-basic and enhanced
+on the same complete calibration dates, evaluating on identical dates,
+so feature engineering can be distinguished from external coupling.
 No neural gate or test-informed feature selection.
 
 Export frozen bundle, development and reserved predictions/status,
 metrics, paired 3/7/14-day calendar-block bootstrap (200 draws), feature
-and mixture weights, policy evidence and HTML/SVG/PNG atlas. Native-unit
+and mixture weights, per-stratum paired skill differences, individual
+baseline support flags and HTML/SVG/PNG atlas. Native-unit
 MAE/RMSE and normalized persistence skill; wet/dry and volatility strata
 descriptive. Reserve support requires all three block intervals favoring
 all three comparators: frozen M13 vs persistence/local/self; M14 full
