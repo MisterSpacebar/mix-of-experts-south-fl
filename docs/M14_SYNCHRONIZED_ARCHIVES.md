@@ -67,6 +67,12 @@ are left blank, not inferred); newer daily values retain accepted sample
 counts or one accepted source daily summary. Independent concept-day
 coverage in new sources is intentional; joint panels are built later.
 All keys are unique station/concept/date. Native units and datum preserved.
+Coverage explicitly retains zero-observation requested series/year entries
+and missing requested day counts; reused M13 rows have no invented request
+denominator. A completed task's raw cache must still exist and match its
+recorded digest on resume; missing certified bytes fail instead of silently
+fetching a revised archive. Custom raw root must be a new m14_* directory
+directly under data/raw.
 
 2023/24/25 development observations include M13-exposed dates. Newly
 retrieved Jan–Oct 2026 marine/meteorology and weather proxies are exported

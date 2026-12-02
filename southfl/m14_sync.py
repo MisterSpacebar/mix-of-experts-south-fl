@@ -163,7 +163,7 @@ class RawCache:
     def __init__(self,root,old_raw,offline=False,fetch=None):
         self.root=Path(root);self.old_raw=Path(old_raw);self.offline=offline;self.fetch=fetch
         self.requests=0
-    def read(self,url,expected=None):
+    def read(self,url,expected=None,allow_fetch=True):
         key=hashlib.sha256(url.encode()).hexdigest()
         for base in (self.root,self.old_raw):
             p=base/key
@@ -172,7 +172,7 @@ class RawCache:
                 if m["url"]!=url or m["sha256"]!=sha(p/"response.bin") or (expected and m["sha256"]!=expected):
                     raise ValueError("cache identity/hash mismatch")
                 return (p/"response.bin").read_bytes(),m
-        if self.offline:raise AcquisitionError("offline cache miss: "+key)
+        if self.offline or not allow_fetch:raise AcquisitionError("certified cache miss: "+key)
         self.requests+=1
         if self.fetch is None:
             time.sleep(.25)
@@ -294,12 +294,29 @@ def consolidate(p,root,series,stages,paths,priorities):
     emit(p/"task_status.csv",status,"task_id kind year status observed_values url raw_sha256".split())
     buckets=defaultdict(set)
     for r in rows:buckets[r["site_id"],r["concept"],r["date"][:4],r["role"],r["time_basis"]].add(date.fromisoformat(r["date"]))
+    expected=defaultdict(set)
+    for t,_ in paths:
+        kind,sid,year=t["kind"],t["sid"],t["year"]
+        basis="source_local_day_label_lag_at_least_2" if kind=="weather" else "UTC"
+        if kind=="coops": pairs=[("NOAA-COOPS-"+sid,COOPS[t["product"]][0])]
+        elif kind=="ndbc": pairs=[("NOAA-NDBC-"+sid,NDBC[x][0]) for x in (("WTMP","WVHT") if sid=="42095" else CORE_MET)]
+        elif kind=="bay": pairs=[("NOAA-NDBC_OCEAN-"+sid,x) for x in ("salinity","water_temperature")]
+        elif kind=="reef": pairs=[("USGS-CREST-"+x.upper().replace(" ","-"),"water_temperature") for x in REEFS]
+        else: pairs=[("NOAA-NCEI-"+sid,x) for x in WEATHER]
+        start,end=date.fromisoformat(t["start"]),date.fromisoformat(t["end"])
+        for site,concept in pairs:
+            key=(site,concept,str(year),ROLES[year],basis)
+            expected[key].update(start+DAY*i for i in range((end-start).days+1))
+            buckets.setdefault(key,set())
     coverage=[]
     for (site,concept,year,role,basis),days in sorted(buckets.items()):
+        requested=expected.get((site,concept,year,role,basis))
         coverage.append(dict(site_id=site,concept=concept,year=year,role=role,time_basis=basis,
                              observed_days=len(days),consecutive_pairs=sum(d-DAY in days for d in days),
-                             first_day=min(days),last_day=max(days)))
-    emit(p/"coverage.csv",coverage,"site_id concept year role time_basis observed_days consecutive_pairs first_day last_day".split())
+                             first_day=min(days) if days else "",last_day=max(days) if days else "",
+                             requested_days=len(requested) if requested is not None else "",
+                             missing_requested_days=len(requested-days) if requested is not None else ""))
+    emit(p/"coverage.csv",coverage,"site_id concept year role time_basis observed_days consecutive_pairs first_day last_day requested_days missing_requested_days".split())
     a=Snapshot(root)
     m=a.json(M13+"/manifest.json")
     plans=a.json(M13+"/frozen_plan.json",m["outputs"]["frozen_plan.json"])
@@ -335,7 +352,9 @@ def consolidate(p,root,series,stages,paths,priorities):
 
 def run(root,out,raw,old_raw,execute=False,resume=False,offline=False,fetch=None):
     root,out,raw,old_raw=map(lambda p:Path(p).resolve(),(root,out,raw,old_raw))
-    if not out.is_relative_to(root/"data/m14") or not raw.is_relative_to(root/"data/raw") or raw==old_raw or raw.is_relative_to(old_raw) or old_raw.is_relative_to(raw):
+    if (not out.is_relative_to(root/"data/m14") or out==root/"data/m14" or
+        raw.parent!=root/"data/raw" or not raw.name.startswith("m14_") or
+        raw==old_raw or raw.is_relative_to(old_raw) or old_raw.is_relative_to(raw)):
         raise ValueError("use separate M14 output and raw roots")
     tasks=make_plan()
     # All observed values used from the earlier source must still match
@@ -375,7 +394,7 @@ def run(root,out,raw,old_raw,execute=False,resume=False,offline=False,fetch=None
         # Revalidate raw even when the stage is reused.
         m=json_at(p/"manifest.json")
         if m["raw"]:
-            cache.read(t["url"],m["raw"]["sha256"])
+            cache.read(t["url"],m["raw"]["sha256"],allow_fetch=False)
         paths.append((t,p))
     with (ev/"replication_priorities.csv").open(encoding="utf-8",newline="") as f: priorities=list(csv.DictReader(f))
     integ=stages.run("integration",lambda p:consolidate(p,root,series,stages,paths,priorities),

@@ -4,7 +4,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from southfl.m14_sync import (RawCache, make_plan, task_rows, interval_status, audit, LIMIT)
+from southfl.m14_sync import (RawCache, make_plan, task_rows, interval_status, audit, execute_task, LIMIT)
+from southfl.regional_pipeline import Stages
 from southfl.net import AcquisitionError
 
 
@@ -51,6 +52,25 @@ class M14SyncTests(unittest.TestCase):
         rows[1]["ci_high"]=.1
         self.assertEqual(interval_status(rows),"mixed_or_inconclusive")
         self.assertEqual(interval_status(rows[:2]),"insufficient")
+
+    def test_404_checkpoint_reuse_and_missing_raw_guard(self):
+        task=next(t for t in make_plan() if t["kind"]=="ndbc")
+        calls=[]
+        def fetch(url):
+            calls.append(url)
+            raise AcquisitionError("HTTP 404 for www.ndbc.noaa.gov")
+        with tempfile.TemporaryDirectory() as tmp:
+            p=Path(tmp)
+            cache=RawCache(p/"raw",p/"old",fetch=fetch)
+            st=Stages(p/"run",{"protocol":"fixture"},False)
+            q=st.run(task["task_id"],lambda path:execute_task(path,task,cache,{},None))
+            self.assertEqual(json.loads((q/"manifest.json").read_text())["status"],"archive_route_404")
+            st=Stages(p/"run",{"protocol":"fixture"},True)
+            st.run(task["task_id"],lambda path:execute_task(path,task,cache,{},None))
+            self.assertEqual(len(calls),1)
+            with self.assertRaises(AcquisitionError):
+                cache.read("https://example.test/missing",allow_fetch=False)
+            self.assertEqual(len(calls),1)
 
     def test_real_evidence_audit(self):
         root=Path(__file__).resolve().parents[1]
