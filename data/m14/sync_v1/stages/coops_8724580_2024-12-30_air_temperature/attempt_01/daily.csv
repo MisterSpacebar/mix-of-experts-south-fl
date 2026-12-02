@@ -1,0 +1,3 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-12-30,24.175,240,UTC,development_m13_exposed,coops_8724580_2024-12-30_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-12-31,24.9075,240,UTC,development_m13_exposed,coops_8724580_2024-12-30_air_temperature

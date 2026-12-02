@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-06-03,27.68166666666667,240,UTC,development_m13_exposed,coops_8723214_2024-06-03_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-06-04,27.559166666666666,240,UTC,development_m13_exposed,coops_8723214_2024-06-03_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-06-05,28.428333333333335,240,UTC,development_m13_exposed,coops_8723214_2024-06-03_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-06-06,28.895,240,UTC,development_m13_exposed,coops_8723214_2024-06-03_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-06-07,28.98125,240,UTC,development_m13_exposed,coops_8723214_2024-06-03_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-06-08,28.28375,240,UTC,development_m13_exposed,coops_8723214_2024-06-03_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-06-09,28.96625,240,UTC,development_m13_exposed,coops_8723214_2024-06-03_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-06-10,29.00958333333333,240,UTC,development_m13_exposed,coops_8723214_2024-06-03_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-06-11,27.899166666666666,240,UTC,development_m13_exposed,coops_8723214_2024-06-03_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-06-12,27.0475,240,UTC,development_m13_exposed,coops_8723214_2024-06-03_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-06-13,26.988333333333333,240,UTC,development_m13_exposed,coops_8723214_2024-06-03_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-06-14,26.992083333333333,240,UTC,development_m13_exposed,coops_8723214_2024-06-03_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-06-15,27.365833333333335,240,UTC,development_m13_exposed,coops_8723214_2024-06-03_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-06-16,28.881666666666668,240,UTC,development_m13_exposed,coops_8723214_2024-06-03_air_temperature

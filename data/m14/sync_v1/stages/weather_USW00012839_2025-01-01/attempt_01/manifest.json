@@ -1,0 +1,20 @@
+{
+  "observed_values": 1457,
+  "raw": {
+    "bytes": 73696,
+    "cache_key": "2c4aabb009973fea3fd96773ec19258e0aecb2bb64da4c47809d04924bb8728c",
+    "retrieved_at_utc": "2026-12-02T03:25:07.627507+00:00",
+    "sha256": "a610695fb1deead994412dda87cdc5375e03f38054a3f2f7e37dd80d87b6db7d",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00012839&startDate=2025-01-01&endDate=2025-12-31&dataTypes=PRCP%2CAWND%2CTMIN%2CTMAX&units=metric&includeAttributes=true&format=json"
+  },
+  "status": "observed",
+  "task": {
+    "end": "2025-12-31",
+    "kind": "weather",
+    "sid": "USW00012839",
+    "start": "2025-01-01",
+    "task_id": "weather_USW00012839_2025-01-01",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00012839&startDate=2025-01-01&endDate=2025-12-31&dataTypes=PRCP%2CAWND%2CTMIN%2CTMAX&units=metric&includeAttributes=true&format=json",
+    "year": 2025
+  }
+}

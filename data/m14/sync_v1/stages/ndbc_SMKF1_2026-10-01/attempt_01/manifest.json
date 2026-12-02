@@ -1,0 +1,14 @@
+{
+  "observed_values": 0,
+  "raw": null,
+  "status": "archive_route_404",
+  "task": {
+    "end": "2026-10-31",
+    "kind": "ndbc",
+    "sid": "SMKF1",
+    "start": "2026-10-01",
+    "task_id": "ndbc_SMKF1_2026-10-01",
+    "url": "https://www.ndbc.noaa.gov/data/stdmet/Oct/smkf1a2026.txt.gz",
+    "year": 2026
+  }
+}

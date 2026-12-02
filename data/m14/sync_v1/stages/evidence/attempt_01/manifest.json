@@ -1,0 +1,61 @@
+{
+  "external_coefficients": 320,
+  "independently_confirmed_new_edges": 0,
+  "lineage": {
+    "data/m12/recovery_v1/checkpoint.json": {
+      "expected_sha256": null,
+      "match": "snapshot_recorded",
+      "sha256": "6a0965ad8a527431e65dc902d0d26c5bc3f22cc6411029d01dc57359c20d2945"
+    },
+    "data/m12/recovery_v1/stages/integration/attempt_01/expert_registry.csv": {
+      "expected_sha256": "28c337c89362614a62bfc1402ae74dcb3b86c0b5889de173d3f22b4fc308da34",
+      "match": "recorded_exact",
+      "sha256": "28c337c89362614a62bfc1402ae74dcb3b86c0b5889de173d3f22b4fc308da34"
+    },
+    "data/m13/coupling_v1/coupled_expert_registry.csv": {
+      "expected_sha256": "3c4a2df076ea46b7771ecd015e4f531366a1f5967b764742cdffb2ab8911c3fd",
+      "match": "recorded_exact",
+      "sha256": "3c4a2df076ea46b7771ecd015e4f531366a1f5967b764742cdffb2ab8911c3fd"
+    },
+    "data/m13/coupling_v1/edge_stability.csv": {
+      "expected_sha256": "5b299c4abe8e7fdce2e70eb5e8cfe0287e6e3227fe68e96132da272b7353ea9c",
+      "match": "recorded_exact",
+      "sha256": "5b299c4abe8e7fdce2e70eb5e8cfe0287e6e3227fe68e96132da272b7353ea9c"
+    },
+    "data/m13/coupling_v1/manifest.json": {
+      "expected_sha256": null,
+      "match": "snapshot_recorded",
+      "sha256": "99b847224c072872e915916ebb90c1b45fd761f359d1a45e4c70073d27a19292"
+    },
+    "data/m13/coupling_v1/metrics.csv": {
+      "expected_sha256": "00aa9c9ddac0bbf745032b0935974732a414626c562f626da0ee275ad848b64f",
+      "match": "recorded_exact",
+      "sha256": "00aa9c9ddac0bbf745032b0935974732a414626c562f626da0ee275ad848b64f"
+    },
+    "data/m13/coupling_v1/mixture_weights.csv": {
+      "expected_sha256": "3e163b54f1875d6a2ad4c530d4b24521edfad128ccb41f544c040a9d3ca0d6d5",
+      "match": "recorded_exact",
+      "sha256": "3e163b54f1875d6a2ad4c530d4b24521edfad128ccb41f544c040a9d3ca0d6d5"
+    },
+    "data/m13/coupling_v1/paired_comparisons.csv": {
+      "expected_sha256": "89028a64fc84411112cc5c4a00812cc187e360ec18cb0c1c20ec9f0babb8b963",
+      "match": "recorded_exact",
+      "sha256": "89028a64fc84411112cc5c4a00812cc187e360ec18cb0c1c20ec9f0babb8b963"
+    },
+    "data/m13/coupling_v1/prior_expert_registry.csv": {
+      "expected_sha256": "28c337c89362614a62bfc1402ae74dcb3b86c0b5889de173d3f22b4fc308da34",
+      "match": "recorded_exact",
+      "sha256": "28c337c89362614a62bfc1402ae74dcb3b86c0b5889de173d3f22b4fc308da34"
+    },
+    "data/m13/coupling_v1/target_status.csv": {
+      "expected_sha256": "9d15da077fbaa6fc42e4c1c03a90b809b67a856fcf2107dbb04535abeab8092a",
+      "match": "recorded_exact",
+      "sha256": "9d15da077fbaa6fc42e4c1c03a90b809b67a856fcf2107dbb04535abeab8092a"
+    }
+  },
+  "m13_policy_entries": 938,
+  "models_trained": 0,
+  "prior_registry_entries": 318,
+  "replication_priorities": 5,
+  "targets": 140
+}

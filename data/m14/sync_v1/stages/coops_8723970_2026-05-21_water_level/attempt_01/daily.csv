@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2026-05-21,0.13317991631799164,239,UTC,reserved_marine_candidate,coops_8723970_2026-05-21_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2026-05-22,0.1194,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-21_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2026-05-23,0.1435125,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-21_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2026-05-24,0.12780833333333333,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-21_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2026-05-25,0.13123333333333334,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-21_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2026-05-26,0.1344125,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-21_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2026-05-27,0.1506890756302521,238,UTC,reserved_marine_candidate,coops_8723970_2026-05-21_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2026-05-28,0.17153138075313806,239,UTC,reserved_marine_candidate,coops_8723970_2026-05-21_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2026-05-29,0.20295378151260504,238,UTC,reserved_marine_candidate,coops_8723970_2026-05-21_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2026-05-30,0.2088625,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-21_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2026-05-31,0.16549583333333334,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-21_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2026-06-01,0.17164166666666666,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-21_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2026-06-02,0.1612689075630252,238,UTC,reserved_marine_candidate,coops_8723970_2026-05-21_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2026-06-03,0.17737916666666667,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-21_water_level

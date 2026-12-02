@@ -1,0 +1,21 @@
+{
+  "observed_values": 14,
+  "raw": {
+    "bytes": 252675,
+    "cache_key": "674a390b132f23efddf7bfa804a1b2ca54899507b1f272fc1c3fc4ca67ccc6bb",
+    "retrieved_at_utc": "2026-12-02T03:18:17.642276+00:00",
+    "sha256": "58d641818975265f3a05f418e3f97cc1e37d0bdab25736da244daa2ca22b56a7",
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8723970&product=water_level&begin_date=20240311&end_date=20240324&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL"
+  },
+  "status": "observed",
+  "task": {
+    "end": "2024-03-24",
+    "kind": "coops",
+    "product": "water_level",
+    "sid": "8723970",
+    "start": "2024-03-11",
+    "task_id": "coops_8723970_2024-03-11_water_level",
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8723970&product=water_level&begin_date=20240311&end_date=20240324&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research&datum=MSL",
+    "year": 2024
+  }
+}

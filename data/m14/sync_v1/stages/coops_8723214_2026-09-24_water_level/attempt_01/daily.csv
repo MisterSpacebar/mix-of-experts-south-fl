@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2026-09-24,0.3095041666666667,240,UTC,reserved_marine_candidate,coops_8723214_2026-09-24_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2026-09-25,0.3986125,240,UTC,reserved_marine_candidate,coops_8723214_2026-09-24_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2026-09-26,0.5190458333333333,240,UTC,reserved_marine_candidate,coops_8723214_2026-09-24_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2026-09-27,0.60775,240,UTC,reserved_marine_candidate,coops_8723214_2026-09-24_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2026-09-28,0.5344208333333333,240,UTC,reserved_marine_candidate,coops_8723214_2026-09-24_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2026-09-29,0.4602125,240,UTC,reserved_marine_candidate,coops_8723214_2026-09-24_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2026-09-30,0.40984166666666666,240,UTC,reserved_marine_candidate,coops_8723214_2026-09-24_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2026-10-01,0.35560416666666667,240,UTC,reserved_marine_candidate,coops_8723214_2026-09-24_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2026-10-02,0.3473875,240,UTC,reserved_marine_candidate,coops_8723214_2026-09-24_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2026-10-03,0.3223125,240,UTC,reserved_marine_candidate,coops_8723214_2026-09-24_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2026-10-04,0.30578333333333335,240,UTC,reserved_marine_candidate,coops_8723214_2026-09-24_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2026-10-05,0.28925,240,UTC,reserved_marine_candidate,coops_8723214_2026-09-24_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2026-10-06,0.27216250000000003,240,UTC,reserved_marine_candidate,coops_8723214_2026-09-24_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2026-10-07,0.32164583333333335,240,UTC,reserved_marine_candidate,coops_8723214_2026-09-24_water_level

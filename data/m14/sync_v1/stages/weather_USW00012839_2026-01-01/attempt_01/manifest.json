@@ -1,0 +1,20 @@
+{
+  "observed_values": 1213,
+  "raw": {
+    "bytes": 61365,
+    "cache_key": "13e941cbf1912fdf632eedb809f9e5bd8e997d376e17d77b6b69de706bce0fdc",
+    "retrieved_at_utc": "2026-12-02T03:25:08.414336+00:00",
+    "sha256": "acd1726fb3e362dec7dee350f7f5462df3038e3128653b595f93772fb371fb28",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00012839&startDate=2026-01-01&endDate=2026-10-31&dataTypes=PRCP%2CAWND%2CTMIN%2CTMAX&units=metric&includeAttributes=true&format=json"
+  },
+  "status": "observed",
+  "task": {
+    "end": "2026-10-31",
+    "kind": "weather",
+    "sid": "USW00012839",
+    "start": "2026-01-01",
+    "task_id": "weather_USW00012839_2026-01-01",
+    "url": "https://www.ncei.noaa.gov/access/services/data/v1?dataset=daily-summaries&stations=USW00012839&startDate=2026-01-01&endDate=2026-10-31&dataTypes=PRCP%2CAWND%2CTMIN%2CTMAX&units=metric&includeAttributes=true&format=json",
+    "year": 2026
+  }
+}

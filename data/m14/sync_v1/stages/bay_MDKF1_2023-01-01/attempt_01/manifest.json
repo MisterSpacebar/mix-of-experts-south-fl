@@ -1,0 +1,20 @@
+{
+  "observed_values": 644,
+  "raw": {
+    "bytes": 349308,
+    "cache_key": "d8a3d3efc37933d913ce12b1ee4299f899405eef84e815dd862e598489838ffb",
+    "retrieved_at_utc": "2026-12-02T03:24:54.446657+00:00",
+    "sha256": "cd80fdcec8592ea538696089e9b144f370bdcda6ca5c97da0f427f1ebba69a7b",
+    "url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/mdkf1/mdkf1o2023.nc"
+  },
+  "status": "observed",
+  "task": {
+    "end": "2023-12-31",
+    "kind": "bay",
+    "sid": "MDKF1",
+    "start": "2023-01-01",
+    "task_id": "bay_MDKF1_2023-01-01",
+    "url": "https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/mdkf1/mdkf1o2023.nc",
+    "year": 2023
+  }
+}

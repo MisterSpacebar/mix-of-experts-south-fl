@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2024-02-26,0.07487916666666666,240,UTC,development_m13_exposed,coops_8723214_2024-02-26_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2024-02-27,0.0647,240,UTC,development_m13_exposed,coops_8723214_2024-02-26_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2024-02-28,0.09660833333333334,240,UTC,development_m13_exposed,coops_8723214_2024-02-26_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2024-02-29,-0.011591666666666667,240,UTC,development_m13_exposed,coops_8723214_2024-02-26_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2024-03-01,0.04356666666666666,240,UTC,development_m13_exposed,coops_8723214_2024-02-26_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2024-03-02,0.019558333333333334,240,UTC,development_m13_exposed,coops_8723214_2024-02-26_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2024-03-03,-0.014633333333333333,240,UTC,development_m13_exposed,coops_8723214_2024-02-26_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2024-03-04,-0.008883333333333332,240,UTC,development_m13_exposed,coops_8723214_2024-02-26_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2024-03-05,0.0333125,240,UTC,development_m13_exposed,coops_8723214_2024-02-26_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2024-03-06,0.04244166666666666,240,UTC,development_m13_exposed,coops_8723214_2024-02-26_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2024-03-07,0.0709625,240,UTC,development_m13_exposed,coops_8723214_2024-02-26_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2024-03-08,0.046533333333333336,240,UTC,development_m13_exposed,coops_8723214_2024-02-26_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2024-03-09,0.06197916666666667,240,UTC,development_m13_exposed,coops_8723214_2024-02-26_water_level
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_level,m,MSL,,2024-03-10,0.03665,240,UTC,development_m13_exposed,coops_8723214_2024-02-26_water_level

@@ -1,0 +1,20 @@
+{
+  "observed_values": 93,
+  "raw": {
+    "bytes": 51442,
+    "cache_key": "5a71005da205454e96c50bd62d32d4281464af3e16643d7bb0e18d8af86e9f27",
+    "retrieved_at_utc": "2026-12-02T03:24:33.785328+00:00",
+    "sha256": "1a23a6e64453ba7b3d926b2da8c2bdd315ef1fc3c91ffa6f9148841c993fa6eb",
+    "url": "https://www.ndbc.noaa.gov/data/stdmet/May/smkf152026.txt.gz"
+  },
+  "status": "observed",
+  "task": {
+    "end": "2026-05-31",
+    "kind": "ndbc",
+    "sid": "SMKF1",
+    "start": "2026-05-01",
+    "task_id": "ndbc_SMKF1_2026-05-01",
+    "url": "https://www.ndbc.noaa.gov/data/stdmet/May/smkf152026.txt.gz",
+    "year": 2026
+  }
+}

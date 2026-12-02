@@ -1,0 +1,11 @@
+{
+  "development_values": 46599,
+  "holdout_values_used_for_model_selection": false,
+  "models_trained": 0,
+  "observed_tasks": 492,
+  "protocol": "m14_sync_v1",
+  "raw_usgs_reverified": false,
+  "reserved_values": 8083,
+  "tasks": 498,
+  "unavailable_tasks": 6
+}

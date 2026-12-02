@@ -1,0 +1,20 @@
+{
+  "observed_values": 90,
+  "raw": {
+    "bytes": 51790,
+    "cache_key": "e16407f6a8699b29005041dc805b8802143683d8f4623903383e1aa641fbecad",
+    "retrieved_at_utc": "2026-12-02T03:24:29.926126+00:00",
+    "sha256": "72055909b13d6b7ec42bb49a5106c68cc94c0c4befba45903247c6a2260ee1cd",
+    "url": "https://www.ndbc.noaa.gov/data/stdmet/Sep/lonf192026.txt.gz"
+  },
+  "status": "observed",
+  "task": {
+    "end": "2026-09-30",
+    "kind": "ndbc",
+    "sid": "LONF1",
+    "start": "2026-09-01",
+    "task_id": "ndbc_LONF1_2026-09-01",
+    "url": "https://www.ndbc.noaa.gov/data/stdmet/Sep/lonf192026.txt.gz",
+    "year": 2026
+  }
+}

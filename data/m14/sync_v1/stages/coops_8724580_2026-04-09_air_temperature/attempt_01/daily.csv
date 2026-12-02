@@ -1,0 +1,4 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-04-20,24.969166666666666,240,UTC,reserved_marine_candidate,coops_8724580_2026-04-09_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-04-21,25.301255230125523,239,UTC,reserved_marine_candidate,coops_8724580_2026-04-09_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-04-22,24.98125,240,UTC,reserved_marine_candidate,coops_8724580_2026-04-09_air_temperature

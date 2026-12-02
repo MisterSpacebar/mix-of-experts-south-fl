@@ -1,0 +1,20 @@
+{
+  "observed_values": 93,
+  "raw": {
+    "bytes": 50191,
+    "cache_key": "5b428c7028520cdeb79e9942087bfb5d7c683f1eda0fb992b0edc6fa801d50f5",
+    "retrieved_at_utc": "2026-12-02T03:24:39.920489+00:00",
+    "sha256": "5a8d676e1c066a6500509d9dc1ff1461cdfa3c1a192d9495cf8ef41c65c77d99",
+    "url": "https://www.ndbc.noaa.gov/data/stdmet/Mar/sanf132026.txt.gz"
+  },
+  "status": "observed",
+  "task": {
+    "end": "2026-03-31",
+    "kind": "ndbc",
+    "sid": "SANF1",
+    "start": "2026-03-01",
+    "task_id": "ndbc_SANF1_2026-03-01",
+    "url": "https://www.ndbc.noaa.gov/data/stdmet/Mar/sanf132026.txt.gz",
+    "year": 2026
+  }
+}

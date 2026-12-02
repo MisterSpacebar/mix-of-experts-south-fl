@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2026-04-09,25.49041666666667,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-09_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2026-04-10,25.004166666666666,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-09_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2026-04-11,24.799166666666668,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-09_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2026-04-12,24.45916666666667,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-09_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2026-04-13,24.277916666666666,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-09_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2026-04-14,24.3425,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-09_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2026-04-15,24.296666666666667,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-09_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2026-04-16,24.440833333333334,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-09_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2026-04-17,25.174166666666668,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-09_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2026-04-18,25.92125,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-09_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2026-04-19,26.575833333333332,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-09_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2026-04-20,27.080416666666668,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-09_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2026-04-21,26.155,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-09_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2026-04-22,24.832916666666666,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-09_water_temperature

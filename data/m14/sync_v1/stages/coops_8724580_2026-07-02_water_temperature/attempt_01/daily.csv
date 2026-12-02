@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-07-02,32.62916666666667,240,UTC,reserved_marine_candidate,coops_8724580_2026-07-02_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-07-03,32.81375,240,UTC,reserved_marine_candidate,coops_8724580_2026-07-02_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-07-04,32.78125,240,UTC,reserved_marine_candidate,coops_8724580_2026-07-02_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-07-05,32.708333333333336,240,UTC,reserved_marine_candidate,coops_8724580_2026-07-02_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-07-06,32.6825,240,UTC,reserved_marine_candidate,coops_8724580_2026-07-02_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-07-07,32.7325,240,UTC,reserved_marine_candidate,coops_8724580_2026-07-02_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-07-08,32.672916666666666,240,UTC,reserved_marine_candidate,coops_8724580_2026-07-02_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-07-09,32.497083333333336,240,UTC,reserved_marine_candidate,coops_8724580_2026-07-02_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-07-10,32.0625,240,UTC,reserved_marine_candidate,coops_8724580_2026-07-02_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-07-11,31.5325,240,UTC,reserved_marine_candidate,coops_8724580_2026-07-02_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-07-12,31.049583333333334,240,UTC,reserved_marine_candidate,coops_8724580_2026-07-02_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-07-13,31.00625,240,UTC,reserved_marine_candidate,coops_8724580_2026-07-02_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-07-14,31.286666666666665,240,UTC,reserved_marine_candidate,coops_8724580_2026-07-02_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-07-15,31.354166666666668,240,UTC,reserved_marine_candidate,coops_8724580_2026-07-02_water_temperature

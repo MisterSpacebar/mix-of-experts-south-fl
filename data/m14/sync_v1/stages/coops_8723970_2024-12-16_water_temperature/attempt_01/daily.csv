@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2024-12-16,22.45126050420168,238,UTC,development_m13_exposed,coops_8723970_2024-12-16_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2024-12-17,23.396250000000002,240,UTC,development_m13_exposed,coops_8723970_2024-12-16_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2024-12-18,24.284583333333334,240,UTC,development_m13_exposed,coops_8723970_2024-12-16_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2024-12-19,24.769166666666667,240,UTC,development_m13_exposed,coops_8723970_2024-12-16_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2024-12-20,24.662605042016807,238,UTC,development_m13_exposed,coops_8723970_2024-12-16_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2024-12-21,22.98625,240,UTC,development_m13_exposed,coops_8723970_2024-12-16_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2024-12-22,21.00375,240,UTC,development_m13_exposed,coops_8723970_2024-12-16_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2024-12-23,20.765416666666667,240,UTC,development_m13_exposed,coops_8723970_2024-12-16_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2024-12-24,20.949166666666667,240,UTC,development_m13_exposed,coops_8723970_2024-12-16_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2024-12-25,21.305416666666666,240,UTC,development_m13_exposed,coops_8723970_2024-12-16_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2024-12-26,22.050840336134453,238,UTC,development_m13_exposed,coops_8723970_2024-12-16_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2024-12-27,22.519327731092435,238,UTC,development_m13_exposed,coops_8723970_2024-12-16_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2024-12-28,22.931512605042016,238,UTC,development_m13_exposed,coops_8723970_2024-12-16_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2024-12-29,23.305,240,UTC,development_m13_exposed,coops_8723970_2024-12-16_water_temperature

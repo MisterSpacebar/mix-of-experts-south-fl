@@ -1,0 +1,21 @@
+{
+  "observed_values": 14,
+  "raw": {
+    "bytes": 168100,
+    "cache_key": "64aa45b1d50b943712b12c9ea1d63935e737db7778d172239701f1a28353cf15",
+    "retrieved_at_utc": "2026-12-02T03:19:12.082352+00:00",
+    "sha256": "47a3985c12ff34ffc476b18a09b0ecad438129557ef84103de28d3d2171215d9",
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8723970&product=water_temperature&begin_date=20260521&end_date=20260603&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+  },
+  "status": "observed",
+  "task": {
+    "end": "2026-06-03",
+    "kind": "coops",
+    "product": "water_temperature",
+    "sid": "8723970",
+    "start": "2026-05-21",
+    "task_id": "coops_8723970_2026-05-21_water_temperature",
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8723970&product=water_temperature&begin_date=20260521&end_date=20260603&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research",
+    "year": 2026
+  }
+}

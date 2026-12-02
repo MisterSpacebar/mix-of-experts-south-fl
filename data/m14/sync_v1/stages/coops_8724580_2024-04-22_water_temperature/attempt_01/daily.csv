@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2024-04-22,27.180416666666666,240,UTC,development_m13_exposed,coops_8724580_2024-04-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2024-04-23,27.15041666666667,240,UTC,development_m13_exposed,coops_8724580_2024-04-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2024-04-24,26.831666666666667,240,UTC,development_m13_exposed,coops_8724580_2024-04-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2024-04-25,26.743333333333332,240,UTC,development_m13_exposed,coops_8724580_2024-04-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2024-04-26,26.60875,240,UTC,development_m13_exposed,coops_8724580_2024-04-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2024-04-27,26.5,240,UTC,development_m13_exposed,coops_8724580_2024-04-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2024-04-28,26.247083333333332,240,UTC,development_m13_exposed,coops_8724580_2024-04-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2024-04-29,25.84125,240,UTC,development_m13_exposed,coops_8724580_2024-04-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2024-04-30,25.868333333333332,240,UTC,development_m13_exposed,coops_8724580_2024-04-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2024-05-01,26.292083333333334,240,UTC,development_m13_exposed,coops_8724580_2024-04-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2024-05-02,26.802083333333332,240,UTC,development_m13_exposed,coops_8724580_2024-04-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2024-05-03,27.299583333333334,240,UTC,development_m13_exposed,coops_8724580_2024-04-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2024-05-04,27.438333333333333,240,UTC,development_m13_exposed,coops_8724580_2024-04-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2024-05-05,27.39875,240,UTC,development_m13_exposed,coops_8724580_2024-04-22_water_temperature

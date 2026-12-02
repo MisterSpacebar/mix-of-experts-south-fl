@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2024-12-16,0.1613625,240,UTC,development_m13_exposed,coops_8724580_2024-12-16_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2024-12-17,0.1741875,240,UTC,development_m13_exposed,coops_8724580_2024-12-16_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2024-12-18,0.15831666666666666,240,UTC,development_m13_exposed,coops_8724580_2024-12-16_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2024-12-19,0.15514583333333334,240,UTC,development_m13_exposed,coops_8724580_2024-12-16_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2024-12-20,0.08412916666666667,240,UTC,development_m13_exposed,coops_8724580_2024-12-16_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2024-12-21,0.10275833333333334,240,UTC,development_m13_exposed,coops_8724580_2024-12-16_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2024-12-22,0.084275,240,UTC,development_m13_exposed,coops_8724580_2024-12-16_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2024-12-23,0.10448333333333333,240,UTC,development_m13_exposed,coops_8724580_2024-12-16_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2024-12-24,0.0657625,240,UTC,development_m13_exposed,coops_8724580_2024-12-16_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2024-12-25,0.110975,240,UTC,development_m13_exposed,coops_8724580_2024-12-16_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2024-12-26,0.13639583333333333,240,UTC,development_m13_exposed,coops_8724580_2024-12-16_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2024-12-27,0.16629166666666667,240,UTC,development_m13_exposed,coops_8724580_2024-12-16_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2024-12-28,0.17715,240,UTC,development_m13_exposed,coops_8724580_2024-12-16_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2024-12-29,0.185625,240,UTC,development_m13_exposed,coops_8724580_2024-12-16_water_level

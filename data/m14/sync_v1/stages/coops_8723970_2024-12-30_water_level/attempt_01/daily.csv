@@ -1,0 +1,3 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-12-30,0.16732916666666667,240,UTC,development_m13_exposed,coops_8723970_2024-12-30_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-12-31,0.16457142857142856,238,UTC,development_m13_exposed,coops_8723970_2024-12-30_water_level

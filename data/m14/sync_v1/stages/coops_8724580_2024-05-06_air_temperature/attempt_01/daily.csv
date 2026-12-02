@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-05-06,27.976666666666667,240,UTC,development_m13_exposed,coops_8724580_2024-05-06_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-05-07,28.4425,240,UTC,development_m13_exposed,coops_8724580_2024-05-06_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-05-08,28.714166666666667,240,UTC,development_m13_exposed,coops_8724580_2024-05-06_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-05-09,28.494583333333335,240,UTC,development_m13_exposed,coops_8724580_2024-05-06_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-05-10,28.30625,240,UTC,development_m13_exposed,coops_8724580_2024-05-06_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-05-11,28.325833333333332,240,UTC,development_m13_exposed,coops_8724580_2024-05-06_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-05-12,28.651666666666667,240,UTC,development_m13_exposed,coops_8724580_2024-05-06_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-05-13,29.53125,240,UTC,development_m13_exposed,coops_8724580_2024-05-06_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-05-14,29.750416666666666,240,UTC,development_m13_exposed,coops_8724580_2024-05-06_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-05-15,29.6975,240,UTC,development_m13_exposed,coops_8724580_2024-05-06_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-05-16,29.4875,240,UTC,development_m13_exposed,coops_8724580_2024-05-06_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-05-17,30.304583333333333,240,UTC,development_m13_exposed,coops_8724580_2024-05-06_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-05-18,30.6975,240,UTC,development_m13_exposed,coops_8724580_2024-05-06_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2024-05-19,30.064166666666665,240,UTC,development_m13_exposed,coops_8724580_2024-05-06_air_temperature

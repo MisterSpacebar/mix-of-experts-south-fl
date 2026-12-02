@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2024-12-16,23.952083333333334,240,UTC,development_m13_exposed,coops_8723214_2024-12-16_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2024-12-17,24.22625,240,UTC,development_m13_exposed,coops_8723214_2024-12-16_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2024-12-18,24.5225,240,UTC,development_m13_exposed,coops_8723214_2024-12-16_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2024-12-19,24.833333333333332,240,UTC,development_m13_exposed,coops_8723214_2024-12-16_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2024-12-20,25.01875,240,UTC,development_m13_exposed,coops_8723214_2024-12-16_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2024-12-21,24.253333333333334,240,UTC,development_m13_exposed,coops_8723214_2024-12-16_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2024-12-22,23.191666666666666,240,UTC,development_m13_exposed,coops_8723214_2024-12-16_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2024-12-23,23.002916666666668,240,UTC,development_m13_exposed,coops_8723214_2024-12-16_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2024-12-24,22.97,240,UTC,development_m13_exposed,coops_8723214_2024-12-16_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2024-12-25,23.592083333333335,240,UTC,development_m13_exposed,coops_8723214_2024-12-16_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2024-12-26,23.7025,240,UTC,development_m13_exposed,coops_8723214_2024-12-16_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2024-12-27,23.72125,240,UTC,development_m13_exposed,coops_8723214_2024-12-16_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2024-12-28,23.506666666666668,240,UTC,development_m13_exposed,coops_8723214_2024-12-16_water_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,water_temperature,degC,,,2024-12-29,23.17,240,UTC,development_m13_exposed,coops_8723214_2024-12-16_water_temperature

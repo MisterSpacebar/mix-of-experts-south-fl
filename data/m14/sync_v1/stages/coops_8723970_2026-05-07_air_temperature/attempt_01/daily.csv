@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2026-05-07,27.673333333333332,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2026-05-08,27.91375,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2026-05-09,28.032916666666665,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2026-05-10,28.52541666666667,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2026-05-11,28.195416666666667,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2026-05-12,28.562916666666666,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2026-05-13,28.43125,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2026-05-14,27.848333333333333,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2026-05-15,27.505,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2026-05-16,27.920833333333334,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2026-05-17,28.374583333333334,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2026-05-18,28.42436974789916,238,UTC,reserved_marine_candidate,coops_8723970_2026-05-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2026-05-19,27.18166666666667,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2026-05-20,27.538333333333334,240,UTC,reserved_marine_candidate,coops_8723970_2026-05-07_air_temperature

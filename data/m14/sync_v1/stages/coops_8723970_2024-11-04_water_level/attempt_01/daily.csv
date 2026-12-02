@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-11-04,0.258225,240,UTC,development_m13_exposed,coops_8723970_2024-11-04_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-11-05,0.26450416666666665,240,UTC,development_m13_exposed,coops_8723970_2024-11-04_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-11-06,0.24332916666666668,240,UTC,development_m13_exposed,coops_8723970_2024-11-04_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-11-07,0.21571666666666667,240,UTC,development_m13_exposed,coops_8723970_2024-11-04_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-11-08,0.2743083333333333,240,UTC,development_m13_exposed,coops_8723970_2024-11-04_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-11-09,0.27869166666666667,240,UTC,development_m13_exposed,coops_8723970_2024-11-04_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-11-10,0.2906125,240,UTC,development_m13_exposed,coops_8723970_2024-11-04_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-11-11,0.3289666666666667,240,UTC,development_m13_exposed,coops_8723970_2024-11-04_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-11-12,0.3595375,240,UTC,development_m13_exposed,coops_8723970_2024-11-04_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-11-13,0.33884583333333335,240,UTC,development_m13_exposed,coops_8723970_2024-11-04_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-11-14,0.3452208333333333,240,UTC,development_m13_exposed,coops_8723970_2024-11-04_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-11-15,0.37052083333333335,240,UTC,development_m13_exposed,coops_8723970_2024-11-04_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-11-16,0.413975,240,UTC,development_m13_exposed,coops_8723970_2024-11-04_water_level
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_level,m,MSL,,2024-11-17,0.3446,240,UTC,development_m13_exposed,coops_8723970_2024-11-04_water_level

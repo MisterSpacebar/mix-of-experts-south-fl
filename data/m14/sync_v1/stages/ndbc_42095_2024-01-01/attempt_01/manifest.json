@@ -1,0 +1,20 @@
+{
+  "observed_values": 596,
+  "raw": {
+    "bytes": 168623,
+    "cache_key": "2d0eb3541047a8b4d1ec50a0f7e5a2a579305af7fa09576320b28a02ea0c8328",
+    "retrieved_at_utc": "2026-12-02T03:24:44.632461+00:00",
+    "sha256": "37b412aa347cbcef96e7760dd06a6a8fe658c2e026327d811c8b09e5f746dee0",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/42095h2024.txt.gz"
+  },
+  "status": "observed",
+  "task": {
+    "end": "2024-12-31",
+    "kind": "ndbc",
+    "sid": "42095",
+    "start": "2024-01-01",
+    "task_id": "ndbc_42095_2024-01-01",
+    "url": "https://www.ndbc.noaa.gov/data/historical/stdmet/42095h2024.txt.gz",
+    "year": 2024
+  }
+}

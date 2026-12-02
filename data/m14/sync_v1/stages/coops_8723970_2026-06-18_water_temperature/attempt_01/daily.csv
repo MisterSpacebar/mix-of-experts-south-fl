@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2026-06-18,32.48,240,UTC,reserved_marine_candidate,coops_8723970_2026-06-18_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2026-06-19,32.59375,240,UTC,reserved_marine_candidate,coops_8723970_2026-06-18_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2026-06-20,32.75833333333333,240,UTC,reserved_marine_candidate,coops_8723970_2026-06-18_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2026-06-21,32.91375,240,UTC,reserved_marine_candidate,coops_8723970_2026-06-18_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2026-06-22,33.24041666666667,240,UTC,reserved_marine_candidate,coops_8723970_2026-06-18_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2026-06-23,33.25333333333333,240,UTC,reserved_marine_candidate,coops_8723970_2026-06-18_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2026-06-24,33.355,240,UTC,reserved_marine_candidate,coops_8723970_2026-06-18_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2026-06-25,33.01916666666666,240,UTC,reserved_marine_candidate,coops_8723970_2026-06-18_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2026-06-26,32.67125,240,UTC,reserved_marine_candidate,coops_8723970_2026-06-18_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2026-06-27,32.53,240,UTC,reserved_marine_candidate,coops_8723970_2026-06-18_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2026-06-28,32.54833333333333,240,UTC,reserved_marine_candidate,coops_8723970_2026-06-18_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2026-06-29,32.54833333333333,240,UTC,reserved_marine_candidate,coops_8723970_2026-06-18_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2026-06-30,32.799166666666665,240,UTC,reserved_marine_candidate,coops_8723970_2026-06-18_water_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,water_temperature,degC,,,2026-07-01,32.97,240,UTC,reserved_marine_candidate,coops_8723970_2026-06-18_water_temperature

@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-09-10,30.96,240,UTC,reserved_marine_candidate,coops_8724580_2026-09-10_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-09-11,31.494583333333335,240,UTC,reserved_marine_candidate,coops_8724580_2026-09-10_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-09-12,31.045833333333334,240,UTC,reserved_marine_candidate,coops_8724580_2026-09-10_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-09-13,29.900833333333335,240,UTC,reserved_marine_candidate,coops_8724580_2026-09-10_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-09-14,29.594583333333333,240,UTC,reserved_marine_candidate,coops_8724580_2026-09-10_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-09-15,30.198333333333334,240,UTC,reserved_marine_candidate,coops_8724580_2026-09-10_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-09-16,30.0325,240,UTC,reserved_marine_candidate,coops_8724580_2026-09-10_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-09-17,28.32,240,UTC,reserved_marine_candidate,coops_8724580_2026-09-10_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-09-18,29.08791666666667,240,UTC,reserved_marine_candidate,coops_8724580_2026-09-10_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-09-19,28.592916666666667,240,UTC,reserved_marine_candidate,coops_8724580_2026-09-10_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-09-20,28.66625,240,UTC,reserved_marine_candidate,coops_8724580_2026-09-10_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-09-21,28.990833333333335,240,UTC,reserved_marine_candidate,coops_8724580_2026-09-10_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-09-22,28.96291666666667,240,UTC,reserved_marine_candidate,coops_8724580_2026-09-10_air_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,air_temperature,degC,,,2026-09-23,28.163333333333334,240,UTC,reserved_marine_candidate,coops_8724580_2026-09-10_air_temperature

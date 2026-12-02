@@ -1,0 +1,11 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-10-22,27.604166666666668,240,UTC,reserved_marine_candidate,coops_8724580_2026-10-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-10-23,27.354583333333334,240,UTC,reserved_marine_candidate,coops_8724580_2026-10-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-10-24,26.978749999999998,240,UTC,reserved_marine_candidate,coops_8724580_2026-10-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-10-25,26.539583333333333,240,UTC,reserved_marine_candidate,coops_8724580_2026-10-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-10-26,26.257916666666667,240,UTC,reserved_marine_candidate,coops_8724580_2026-10-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-10-27,26.10125,240,UTC,reserved_marine_candidate,coops_8724580_2026-10-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-10-28,26.167083333333334,240,UTC,reserved_marine_candidate,coops_8724580_2026-10-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-10-29,26.585833333333333,240,UTC,reserved_marine_candidate,coops_8724580_2026-10-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-10-30,27.20375,240,UTC,reserved_marine_candidate,coops_8724580_2026-10-22_water_temperature
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_temperature,degC,,,2026-10-31,27.38375,240,UTC,reserved_marine_candidate,coops_8724580_2026-10-22_water_temperature

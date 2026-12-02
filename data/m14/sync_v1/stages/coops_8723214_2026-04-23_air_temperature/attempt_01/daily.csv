@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2026-04-23,23.402083333333334,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-23_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2026-04-24,23.992916666666666,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-23_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2026-04-25,24.868333333333332,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-23_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2026-04-26,25.190416666666668,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-23_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2026-04-27,24.961666666666666,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-23_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2026-04-28,25.600833333333334,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-23_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2026-04-29,25.526666666666667,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-23_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2026-04-30,25.8325,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-23_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2026-05-01,25.89666666666667,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-23_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2026-05-02,27.604166666666668,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-23_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2026-05-03,25.9225,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-23_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2026-05-04,24.640833333333333,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-23_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2026-05-05,25.876666666666665,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-23_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2026-05-06,26.543333333333333,240,UTC,reserved_marine_candidate,coops_8723214_2026-04-23_air_temperature

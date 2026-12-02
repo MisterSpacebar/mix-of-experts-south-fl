@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2026-01-01,-0.0010166666666666662,240,UTC,reserved_marine_candidate,coops_8724580_2026-01-01_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2026-01-02,0.007683333333333333,240,UTC,reserved_marine_candidate,coops_8724580_2026-01-01_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2026-01-03,0.0360875,240,UTC,reserved_marine_candidate,coops_8724580_2026-01-01_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2026-01-04,0.054075,240,UTC,reserved_marine_candidate,coops_8724580_2026-01-01_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2026-01-05,0.0627625,240,UTC,reserved_marine_candidate,coops_8724580_2026-01-01_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2026-01-06,0.0572625,240,UTC,reserved_marine_candidate,coops_8724580_2026-01-01_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2026-01-07,0.05553333333333333,240,UTC,reserved_marine_candidate,coops_8724580_2026-01-01_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2026-01-08,0.0208,240,UTC,reserved_marine_candidate,coops_8724580_2026-01-01_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2026-01-09,0.028558333333333335,240,UTC,reserved_marine_candidate,coops_8724580_2026-01-01_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2026-01-10,0.0038958333333333327,240,UTC,reserved_marine_candidate,coops_8724580_2026-01-01_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2026-01-11,-0.038400000000000004,240,UTC,reserved_marine_candidate,coops_8724580_2026-01-01_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2026-01-12,-0.03249166666666667,240,UTC,reserved_marine_candidate,coops_8724580_2026-01-01_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2026-01-13,-0.055099999999999996,240,UTC,reserved_marine_candidate,coops_8724580_2026-01-01_water_level
+NOAA-COOPS-8724580,lower_keys,coastal_gauge,water_level,m,MSL,,2026-01-14,0.03790416666666667,240,UTC,reserved_marine_candidate,coops_8724580_2026-01-01_water_level

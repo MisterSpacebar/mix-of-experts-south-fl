@@ -1,0 +1,21 @@
+{
+  "observed_values": 2,
+  "raw": {
+    "bytes": 24092,
+    "cache_key": "b74d958149ec974de62ce4017d282c172d04f93250c53658da652ba84945422b",
+    "retrieved_at_utc": "2026-12-02T03:21:16.362953+00:00",
+    "sha256": "121f9f8ece23b1d2d4e51c2f2270c19f4ade1d739cc2dc95ab26eea16c390686",
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20241230&end_date=20241231&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research"
+  },
+  "status": "observed",
+  "task": {
+    "end": "2024-12-31",
+    "kind": "coops",
+    "product": "air_temperature",
+    "sid": "8724580",
+    "start": "2024-12-30",
+    "task_id": "coops_8724580_2024-12-30_air_temperature",
+    "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8724580&product=air_temperature&begin_date=20241230&end_date=20241231&time_zone=gmt&units=metric&format=json&application=southfl_fcm_research",
+    "year": 2024
+  }
+}

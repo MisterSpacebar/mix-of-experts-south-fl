@@ -1,0 +1,15 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2024-10-07,26.920416666666668,240,UTC,development_m13_exposed,coops_8723970_2024-10-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2024-10-08,28.75,240,UTC,development_m13_exposed,coops_8723970_2024-10-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2024-10-09,29.45875,240,UTC,development_m13_exposed,coops_8723970_2024-10-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2024-10-10,27.861666666666668,240,UTC,development_m13_exposed,coops_8723970_2024-10-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2024-10-11,26.484166666666667,240,UTC,development_m13_exposed,coops_8723970_2024-10-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2024-10-12,25.399166666666666,240,UTC,development_m13_exposed,coops_8723970_2024-10-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2024-10-13,26.555416666666666,240,UTC,development_m13_exposed,coops_8723970_2024-10-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2024-10-14,27.093333333333334,240,UTC,development_m13_exposed,coops_8723970_2024-10-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2024-10-15,27.229787234042554,235,UTC,development_m13_exposed,coops_8723970_2024-10-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2024-10-16,26.854811715481173,239,UTC,development_m13_exposed,coops_8723970_2024-10-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2024-10-17,24.895833333333332,240,UTC,development_m13_exposed,coops_8723970_2024-10-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2024-10-18,24.75,240,UTC,development_m13_exposed,coops_8723970_2024-10-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2024-10-19,25.299583333333334,240,UTC,development_m13_exposed,coops_8723970_2024-10-07_air_temperature
+NOAA-COOPS-8723970,florida_bay,coastal_gauge,air_temperature,degC,,,2024-10-20,25.488333333333333,240,UTC,development_m13_exposed,coops_8723970_2024-10-07_air_temperature

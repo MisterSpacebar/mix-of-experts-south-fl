@@ -1,0 +1,3 @@
+site_id,region,environment,concept,unit,datum,placement,date,value,n,time_basis,role,source_task
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-12-30,23.651666666666667,240,UTC,development_m13_exposed,coops_8723214_2024-12-30_air_temperature
+NOAA-COOPS-8723214,central_south_biscayne,coastal_gauge,air_temperature,degC,,,2024-12-31,23.925,240,UTC,development_m13_exposed,coops_8723214_2024-12-30_air_temperature

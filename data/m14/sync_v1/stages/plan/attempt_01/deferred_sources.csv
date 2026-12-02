@@ -1,0 +1,5 @@
+source,reason
+USGS Water Data,targeted historical series identity and sensor continuity audit required; no water API calls in this phase
+Florida Bay 2025–2026,current-year and annual depth-specific schema/coverage not yet verified
+Reef post-July 2024,CREST V9 ends July 2024; independent new source required
+DO/nutrients,endpoint observations need cadence and source QA audit
