@@ -1,0 +1,17 @@
+{
+  "calibration_sha256": "08e549372046f5c38feba8a641a6ff5210368fe54f321f200962b13e294e2dd0",
+  "causal_or_operational_claim": false,
+  "eligible_block_starts": 670,
+  "forecast_distribution_rows": 17565,
+  "forecast_origins": 236,
+  "independent_validation": false,
+  "innovation_days": 688,
+  "network_requests": 0,
+  "paired_score_rows": 315,
+  "protocol": "m15_probability_v1",
+  "recursive_ensemble_paths": 188800,
+  "scenario_rows": 1620,
+  "scenarios": 4,
+  "simulation_draws_per_origin": 400,
+  "state_prediction_rows": 14052
+}
