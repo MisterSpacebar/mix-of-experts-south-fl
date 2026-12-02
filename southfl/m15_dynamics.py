@@ -316,6 +316,8 @@ def comparisons(rows):
     result=[]
     for i,((scope,target,h,policy),aa) in enumerate(sorted(groups.items())):
         refs=("persistence","local_recursive","direct_ridge") if policy.startswith("coupled_") or policy==ORACLE else ("persistence",)
+        if policy==ORACLE:refs=refs+("coupled_seasonal_forcing","coupled_persistence_forcing")
+        elif policy=="coupled_seasonal_forcing":refs=refs+("coupled_persistence_forcing",)
         if policy=="persistence":continue
         for ref in refs:
             bb=groups[(scope,target,h,ref)]

@@ -62,3 +62,16 @@ class M15DynamicsTests(unittest.TestCase):
         self.assertEqual(len(replay_check(rows,old)),12)
         old[0]["prediction"]="22"
         with self.assertRaises(ValueError):replay_check(rows,old)
+
+    def test_observed_forcing_only_changes_conditional_path(self):
+        b,v,keys,d=fixture()
+        for k in TARGETS:
+            b["models"][k]["coupled"]["features"]=[["air",1,"level"]]
+        hist=initial(v,keys,d)
+        a=rollout(b,hist,d,2,"coupled","seasonal")
+        o=rollout(b,hist,d,2,"coupled","observed",v)
+        v["air"][d+DAY]=-999.
+        self.assertEqual(a,rollout(b,initial(v,keys,d),d,2,"coupled","seasonal"))
+        q=rollout(b,hist,d,2,"coupled","observed",v)
+        self.assertEqual(o[TARGETS[0]][d+DAY],q[TARGETS[0]][d+DAY])
+        self.assertNotEqual(o[TARGETS[0]][d+2*DAY],q[TARGETS[0]][d+2*DAY])

@@ -61,7 +61,8 @@ figures of real model results: dependency graph, coefficient heatmap,
 station coordinates, observed coverage, station-level MAE/skill curves,
 predetermined forecast trajectories (including full daily paths for first
 eligible monthly origins), 7/14-day forecast agreement plots, skill heatmap, observed-forcing
-diagnostics, stability/stress, paired intervals, forcing skill and error
+diagnostics, horizon coverage, stability/stress ranges and complete
+90-day stress paths, paired intervals, forcing skill and error
 distribution. Figure design uses light backgrounds, readable labels,
 consistent colors, separate legends and explicit scientific scope.
 See INDEX.md for paths. The atlas is portable and offline.

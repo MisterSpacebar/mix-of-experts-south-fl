@@ -161,6 +161,29 @@ def render(p,prep,e,bundle,ev):
             ax.plot([i+(j-len(rr)/2)*.02]*2,[float(x["min_temperature"]),float(x["max_temperature"])],alpha=.65,color=TEAL if x["forcing"]=="seasonal" else GRAY)
     ax.axhline(LOW,color=ORANGE,ls="--");ax.axhline(HIGH,color=ORANGE,ls="--");ax.set_xticks(range(3),NAMES);ax.set_ylabel("90-day trajectory range (°C)")
     save(fig,"stress_ranges","Long-run diagnostic ranges","Unvalidated stress tests; lines span each run's minimum/maximum, not probability intervals.")
+    # Show the full 90-day stress paths, rather than just their extrema.
+    fig,axes=plt.subplots(3,1,figsize=(9,7),sharex=True)
+    stress_origins=sorted({date.fromisoformat(x["origin"]) for x in stress})
+    for o in stress_origins:
+        hist=initial(values,keys,o)
+        for policy in ("seasonal","persistence"):
+            run=rollout(bundle,hist,o,90,"coupled",policy)
+            for ax,k in zip(axes,TARGETS):
+                ax.plot(range(91),[run[k][o+DAY*i] for i in range(91)],color=TEAL if policy=="seasonal" else GRAY,alpha=.35,lw=.9)
+    from matplotlib.lines import Line2D
+    for ax,k in zip(axes,TARGETS):
+        ax.axhline(LOW,color=ORANGE,ls=":",lw=.8);ax.axhline(HIGH,color=ORANGE,ls=":",lw=.8)
+        ax.set_ylabel("°C");ax.set_title(LABELS[k],loc="left",fontsize=10)
+    axes[0].legend(handles=[Line2D([0],[0],color=TEAL,label="seasonal forcing"),Line2D([0],[0],color=GRAY,label="persistent forcing")],fontsize=8)
+    axes[-1].set_xlabel("Days since initialization");fig.suptitle("90-day deterministic stress trajectories")
+    save(fig,"stress_paths","Long-run trajectory diagnostics","First initialized origin per month. No observational validation at 90 days; diagnostic bounds are not ecological thresholds.")
+    fig,ax=plt.subplots(figsize=(9,4))
+    for k in TARGETS:
+        for scope,ls in (("origin_safe","-"),("conditional_matched","--")):
+            rr=sorted([x for x in metrics if x["target"]==k and x["scope"]==scope and x["policy"]=="persistence"],key=lambda x:int(x["horizon"]))
+            if rr:ax.plot([int(x["horizon"]) for x in rr],[int(x["n"]) for x in rr],ls=ls,marker="o",label=LABELS[k]+" / "+scope.replace("_"," "))
+    ax.set_xticks(HORIZONS);ax.set_xlabel("Forecast horizon (days)");ax.set_ylabel("Matched forecast origins");ax.legend(fontsize=7,ncol=2)
+    save(fig,"horizon_coverage","Forecast coverage by horizon","Conditional observed-forcing experiment uses a separate complete forcing-path mask.")
     fig,ax=plt.subplots(figsize=(9,5))
     rr=[x for x in intervals if x["scope"]=="origin_safe" and x["policy"]=="coupled_seasonal_forcing" and x["reference"]=="persistence" and x["method"]=="centered_block_multiplier" and x["block_days"]=="14"]
     for i,x in enumerate(rr):
