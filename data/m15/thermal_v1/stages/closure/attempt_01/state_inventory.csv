@@ -1,0 +1,12 @@
+key,role,unit,datum,region,latitude,longitude,development_days,evaluation_days
+NOAA-COOPS-8723214|water_temperature,endogenous,degC,,central_south_biscayne,25.7314,-80.1618,731,304
+NOAA-COOPS-8723970|water_temperature,endogenous,degC,,florida_bay,24.711,-81.1065,694,304
+NOAA-COOPS-8724580|water_temperature,endogenous,degC,,lower_keys,24.5557,-81.8079,731,269
+NOAA-COOPS-8723214|air_temperature,exogenous,degC,,central_south_biscayne,25.7314,-80.1618,731,304
+NOAA-COOPS-8723214|water_level,exogenous,m,MSL,central_south_biscayne,25.7314,-80.1618,731,304
+NOAA-COOPS-8723970|air_temperature,exogenous,degC,,florida_bay,24.711,-81.1065,694,304
+NOAA-COOPS-8723970|water_level,exogenous,m,MSL,florida_bay,24.711,-81.1065,694,304
+NOAA-COOPS-8724580|air_temperature,exogenous,degC,,lower_keys,24.5557,-81.8079,731,270
+NOAA-COOPS-8724580|water_level,exogenous,m,MSL,lower_keys,24.5557,-81.8079,731,296
+NOAA-NDBC-LONF1|air_temperature,exogenous,degC,,middle_keys,24.844,-80.864,731,273
+NOAA-NDBC-SANF1|air_temperature,exogenous,degC,,lower_keys,24.456,-81.877,731,273

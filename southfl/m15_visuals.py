@@ -86,9 +86,9 @@ def render(p,prep,e,bundle,ev):
             x=[r for r in rows if r["target"]==target and r["scope"]=="origin_safe" and r["origin"]==o and r["policy"]=="coupled_seasonal_forcing"]
             x=sorted(x,key=lambda r:int(r["horizon"]))
             if not x:continue
-            xx=[0]+[int(r["horizon"]) for r in x];initial=float(x[0]["initial"])
-            ax.plot(xx,[initial]+[float(r["prediction"]) for r in x],marker="o",label=o+" predicted")
-            ax.plot(xx,[initial]+[float(r["actual"]) for r in x],ls="--",marker=".",color=ax.lines[-1].get_color(),label=o+" observed")
+            xx=[0]+[int(r["horizon"]) for r in x];initial_value=float(x[0]["initial"])
+            ax.plot(xx,[initial_value]+[float(r["prediction"]) for r in x],marker="o",label=o+" predicted")
+            ax.plot(xx,[initial_value]+[float(r["actual"]) for r in x],ls="--",marker=".",color=ax.lines[-1].get_color(),label=o+" observed")
         ax.set_xticks((0,*HORIZONS));ax.set_xlabel("Days after origin");ax.set_ylabel("Water temperature (°C)");ax.set_title(name+" — selected origin trajectories");ax.legend(fontsize=7,ncol=2)
         save(fig,target.split("|")[0].rsplit("-",1)[-1]+"_trajectories",name+" forecast trajectories","First available 14-day origin per calendar quarter, not best-performing cases; only scored horizons shown.")
     # Full daily trajectories for a predetermined monthly origin; plotting

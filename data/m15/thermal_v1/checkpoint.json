@@ -1,0 +1,155 @@
+{
+  "config": {
+    "evaluation_role": "m14_exposed_retrospective_development",
+    "horizons": [
+      1,
+      2,
+      3,
+      7,
+      14
+    ],
+    "lineage": {
+      "data/m13/alignment_v1/series_inventory.csv": "ae0bb3c613349e2f74bb64b09422045c93fc4b43f107d54bea11e2ca6601a65a",
+      "data/m14/sync_v1/checkpoint.json": "0ac48becf56696b6fb99c7686ab2760ba92d07c074cf843d89e2ec4c748269ab",
+      "data/m14/sync_v1/stages/integration/attempt_01/development_daily.csv": "47d841f672d8cb3ca48e4ec59706f2d351292d3c994007982c45e139c08eca67",
+      "data/m14/sync_v1/stages/integration/attempt_01/reserved_marine_daily.csv": "6fd8d12d1ffda24a826c81707cb70f6aadbdae1bc426251c0d08105f1b92cc90",
+      "data/m14/temporal_v1/checkpoint.json": "dc64758c313d295967360504d98f2414ea4df887c588fbc4d62cda2ce4859ac7",
+      "data/m14/temporal_v1/stages/integration/attempt_01/reserved_evidence.csv": "5ce58b503f4308fe2cb108aea18bfadba92cdf9eb6b3de67ede1ab59f11c7704",
+      "data/m14/temporal_v1/stages/prepare/attempt_01/frozen_bundle.json": "879e4d1245d9d7c5c0e6c2dedd930904a4f1c904f90459c5e903a9c1a192ee47",
+      "data/m14/temporal_v1/stages/reserved/attempt_01/reserved_predictions.csv": "a8b53a04d3b1770d932df18317131594acd82c38adcddc73e1ec823a0302d3d0"
+    },
+    "protocol": "m15_thermal_dynamics_v1"
+  },
+  "stages": {
+    "closure": {
+      "attempt": 1,
+      "dependencies": {},
+      "files": {
+        "closure_edges.csv": "cc3a9aa9280ed0c25cfbc372c37b2332097a0d216ce5900b385af95f3f0f765d",
+        "dynamic_bundle.json": "a3b21983795633dc4c1630c572ace928183a3c504b50aec0e313cc0845fbb27a",
+        "state_inventory.csv": "180165fcf217f41a8a3dca01d1892ae849c84edb9dcb481e217d50c3c8b1ba55"
+      },
+      "path": "stages/closure/attempt_01",
+      "status": "complete"
+    },
+    "deterministic": {
+      "attempt": 1,
+      "dependencies": {
+        "closure": {
+          "closure_edges.csv": "cc3a9aa9280ed0c25cfbc372c37b2332097a0d216ce5900b385af95f3f0f765d",
+          "dynamic_bundle.json": "a3b21983795633dc4c1630c572ace928183a3c504b50aec0e313cc0845fbb27a",
+          "state_inventory.csv": "180165fcf217f41a8a3dca01d1892ae849c84edb9dcb481e217d50c3c8b1ba55"
+        }
+      },
+      "files": {
+        "forcing_metrics.csv": "f9903279c0531bd50e37f2b3ee330fd369bc9faa50d7adbcb5e14c9c94197bf1",
+        "forcing_predictions.csv": "0794b9110e4d191684f4ae669eea0062a98f45741d65d2cdf2d54625464c8714",
+        "jacobian_stability.csv": "842cdcdfe2df2e870994900f2ea6e45bccb65dbca90323dc9543b6e3f770050f",
+        "manifest.json": "a7a7a7a666cfc132716d26bde5ace2bf039f859340700c03200c653b4a1be9ad",
+        "metrics.csv": "fc67da0c512480bf2d5556c98012c8d68e4e1c0ee83ccf8dfbc97af5b01b75a5",
+        "one_step_replay_check.csv": "828a25d78d22f81612925edf44bceb7e8816569d04ad0b3e2f6159e36e2ad6cf",
+        "origins.csv": "3c5950151c809a8c51d24ea0b950a5079f5a6cfbd2383367816e47a7e4596918",
+        "paired_intervals.csv": "4fed57c5dcd6bf685eeb89bd23b3f5ed52d2817b85699096bf0f9aed704260bb",
+        "predictions.csv": "0af79cd32b80ebc94797c7f0c8da37debe182a60bf6af0462647ee2f4a7c8982",
+        "stress_tests.csv": "93663f76d03deac4e03623572e2927d4a0c34003056c7c33149487efee7a4e2f"
+      },
+      "path": "stages/deterministic/attempt_01",
+      "status": "complete"
+    },
+    "visuals": {
+      "attempt": 2,
+      "dependencies": {
+        "closure": {
+          "closure_edges.csv": "cc3a9aa9280ed0c25cfbc372c37b2332097a0d216ce5900b385af95f3f0f765d",
+          "dynamic_bundle.json": "a3b21983795633dc4c1630c572ace928183a3c504b50aec0e313cc0845fbb27a",
+          "state_inventory.csv": "180165fcf217f41a8a3dca01d1892ae849c84edb9dcb481e217d50c3c8b1ba55"
+        },
+        "deterministic": {
+          "forcing_metrics.csv": "f9903279c0531bd50e37f2b3ee330fd369bc9faa50d7adbcb5e14c9c94197bf1",
+          "forcing_predictions.csv": "0794b9110e4d191684f4ae669eea0062a98f45741d65d2cdf2d54625464c8714",
+          "jacobian_stability.csv": "842cdcdfe2df2e870994900f2ea6e45bccb65dbca90323dc9543b6e3f770050f",
+          "manifest.json": "a7a7a7a666cfc132716d26bde5ace2bf039f859340700c03200c653b4a1be9ad",
+          "metrics.csv": "fc67da0c512480bf2d5556c98012c8d68e4e1c0ee83ccf8dfbc97af5b01b75a5",
+          "one_step_replay_check.csv": "828a25d78d22f81612925edf44bceb7e8816569d04ad0b3e2f6159e36e2ad6cf",
+          "origins.csv": "3c5950151c809a8c51d24ea0b950a5079f5a6cfbd2383367816e47a7e4596918",
+          "paired_intervals.csv": "4fed57c5dcd6bf685eeb89bd23b3f5ed52d2817b85699096bf0f9aed704260bb",
+          "predictions.csv": "0af79cd32b80ebc94797c7f0c8da37debe182a60bf6af0462647ee2f4a7c8982",
+          "stress_tests.csv": "93663f76d03deac4e03623572e2927d4a0c34003056c7c33149487efee7a4e2f"
+        }
+      },
+      "files": {
+        "atlas.html": "904cd1186be7bce16b81f93c42efa2043a24cd4c5a384071a70723d49d98c07b",
+        "figures/8723214_mae.png": "c40c0e01d150fb23b9a11557e074c8102b39fd50eaa5b06b5de368b4b87894e5",
+        "figures/8723214_mae.svg": "fce50cffa2d74f444df506e3937a009c4a404864069cafd854990a7a34abd1f3",
+        "figures/8723214_parity.png": "17268ebb77197b4282930a5fdccb4717c6fe22ebcfe35cec1e6aa38543f44ef2",
+        "figures/8723214_parity.svg": "cac1b57755937c2f3a009984c0f0fa3fca6671e60af71b9aaa29df538faa4d05",
+        "figures/8723214_skill_vs_persistence.png": "7129e9949bf50063b3389cdd4135fcb259fda05523cf16ef4963ce307b24c516",
+        "figures/8723214_skill_vs_persistence.svg": "49fb974e2abb8f0233effcaa6676905c30e51be3c011a0221fa41d2374c591f8",
+        "figures/8723214_trajectories.png": "812f2e55779299328e96f277474be922c1b0d08a14f4dcd4f1ea29a4d19b3ae6",
+        "figures/8723214_trajectories.svg": "d81d875c52f991d4a43aed84e7378d17aa2719e8f689df74e92881c830df428e",
+        "figures/8723970_mae.png": "e8b8b64b7a54df4c61408567a01ae27a524459ff3b5285cf49731803c61938c3",
+        "figures/8723970_mae.svg": "3549343bf20b22ade5d1b7dec857dea41f96bded285cf1aafd3e0edd5a8a676a",
+        "figures/8723970_parity.png": "ac349d114f24867788f161eacb24a790f6a5cdac8f99062c882d068ca8233d64",
+        "figures/8723970_parity.svg": "256fde59c4245666cc53e4b23aec407b7c8cc22cdd96d36898971f293913b452",
+        "figures/8723970_skill_vs_persistence.png": "0eb98068cf1f3bd68543df9178820efc75efacd7a85de9445bbee7193dab2bd6",
+        "figures/8723970_skill_vs_persistence.svg": "ea9dce999a6158e2a91a3c37616e697b0c20036aeb76924442c68b10ea994a1b",
+        "figures/8723970_trajectories.png": "c323a507f9019fa91b2cc9e7803fc165bb6da4de3f7c7b9196d43c4383e1e317",
+        "figures/8723970_trajectories.svg": "273c8b36b0816d599656602ec15d3dcd4c7e83029b2801b2905b0c9ce78403dd",
+        "figures/8724580_mae.png": "e96a0efa94c51685588f941738b445bb7c01edb0fb7ab06d7b1d62fd21a2780a",
+        "figures/8724580_mae.svg": "b20d920659a96d334ae5bb74bef0ec726c25f71dc9bdce9212b25bba7b5ce759",
+        "figures/8724580_parity.png": "60196f4db09f6e10974bdd6192dcb2793d988bc52a7ecb287134b06ffd60d792",
+        "figures/8724580_parity.svg": "ded055689d97b98a19d8b7e1b29b03dd92c855e27bd107981dd07f6b2bc80b12",
+        "figures/8724580_skill_vs_persistence.png": "11857b96bcca735ae4a57218079a17891efc8ab46088e9865bbf15d07d7b640f",
+        "figures/8724580_skill_vs_persistence.svg": "603331cc5e4d5d91ccee1759f55d61f1a74f5716d6f7ea58e066f36bca65628c",
+        "figures/8724580_trajectories.png": "7d68f3130c5bf3df698acaddbe2ea44001f3818eca8570b561895836e1c6a7ba",
+        "figures/8724580_trajectories.svg": "92ec77ab05b6fd38ca7013857540f127e0daf5a722bb27f7439a1da2471267a7",
+        "figures/coefficient_heatmap.png": "d2db6468bb60eaa3ec50176a534b1a139bef5e6462cc0da23029f26e75789305",
+        "figures/coefficient_heatmap.svg": "b83921459099bcd8ba386f720e74df3e24fe2535500c09a1d6263871241b4d18",
+        "figures/coverage.png": "c393d6f3796a61110dea3905ca665b89b037b75f835b4821062a3e509148a8f4",
+        "figures/coverage.svg": "c7ddb4c70b112b4cb501d1cb45cb4237df4bfbe9e1caf42e881c9bbfc00a49cc",
+        "figures/daily_paths_2026-01-02.png": "beb38d3b9a7b6da709f15c5c01a1d4677c042042554162656a541606d68e96af",
+        "figures/daily_paths_2026-01-02.svg": "f16615098c2a14d697ad29ecbe1b338ce0fdd9b3c6ed28518f404abb48f06061",
+        "figures/daily_paths_2026-02-01.png": "253a9becde33702571bbfae8a24f83e7555cd0e3852a73134b7677d0cf64cb2d",
+        "figures/daily_paths_2026-02-01.svg": "7b75c8d654ea89156332d5f22485ed399e2ead8690b4fb904c9f3bb3b8cdaae3",
+        "figures/daily_paths_2026-03-01.png": "121e1534885d89a2dd25c77d85e9d8af7e000f91f7822fca25e004460a77c613",
+        "figures/daily_paths_2026-03-01.svg": "6eb16ed5bf7dd6bda87585c8ce14ba9e59660ac9eb16b11dc0e4a0ec332e19e1",
+        "figures/daily_paths_2026-04-22.png": "9bbf22c44c13b0029439236cce3ee9e8a6247590628189d933e2ba8c00676667",
+        "figures/daily_paths_2026-04-22.svg": "c77d0223a11f50600b55c2d579c2d5f0e820d5d62570a03dadda8adb78865de7",
+        "figures/daily_paths_2026-05-01.png": "860acc28637ae226af00e90461eafcd911192abe14510f66fa49d26cffeaea84",
+        "figures/daily_paths_2026-05-01.svg": "4f258cd6e1fce62371531e4ccb457bea0e0fd733e94f1bc56114742420721ccf",
+        "figures/daily_paths_2026-06-01.png": "de02a92888c9df3ee8dbcbc12bc711af5a216b927183a56163fe199275acc367",
+        "figures/daily_paths_2026-06-01.svg": "e6dbfae6c2d908550fc1d8a8edd905a81e68fc84bef4b4397984e550fed7f8c3",
+        "figures/daily_paths_2026-07-01.png": "708fb5c6d643ba3c164df4b5e44226f939a38f57df384e156466e53aeaea5f0a",
+        "figures/daily_paths_2026-07-01.svg": "c351cd41a7af5b37592d996c57c1d151b34aa68c38b481d0a2c98650d98489b6",
+        "figures/daily_paths_2026-08-01.png": "571e7f4299d49f14703c3cb05baafb546a506f6322572cfef95c825fc20f4114",
+        "figures/daily_paths_2026-08-01.svg": "8019123c52770c17dcb5c2997003fa7f3d09fd55724a41181bb7e6361bd94ac4",
+        "figures/daily_paths_2026-09-01.png": "941709ee62f4128fcb7c04131d3586346ace79f2a3a3febc5b0a60dc8b85dd82",
+        "figures/daily_paths_2026-09-01.svg": "3958b11acbe392007e515afe362c7cf0ea5d53f632336c68d52b13f311710b87",
+        "figures/dynamic_network.png": "18828a4c6a229949089f531b2038013e840e9322c5c01db704d04eda14f560fc",
+        "figures/dynamic_network.svg": "97c7b7bf11b459d7679a143adac594100f3d7af8fbf5d1896ff9f60c534efdf5",
+        "figures/error_distribution.png": "8e10035cbcd0bb71c7e855648cbd438679d596a783959980dfeb8a8934745f09",
+        "figures/error_distribution.svg": "8d9f141bedd86dddaacc9c24b3dfd9cf80af3aad618b1ac0acddfa5a56a58fd7",
+        "figures/forcing_conditional.png": "95256ddd32b34b74e070015512dde5103000592b90d63d01637e4774cdbb81de",
+        "figures/forcing_conditional.svg": "3d84edcc96c6c09d9615893722bd3c8cd316fc29873f80d1a7278e718cf7dfe9",
+        "figures/forcing_skill.png": "f760cb314b094cd6143a9c3e14fa8d92738618c98d1d3d87659ae6e794e22242",
+        "figures/forcing_skill.svg": "a0911011ce3092452e67429afe6f6d6e3e36ea6d69159fcc1b6b07f4ba956c3a",
+        "figures/horizon_coverage.png": "323e4d8f9db5bd4550f31e54c82f2e4514a7b9ee4fbcf5468812830d58fab84d",
+        "figures/horizon_coverage.svg": "53fa6673a3210f05b11dccdc76666634d2bb543314cd9532077e8291c0fe229e",
+        "figures/jacobian_stability.png": "60141cfe47b01cd709434498f7ca83b7270a26b859923a0cd72a104c4749ee14",
+        "figures/jacobian_stability.svg": "fa9b26cc685b2417e16a9e32d5ee46992cf10fcee50f29a0a856586466475a2c",
+        "figures/paired_intervals.png": "df42319c0151fee088248ca8ab9046c92e485a4531ce3f82c4a0cfc06baeaad7",
+        "figures/paired_intervals.svg": "d1ba0d0f2ee5b0c2506f9637c339c18db0ef576c09f9f237244dd07b631d2d96",
+        "figures/skill_heatmap.png": "3da8d4ab2527ecd7fcb57ed720cda80eda63e2b205eb0d11b4cd340ad6d8c30a",
+        "figures/skill_heatmap.svg": "18de9d33701cc758e085f95a7add98a39329cfcd182717ae41709ef0b7e9082a",
+        "figures/station_locations.png": "99f67386d5d2ac1788b7d7c21f57a5fd01b1744325cb7c0ba2f54b13524e8101",
+        "figures/station_locations.svg": "761a2380e24f07524a1eceb8f610303041ddcf48a3278b76f6e9a7ff2427c683",
+        "figures/stress_paths.png": "88ca2ac600cf6bd3ccc61efb9e5ddbf9df2769fa8a2bfe250285e32ee0c44484",
+        "figures/stress_paths.svg": "035f1dcc8bf53ff7f079b22c4c18c50ea781097fd63bd1d07d469da494e5118a",
+        "figures/stress_ranges.png": "736a79c5ecd28b1b78f76fd827aac1ec742c5111e8ac32f4ec2e2ca45d7efca2",
+        "figures/stress_ranges.svg": "aa26a8e6a71122c0c416d1a944dcb1aeaa01a95cc993c8adf1e4efa9053ebfa8"
+      },
+      "path": "stages/visuals/attempt_02",
+      "status": "complete"
+    }
+  }
+}

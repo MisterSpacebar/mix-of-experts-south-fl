@@ -1,0 +1,15 @@
+{
+  "causal_or_operational_claim": false,
+  "eligible_origins": 236,
+  "forcing_rows": 18718,
+  "forcing_series": 8,
+  "forecast_rows": 51815,
+  "frozen_bundle_sha256": "a3b21983795633dc4c1630c572ace928183a3c504b50aec0e313cc0845fbb27a",
+  "independent_validation": false,
+  "monte_carlo_trajectories": 0,
+  "network_requests": 0,
+  "protocol": "m15_thermal_dynamics_v1",
+  "replay_check_rows": 12,
+  "states": 3,
+  "stress_rows": 54
+}

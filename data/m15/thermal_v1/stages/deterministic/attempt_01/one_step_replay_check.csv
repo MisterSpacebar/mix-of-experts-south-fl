@@ -1,0 +1,13 @@
+target,policy,n,max_abs_prediction_difference
+NOAA-COOPS-8723214|water_temperature,coupled_persistence_forcing,236,0.0
+NOAA-COOPS-8723214|water_temperature,coupled_seasonal_forcing,236,0.0
+NOAA-COOPS-8723214|water_temperature,local_recursive,236,0.0
+NOAA-COOPS-8723214|water_temperature,self_recursive,236,0.0
+NOAA-COOPS-8723970|water_temperature,coupled_persistence_forcing,236,0.0
+NOAA-COOPS-8723970|water_temperature,coupled_seasonal_forcing,236,0.0
+NOAA-COOPS-8723970|water_temperature,local_recursive,236,0.0
+NOAA-COOPS-8723970|water_temperature,self_recursive,236,0.0
+NOAA-COOPS-8724580|water_temperature,coupled_persistence_forcing,235,0.0
+NOAA-COOPS-8724580|water_temperature,coupled_seasonal_forcing,235,0.0
+NOAA-COOPS-8724580|water_temperature,local_recursive,235,0.0
+NOAA-COOPS-8724580|water_temperature,self_recursive,235,0.0
