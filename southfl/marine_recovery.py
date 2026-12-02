@@ -29,7 +29,7 @@ def ocean_url(sid):
     s=sid.lower()
     return f"https://dods.ndbc.noaa.gov/thredds/fileServer/data/ocean/{s}/{s}o2024.nc"
 
-def ocean_netcdf(raw,sid):
+def ocean_netcdf(raw,sid,year=2024):
     """Parse NDBC COARDS archive, including its time-varying depth grid.
     Do not infer a depth from missing values or infer depth reference.
     """
@@ -48,7 +48,7 @@ def ocean_netcdf(raw,sid):
             raise ValueError("unexpected NDBC time units: "+units)
         if not np.isfinite(times).all(): raise ValueError("nonfinite time axis")
         stamps=[datetime.fromtimestamp(float(t),timezone.utc) for t in times]
-        if len(set(stamps))!=len(stamps) or any(t.year!=2024 for t in stamps): raise ValueError("duplicate or off-year timestamps")
+        if len(set(stamps))!=len(stamps) or any(t.year!=year for t in stamps): raise ValueError("duplicate or off-year timestamps")
         def coordinate(name,lo,hi):
             a=v[name][:]
             if a.size!=1 or np.ma.getmaskarray(a).any(): raise ValueError("invalid station coordinate")
@@ -109,7 +109,7 @@ def reef_download(url):
     if url!=REEF_URL: raise ValueError("unexpected reef source")
     return get_bytes(url,max_bytes=100_000_000)
 
-def reef_rows(raw):
+def reef_rows(raw,year=2024):
     """Exact version-9 CSV member and metadata column names, fixed GMT-04.
     Reject duplicates and non-quarter-hour timestamps; no synthetic fill.
 
@@ -155,7 +155,7 @@ def reef_rows(raw):
                     continue
                 prev=stamp
                 t=stamp.replace(tzinfo=timezone(timedelta(hours=-4))).astimezone(timezone.utc)
-                if t.year!=2024: continue
+                if t.year!=year: continue
                 for k,j in idx.items():
                     val=row[j].strip()
                     if not val: continue
